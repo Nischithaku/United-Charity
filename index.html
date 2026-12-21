@@ -1,0 +1,2345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>UNITED | Together We Create Change</title>
+<meta name="description" content="UNITED is a social impact organisation working towards education, healthcare, women empowerment and stronger communities.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --lime: #c7ffba;
+    --green: #a9e99a;
+    --pale: #eaf8e7;
+    --dark: #00251b;
+    --black: #111713;
+    --white: #fff;
+    --grey: #747d76;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--lime);
+    color: var(--black);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.outer {
+    max-width: 1600px;
+    margin: auto;
+    padding: 0 4%;
+}
+
+.top-brand {
+    text-align: center;
+    padding: 28px 0;
+}
+
+.top-brand span {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: -6px;
+}
+
+/* MAIN CONTAINER */
+
+.site {
+    background: white;
+    border-radius: 23px;
+    overflow: hidden;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,.025);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #87cf76;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #7ebd70;
+}
+
+.btn {
+    display: inline-block;
+    border: 0;
+    background: var(--dark);
+    color: white;
+    padding: 14px 24px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #9be18a;
+    color: #00251b;
+    transform: translateY(-3px);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 0;
+    font-size: 27px;
+}
+
+/* HERO SLIDER */
+
+.hero {
+    padding: 0px 8% 65px;
+}
+
+.hero-intro {
+    text-align: center;
+    margin-bottom: 20px;
+    position: relative;
+    top: -5px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #71956b;
+    font-weight: 700;
+}
+
+.hero-intro h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(35px,5vw,62px);
+    font-weight: 600;
+    letter-spacing: -3px;
+    margin: 12px 0;
+}
+
+.hero-intro p {
+    font-size: 13px;
+    color: var(--grey);
+}
+
+.slider {
+    position: relative;
+    height: 490px;
+    overflow: hidden;
+    background: var(--dark);
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1s ease, visibility 1s;
+}
+
+.slide.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(.62) grayscale(35%);
+    transform: scale(1.06);
+    transition: transform 6s ease;
+}
+
+.slide.active img {
+    transform: scale(1);
+}
+
+.slide-content {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    color: white;
+    max-width: 600px;
+    z-index: 2;
+}
+
+.slide-content span {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--lime);
+    font-weight: 700;
+}
+
+.slide-content h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(35px,5vw,65px);
+    line-height: 1.12;
+    letter-spacing: -3px;
+    margin: 20px 0;
+}
+
+.slide-content p {
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 430px;
+    margin-bottom: 25px;
+}
+
+.slide-content .btn {
+    background: var(--lime);
+    color: var(--dark);
+}
+
+.slide-content .btn:hover {
+    background: white;
+}
+
+.slider-controls {
+    position: absolute;
+    bottom: 25px;
+    right: 35px;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.slider-controls button {
+    height: 42px;
+    width: 42px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,.7);
+    background: rgba(255,255,255,.12);
+    color: white;
+    font-size: 18px;
+    transition: .3s;
+}
+
+.slider-controls button:hover {
+    background: var(--lime);
+    color: var(--dark);
+}
+
+.slide-counter {
+    color: white;
+    font-size: 12px;
+}
+
+.slide-progress {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 4px;
+    width: 0;
+    background: var(--lime);
+    z-index: 5;
+}
+
+@keyframes progress {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+/* TICKER */
+
+.ticker {
+    background: var(--lime);
+    padding: 17px 0;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.ticker-track {
+    display: flex;
+    width: max-content;
+    animation: marquee 28s linear infinite;
+}
+
+.ticker span {
+    font-size: 13px;
+    font-weight: 700;
+    margin-right: 55px;
+    letter-spacing: 1px;
+}
+
+@keyframes marquee {
+    to { transform: translateX(-50%); }
+}
+
+/* COMMON SECTION STYLES */
+
+.section {
+    padding: 90px 9%;
+}
+
+.section-heading {
+    max-width: 680px;
+    margin-bottom: 45px;
+}
+
+.section-heading.center {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(32px,4vw,47px);
+    line-height: 1.2;
+    letter-spacing: -2px;
+    margin: 13px 0;
+}
+
+.section-heading p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--grey);
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+    padding: 85px 9%;
+}
+
+.about-images {
+    position: relative;
+    min-height: 420px;
+}
+
+.about-main {
+    width: 85%;
+    height: 390px;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.about-small {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 42%;
+    height: 185px;
+    object-fit: cover;
+    border: 9px solid white;
+}
+
+.about-stamp {
+    position: absolute;
+    top: 25px;
+    right: 5px;
+    background: var(--lime);
+    padding: 20px;
+    border-radius: 50%;
+    width: 105px;
+    height: 105px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 800;
+    transform: rotate(10deg);
+}
+
+.about-content h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(32px,4vw,48px);
+    letter-spacing: -2px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.about-content p {
+    font-size: 13px;
+    color: var(--grey);
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.about-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin: 27px 0;
+}
+
+.about-point {
+    border-left: 3px solid #9bdc8b;
+    padding-left: 13px;
+}
+
+.about-point h4 {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.about-point p {
+    font-size: 11px;
+    margin: 0;
+}
+
+/* PROGRAMMES */
+
+.programme-section {
+    background: var(--dark);
+    color: white;
+    padding: 85px 9%;
+}
+
+.programme-section .section-heading p {
+    color: #b8c8be;
+}
+
+.programme-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+}
+
+.programme-arrows {
+    display: flex;
+    gap: 10px;
+}
+
+.programme-arrows button,
+.story-arrows button {
+    height: 42px;
+    width: 42px;
+    border-radius: 50%;
+    border: 1px solid #8b9d92;
+    background: transparent;
+    color: white;
+    font-size: 18px;
+}
+
+.programme-arrows button:hover,
+.story-arrows button:hover {
+    background: var(--lime);
+    color: var(--dark);
+}
+
+.programme-window {
+    overflow: hidden;
+}
+
+.programme-track {
+    display: flex;
+    gap: 22px;
+    transition: transform .6s ease;
+}
+
+.programme-card {
+    flex: 0 0 calc((100% - 44px)/3);
+    min-width: 0;
+    background: #0d3529;
+    padding: 13px;
+    border: 1px solid rgba(255,255,255,.08);
+    transition: .4s;
+}
+
+.programme-card:hover {
+    transform: translateY(-8px);
+    background: #164a38;
+}
+
+.programme-card img {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    filter: grayscale(70%);
+    transition: .5s;
+}
+
+.programme-card:hover img {
+    filter: grayscale(0);
+}
+
+.programme-card h3 {
+    font-size: 18px;
+    margin: 20px 0 9px;
+}
+
+.programme-card p {
+    color: #c0d0c5;
+    font-size: 12px;
+    line-height: 1.8;
+    min-height: 65px;
+}
+
+.programme-card a {
+    display: inline-block;
+    color: var(--lime);
+    font-size: 11px;
+    font-weight: 700;
+    margin: 15px 0 8px;
+}
+
+/* IMPACT */
+
+.impact-section {
+    background: var(--pale);
+    padding: 85px 9%;
+}
+
+.impact-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+
+.impact-card {
+    padding: 25px 15px;
+    border-bottom: 2px solid #a7d89e;
+}
+
+.impact-card h3 {
+    font-family: 'Manrope',sans-serif;
+    font-size: clamp(29px,3vw,40px);
+    letter-spacing: -2px;
+}
+
+.impact-card p {
+    font-size: 12px;
+    color: #647568;
+    margin-top: 7px;
+}
+
+.impact-message {
+    margin-top: 55px;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.impact-message h3 {
+    font-size: 28px;
+    line-height: 1.3;
+}
+
+.impact-message p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #56645a;
+}
+
+/* FEATURED CAMPAIGNS */
+
+.campaign-section {
+    padding: 90px 9%;
+}
+
+.campaign-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 23px;
+}
+
+.campaign-card {
+    border: 1px solid #e8ece7;
+    padding: 12px;
+    transition: .4s;
+}
+
+.campaign-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 18px 35px rgba(0,0,0,.07);
+}
+
+.campaign-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: .5s;
+}
+
+.campaign-card:hover img {
+    filter: grayscale(0);
+}
+
+.campaign-label {
+    display: inline-block;
+    background: var(--pale);
+    padding: 7px 11px;
+    font-size: 10px;
+    margin-top: 17px;
+}
+
+.campaign-card h3 {
+    font-size: 20px;
+    margin: 13px 0;
+}
+
+.campaign-card p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.campaign-card a {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    margin: 18px 0 8px;
+}
+/* QUOTE BANNER */
+
+.quote-banner {
+    margin: 0 9% 85px;
+    background: var(--lime);
+    padding: 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.quote-banner h2 {
+    font-family: 'Manrope',sans-serif;
+    font-size: clamp(25px,3vw,37px);
+    letter-spacing: -1.5px;
+}
+
+.quote-banner p {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* STORIES */
+
+.stories-section {
+    background: #f7faf6;
+    padding: 85px 9%;
+}
+
+.story-window {
+    overflow: hidden;
+}
+
+.story-track {
+    display: flex;
+    gap: 22px;
+    transition: transform .6s ease;
+}
+
+.story-card {
+    flex: 0 0 calc((100% - 44px)/3);
+    background: white;
+    padding: 12px;
+}
+
+.story-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    filter: grayscale(75%);
+}
+
+.story-card h3 {
+    font-size: 17px;
+    margin: 16px 0 9px;
+}
+
+.story-card p {
+    font-size: 12px;
+    color: var(--grey);
+    line-height: 1.8;
+}
+
+.story-arrows {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.story-arrows button {
+    color: var(--dark);
+    border-color: #aaa;
+}
+
+.story-arrows button:hover {
+    border-color: var(--lime);
+}
+
+/* TESTIMONIAL */
+
+.testimonial {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 85px 15%;
+}
+
+.testimonial .quote-mark {
+    font-size: 75px;
+    line-height: 1;
+    color: var(--lime);
+}
+
+.testimonial h2 {
+    font-family: 'Manrope',sans-serif;
+    font-size: clamp(25px,3vw,39px);
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+.testimonial p {
+    font-size: 12px;
+    color: #b7c8be;
+    margin-top: 22px;
+}
+
+/* JOIN */
+
+.join-section {
+    background: var(--green);
+    padding: 65px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.join-section h2 {
+    font-family: 'Manrope',sans-serif;
+    font-size: clamp(28px,4vw,43px);
+    letter-spacing: -2px;
+}
+
+.join-section p {
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: var(--dark);
+    color: white;
+    padding: 70px 9% 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 35px;
+    margin-bottom: 55px;
+}
+
+.footer-logo {
+    font-size: 29px;
+    font-weight: 800;
+    margin-bottom: 17px;
+}
+
+.footer-grid p {
+    font-size: 12px;
+    color: #b8c8be;
+    line-height: 1.9;
+    max-width: 270px;
+}
+
+.footer-grid h4 {
+    font-size: 14px;
+    margin-bottom: 19px;
+}
+
+.footer-grid a {
+    display: block;
+    font-size: 12px;
+    color: #b8c8be;
+    margin-bottom: 13px;
+}
+
+.footer-grid a:hover {
+    color: var(--lime);
+}
+
+.footer-bottom {
+    border-top: 1px solid #345045;
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 11px;
+    color: #a9b8af;
+}
+
+/* SCROLL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .programme-card,
+    .story-card {
+        flex-basis: calc((100% - 22px)/2);
+    }
+
+    .about-section {
+        gap: 35px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width:650px) {
+    .outer {
+        padding: 0 10px;
+    }
+
+    .top-brand {
+        padding: 18px;
+    }
+
+    .top-brand span {
+        font-size: 38px;
+    }
+
+    .site {
+        border-radius: 15px;
+    }
+
+    .navbar {
+        height: 70px;
+        padding: 0 6%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 25px;
+        gap: 22px;
+        box-shadow: 0 15px 25px rgba(0,0,0,.08);
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .hero {
+        padding: 30px 6% 45px;
+    }
+
+    .hero-intro h1 {
+        letter-spacing: -2px;
+    }
+
+    .slider {
+        height: 490px;
+    }
+
+    .slide-content {
+        left: 7%;
+        right: 7%;
+    }
+
+    .slide-content h2 {
+        letter-spacing: -2px;
+    }
+
+    .slider-controls {
+        right: 15px;
+        bottom: 18px;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr;
+        padding: 60px 7%;
+    }
+
+    .about-images {
+        min-height: 330px;
+    }
+
+    .about-main {
+        height: 310px;
+    }
+
+    .about-small {
+        height: 135px;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+    .programme-header {
+        align-items: center;
+    }
+
+    .programme-card,
+    .story-card {
+        flex-basis: 100%;
+    }
+
+    .programme-card img {
+        height: 230px;
+    }
+
+    .impact-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .impact-message {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .campaign-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .campaign-card img {
+        height: 260px;
+    }
+
+    .quote-banner {
+        margin: 0 7% 60px;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px;
+    }
+
+    .testimonial {
+        padding: 65px 8%;
+    }
+
+    .join-section {
+        padding: 45px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer {
+        padding: 55px 7% 25px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 15px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+/* ==================================
+   UNITED RIGHT SIDE HAMBURGER MENU
+================================== */
+
+.navbar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 8%;
+    z-index: 1000;
+}
+
+/* LOGO */
+
+.logo {
+    color: #071b13;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #a5df91;
+}
+
+/* HAMBURGER BUTTON */
+
+.menu-toggle {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    gap: 7px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    background: #05271d;
+    border-radius: 50%;
+    cursor: pointer;
+    align-items: center;
+    z-index: 1003;
+    transition: background 0.3s ease;
+}
+
+.menu-toggle:hover {
+    background: #a8e99a;
+}
+
+.menu-toggle span {
+    width: 19px;
+    height: 2px;
+    background: white;
+    transition: 0.3s ease;
+}
+
+.menu-toggle.active span:first-child {
+    transform: translateY(4.5px) rotate(45deg);
+}
+
+.menu-toggle.active span:last-child {
+    transform: translateY(-4.5px) rotate(-45deg);
+}
+
+/* OVERLAY */
+
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 20, 13, 0.55);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s ease;
+    z-index: 1001;
+}
+
+.menu-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* RIGHT SIDE SLIDE MENU */
+
+.nav-links {
+    position: fixed !important;
+    top: 0;
+    right: 0;
+    width: min(420px, 88vw);
+    height: 100vh;
+    height: 100dvh;
+    background: #f8fff5;
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 45px 40px;
+    gap: 0;
+    overflow-y: auto;
+    z-index: 1002;
+
+    transform: translateX(105%);
+    visibility: hidden;
+
+    transition:
+        transform 0.55s cubic-bezier(.77, 0, .18, 1),
+        visibility 0.55s;
+}
+
+.nav-links.open {
+    transform: translateX(0);
+    visibility: visible;
+}
+
+/* MENU HEADING */
+
+.menu-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 25px;
+    font-weight: 800;
+    color: #05271d;
+    margin-bottom: 15px;
+}
+
+.menu-close {
+    border: none;
+    background: #e5f5df;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-size: 28px;
+    cursor: pointer;
+    color: #05271d;
+}
+
+.menu-subtitle {
+    color: #81917d;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+/* MENU LINKS */
+
+.nav-links > a {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 17px 0;
+    color: #09251b;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 600;
+    border-bottom: 1px solid #dce8d7;
+
+    opacity: 0;
+    transform: translateX(25px);
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease,
+        color 0.3s ease;
+}
+
+.nav-links.open > a {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.nav-links.open > a:nth-of-type(1) {
+    transition-delay: 0.10s;
+}
+
+.nav-links.open > a:nth-of-type(2) {
+    transition-delay: 0.15s;
+}
+
+.nav-links.open > a:nth-of-type(3) {
+    transition-delay: 0.20s;
+}
+
+.nav-links.open > a:nth-of-type(4) {
+    transition-delay: 0.25s;
+}
+
+.nav-links.open > a:nth-of-type(5) {
+    transition-delay: 0.30s;
+}
+
+.nav-links.open > a:nth-of-type(6) {
+    transition-delay: 0.35s;
+}
+
+.nav-links > a span {
+    font-size: 11px;
+    color: #8aaa7d;
+}
+
+.nav-links > a:hover {
+    color: #7dbd68;
+    padding-left: 8px;
+}
+
+/* DONATE BUTTON */
+
+.menu-donate {
+    margin-top: 35px;
+}
+
+.menu-donate a {
+    display: block;
+    background: #05271d;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 17px;
+    border-radius: 40px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.menu-donate a:hover {
+    background: #a8e99a;
+    color: #05271d;
+}
+
+.menu-footer {
+    margin-top: auto;
+    padding-top: 35px;
+    color: #82917f;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 20px 6%;
+    }
+
+    .nav-links {
+        padding: 35px 25px;
+    }
+
+    .nav-links > a {
+        font-size: 20px;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="outer">
+
+
+<div class="site">
+
+<!-- NAVIGATION -->
+
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+
+    <!-- LEFT: UNITED LOGO -->
+    <a href="index.html" class="logo">
+        ◉ UNITED<span>.</span>
+    </a>
+
+    <!-- RIGHT: SINGLE HAMBURGER BUTTON -->
+    <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="navLinks">
+
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <!-- DARK OVERLAY -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <!-- RIGHT SIDE SLIDE-OUT MENU -->
+    <div class="nav-links" id="navLinks">
+
+        <div class="menu-heading">
+            <span>UNITED.</span>
+
+            <button class="menu-close"
+                    id="menuClose"
+                    aria-label="Close navigation">
+                ×
+            </button>
+        </div>
+
+        <p class="menu-subtitle">
+            TOGETHER FOR A BETTER WORLD
+        </p>
+
+        <a href="index.html"><span>01</span> Home</a>
+        <a href="about.html"><span>02</span> About Us</a>
+        <a href="our-work.html"><span>03</span> Our Work</a>
+        <a href="campaigns.html"><span>04</span> Campaigns</a>
+        <a href="stories.html"><span>05</span> Our Stories</a>
+        <a href="contact.html"><span>06</span> Contact</a>
+
+        <div class="menu-donate">
+            <a href="donate.html">Donate Now ↗</a>
+        </div>
+
+        <p class="menu-footer">
+            Every small action creates a big difference.
+        </p>
+
+    </div>
+
+</header>
+
+
+
+<!-- HERO SLIDER -->
+
+<section class="hero">
+
+    <div class="hero-intro reveal">
+        <span class="eyebrow">Together for a better world</span>
+        <h1>Dedicated to Change.</h1>
+        <p>Every small action can create a lifetime of possibilities.</p>
+    </div>
+
+    <div class="slider" id="heroSlider">
+
+        <div class="slide active">
+
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1800&q=85" alt="Children receiving educational support">
+
+            <div class="slide-content">
+                <span>01 / EDUCATION FOR ALL</span>
+                <h2>Every Child Deserves a Brighter Tomorrow.</h2>
+                <p>Let's create opportunities where every child can learn, grow and dream without limits.</p>
+                <a href="campaigns.html" class="btn">Explore Our Work ↗</a>
+            </div>
+
+        </div>
+
+
+        <div class="slide">
+
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1800&q=85" alt="Healthcare support">
+
+            <div class="slide-content">
+                <span>02 / HEALTHCARE FOR EVERYONE</span>
+                <h2>Because Every Life Matters.</h2>
+                <p>Working towards accessible healthcare, healthier communities and a future filled with hope.</p>
+                <a href="campaigns.html" class="btn">Support A Cause ↗</a>
+            </div>
+
+        </div>
+
+
+        <div class="slide">
+
+            <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=1800&q=85" alt="Community volunteers">
+
+            <div class="slide-content">
+                <span>03 / STRONGER COMMUNITIES</span>
+                <h2>Together, We Can Change the World.</h2>
+                <p>Empowering people, supporting families and building stronger communities through collective action.</p>
+                <a href="donate.html" class="btn">Be Part of Change ↗</a>
+            </div>
+
+        </div>
+
+
+        <div class="slider-controls">
+            <span class="slide-counter" id="slideCounter">01 / 03</span>
+            <button id="prevSlide" aria-label="Previous slide">‹</button>
+            <button id="nextSlide" aria-label="Next slide">›</button>
+        </div>
+
+        <div class="slide-progress" id="slideProgress"></div>
+
+    </div>
+
+</section>
+
+
+<!-- MOVING TEXT -->
+
+<div class="ticker">
+    <div class="ticker-track">
+        <span>✳ EMPOWER LIVES</span>
+        <span>✳ INSPIRE HOPE</span>
+        <span>✳ EDUCATE EVERY CHILD</span>
+        <span>✳ BUILD STRONGER COMMUNITIES</span>
+        <span>✳ CREATE CHANGE</span>
+        <span>✳ EMPOWER LIVES</span>
+        <span>✳ INSPIRE HOPE</span>
+        <span>✳ EDUCATE EVERY CHILD</span>
+        <span>✳ BUILD STRONGER COMMUNITIES</span>
+        <span>✳ CREATE CHANGE</span>
+    </div>
+</div>
+
+
+<!-- ABOUT UNITED -->
+
+<section class="about-section" id="about">
+
+    <div class="about-images reveal">
+
+        <img class="about-main"
+        src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1000&q=85"
+        alt="Children looking towards a brighter future">
+
+        <img class="about-small"
+        src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=600&q=85"
+        alt="Child smiling">
+
+        <div class="about-stamp">A BETTER WORLD STARTS WITH US ✳</div>
+
+    </div>
+
+
+    <div class="about-content reveal">
+
+        <span class="eyebrow">Who We Are</span>
+
+        <h2>We Believe in the Power of Togetherness.</h2>
+
+        <p>
+            At UNITED, we believe that meaningful change begins when people come together with a shared purpose.
+            Every child deserves education, every family deserves dignity and every community deserves an opportunity to grow.
+        </p>
+
+        <p>
+            Our vision is to build a more inclusive world through education, healthcare, empowerment and community development.
+            We believe that compassion becomes powerful when it turns into action.
+        </p>
+
+        <div class="about-points">
+
+            <div class="about-point">
+                <h4>Our Mission</h4>
+                <p>Empowering lives and creating equal opportunities.</p>
+            </div>
+
+            <div class="about-point">
+                <h4>Our Vision</h4>
+                <p>A world where everyone has the chance to thrive.</p>
+            </div>
+
+        </div>
+
+        <a href="about.html" class="btn">Discover Our Story ↗</a>
+
+    </div>
+
+</section>
+
+
+<!-- PROGRAMMES -->
+
+<section class="programme-section" id="programmes">
+
+    <div class="programme-header">
+
+        <div class="section-heading">
+            <span class="eyebrow">What We Do</span>
+            <h2>Creating Change Where It Matters Most.</h2>
+            <p>Our programmes focus on empowering people, improving opportunities and building sustainable communities.</p>
+        </div>
+
+        <div class="programme-arrows">
+            <button id="programmePrev" aria-label="Previous programmes">‹</button>
+            <button id="programmeNext" aria-label="Next programmes">›</button>
+        </div>
+
+    </div>
+
+
+    <div class="programme-window">
+        <div class="programme-track" id="programmeTrack">
+
+            <article class="programme-card">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=85" alt="Education programme">
+                <h3>Education</h3>
+                <p>Creating access to quality learning, educational resources and opportunities for children.</p>
+                <a href="campaigns.html">Explore Programme ↗</a>
+            </article>
+
+            <article class="programme-card">
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=85" alt="Healthcare programme">
+                <h3>Healthcare</h3>
+                <p>Encouraging healthier communities through healthcare awareness and essential support.</p>
+                <a href="campaigns.html">Explore Programme ↗</a>
+            </article>
+
+            <article class="programme-card">
+                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=85" alt="Women empowerment programme">
+                <h3>Women Empowerment</h3>
+                <p>Supporting women through skills, education, confidence and economic opportunities.</p>
+                <a href="campaigns.html">Explore Programme ↗</a>
+            </article>
+
+            <article class="programme-card">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=85" alt="Youth livelihood programme">
+                <h3>Livelihood</h3>
+                <p>Building practical skills and creating pathways towards sustainable employment.</p>
+                <a href="campaigns.html">Explore Programme ↗</a>
+            </article>
+
+        </div>
+    </div>
+
+</section>
+
+
+<!-- IMPACT -->
+
+<section class="impact-section">
+
+    <div class="section-heading center reveal">
+        <span class="eyebrow">Our Impact</span>
+        <h2>Every Action Creates a Ripple of Change.</h2>
+        <p>Real progress begins with people who believe that a better future is possible.</p>
+    </div>
+
+
+    <div class="impact-grid reveal">
+
+        <div class="impact-card">
+            <h3><span class="counter" data-target="4">0</span>M+</h3>
+            <p>Donations Raised</p>
+        </div>
+
+        <div class="impact-card">
+            <h3><span class="counter" data-target="10">0</span>K+</h3>
+            <p>People Supported</p>
+        </div>
+
+        <div class="impact-card">
+            <h3><span class="counter" data-target="137">0</span>+</h3>
+            <p>Projects Completed</p>
+        </div>
+
+        <div class="impact-card">
+            <h3><span class="counter" data-target="312">0</span>+</h3>
+            <p>Volunteers</p>
+        </div>
+
+    </div>
+
+
+    <div class="impact-message reveal">
+
+        <h3>Small Contributions. Extraordinary Possibilities.</h3>
+
+        <p>
+            Change does not happen overnight. It happens through the kindness of individuals, the dedication of volunteers and the collective strength of communities.
+            Together, we can help create opportunities that last for generations.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CAMPAIGNS -->
+
+<section class="campaign-section" id="campaigns">
+
+    <div class="section-heading center reveal">
+        <span class="eyebrow">Be Part of the Movement</span>
+        <h2>Our Featured Campaigns.</h2>
+        <p>Every cause represents a chance to make someone's life better.</p>
+    </div>
+
+
+    <div class="campaign-grid reveal">
+
+        <article class="campaign-card">
+            <img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=800&q=85" alt="Children in education programme">
+            <span class="campaign-label">Education</span>
+            <h3>Let Every Child Learn</h3>
+            <p>Help children access learning resources and discover the power of education.</p>
+            <a href="campaigns.html">Discover Campaign ↗</a>
+        </article>
+
+
+        <article class="campaign-card">
+            <img src="https://images.unsplash.com/photo-1489493585363-d69421e0edd3?auto=format&fit=crop&w=800&q=85" alt="Child and community health support">
+            <span class="campaign-label">Healthcare</span>
+            <h3>Health for Every Family</h3>
+            <p>Support healthier communities through awareness and essential healthcare initiatives.</p>
+            <a href="campaigns.html">Discover Campaign ↗</a>
+        </article>
+
+
+        <article class="campaign-card">
+            <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=85" alt="Volunteers supporting a community">
+            <span class="campaign-label">Community</span>
+            <h3>Stronger Together</h3>
+            <p>Bring people together to create lasting opportunities for families and communities.</p>
+            <a href="campaigns.html">Discover Campaign ↗</a>
+        </article>
+
+    </div>
+
+
+    <div style="text-align:center;margin-top:35px;">
+        <a href="campaigns.html" class="btn">View All Campaigns ↗</a>
+    </div>
+
+</section>
+<!-- DONATION BANNER -->
+
+<section class="quote-banner reveal">
+
+    <div>
+        <h2>Be the Reason Someone Smiles Today.</h2>
+        <p>Your support can help turn hope into opportunity.</p>
+    </div>
+
+    <a href="donate.html" class="btn">Donate & Make a Difference ↗</a>
+
+</section>
+
+
+<!-- STORIES -->
+
+<section class="stories-section" id="stories">
+
+    <div class="programme-header">
+
+        <div class="section-heading">
+            <span class="eyebrow">Voices of Change</span>
+            <h2>Stories That Inspire Us.</h2>
+            <p>Behind every initiative is a story of courage, opportunity and hope.</p>
+        </div>
+
+        <div class="story-arrows">
+            <button id="storyPrev" aria-label="Previous stories">‹</button>
+            <button id="storyNext" aria-label="Next stories">›</button>
+        </div>
+
+    </div>
+
+
+    <div class="story-window">
+        <div class="story-track" id="storyTrack">
+
+            <article class="story-card">
+                <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=85" alt="Child portrait">
+                <h3>A New Beginning Through Education</h3>
+                <p>Education can open doors to opportunities and inspire children to dream beyond limitations.</p>
+            </article>
+
+            <article class="story-card">
+                <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=800&q=85" alt="Volunteers">
+                <h3>The Power of People Coming Together</h3>
+                <p>Community participation can bring meaningful support to people who need it most.</p>
+            </article>
+
+            <article class="story-card">
+                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=85" alt="Women working together">
+                <h3>Creating Opportunities for Women</h3>
+                <p>Empowerment starts with access to education, skills and the confidence to lead.</p>
+            </article>
+
+        </div>
+    </div>
+
+</section>
+
+
+<!-- TESTIMONIAL -->
+
+<section class="testimonial reveal">
+
+    <div class="quote-mark">“</div>
+
+    <h2>
+        When we stand together, even the smallest act of kindness can create the biggest change.
+    </h2>
+
+    <p>UNITED — Together for a Better Tomorrow</p>
+
+</section>
+
+
+<!-- JOIN SECTION -->
+
+<section class="join-section">
+
+    <div>
+        <span class="eyebrow">Your Journey Starts Here</span>
+        <h2>One World. Many Hands. Endless Possibilities.</h2>
+        <p>Become part of a movement that believes in a better tomorrow.</p>
+    </div>
+
+    <a href="donate.html" class="btn">Join the Movement ↗</a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer" id="contact">
+
+    <div class="footer-grid">
+
+        <div>
+            <div class="footer-logo">UNITED.</div>
+            <p>Dedicated to empowering lives, inspiring hope and creating meaningful change through collective action.</p>
+        </div>
+
+        <div>
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="#programmes">Our Work</a>
+            <a href="#stories">Our Stories</a>
+        </div>
+
+        <div>
+            <h4>Our Causes</h4>
+            <a href="campaigns.html">Education</a>
+            <a href="campaigns.html">Healthcare</a>
+            <a href="campaigns.html">Women Empowerment</a>
+            <a href="campaigns.html">Community</a>
+        </div>
+
+        <div>
+            <h4>Get Involved</h4>
+            <a href="donate.html">Donate Now</a>
+            <a href="about.html">Our Mission</a>
+            <a href="#contact">Volunteer</a>
+            <a href="mailto:hello@united.org">Contact Us</a>
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+        <p>© 2026 UNITED. All Rights Reserved.</p>
+        <p>Made with compassion. Built for change. ✳</p>
+    </div>
+
+</footer>
+
+</div>
+</div>
+
+
+<script>
+"use strict";
+
+/* MOBILE NAVIGATION */
+
+/* UNITED RIGHT SIDE HAMBURGER NAVIGATION */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+const menuOverlay = document.getElementById("menuOverlay");
+const menuClose = document.getElementById("menuClose");
+
+function openMenu() {
+
+    navLinks.classList.add("open");
+    menuOverlay.classList.add("active");
+    menuToggle.classList.add("active");
+
+    menuToggle.setAttribute("aria-expanded", "true");
+    menuToggle.setAttribute("aria-label", "Close navigation");
+
+    document.body.style.overflow = "hidden";
+
+}
+
+function closeMenu() {
+
+    navLinks.classList.remove("open");
+    menuOverlay.classList.remove("active");
+    menuToggle.classList.remove("active");
+
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation");
+
+    document.body.style.overflow = "";
+
+}
+
+menuToggle.addEventListener("click", () => {
+
+    if (navLinks.classList.contains("open")) {
+        closeMenu();
+    } else {
+        openMenu();
+    }
+
+});
+
+menuClose.addEventListener("click", closeMenu);
+
+menuOverlay.addEventListener("click", closeMenu);
+
+navLinks.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", closeMenu);
+
+});
+
+document.addEventListener("keydown", event => {
+
+    if (event.key === "Escape") {
+        closeMenu();
+    }
+
+});
+
+
+/* HERO SLIDER */
+
+const slides = Array.from(document.querySelectorAll(".slide"));
+
+const counter = document.getElementById("slideCounter");
+const progress = document.getElementById("slideProgress");
+const heroSlider = document.getElementById("heroSlider");
+
+const reduceMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+);
+
+let currentSlide = Math.max(
+    0,
+    slides.findIndex(slide => slide.classList.contains("active"))
+);
+
+let heroTimer = null;
+let heroPaused = false;
+
+const HERO_INTERVAL = 5000;
+
+
+function restartProgress() {
+
+    if (!progress) return;
+
+    progress.style.animation = "none";
+
+    void progress.offsetWidth;
+
+    progress.style.animation = reduceMotion.matches
+        ? "none"
+        : `progress ${HERO_INTERVAL}ms linear forwards`;
+
+}
+
+
+function showSlide(index) {
+
+    if (!slides.length) return;
+
+    slides[currentSlide].classList.remove("active");
+
+    currentSlide = (index + slides.length) % slides.length;
+
+    slides[currentSlide].classList.add("active");
+
+    if (counter) {
+
+        counter.textContent =
+            `0${currentSlide + 1} / 0${slides.length}`;
+
+    }
+
+    restartProgress();
+
+}
+
+
+function stopHeroSlider() {
+
+    if (heroTimer !== null) {
+
+        window.clearInterval(heroTimer);
+
+        heroTimer = null;
+
+    }
+
+}
+
+
+function startHeroSlider() {
+
+    stopHeroSlider();
+
+    if (
+        slides.length < 2 ||
+        heroPaused ||
+        document.hidden ||
+        reduceMotion.matches
+    ) return;
+
+    restartProgress();
+
+    heroTimer = window.setInterval(() => {
+
+        showSlide(currentSlide + 1);
+
+    }, HERO_INTERVAL);
+
+}
+
+
+document.getElementById("nextSlide")?.addEventListener("click", () => {
+
+    showSlide(currentSlide + 1);
+
+    startHeroSlider();
+
+});
+
+
+document.getElementById("prevSlide")?.addEventListener("click", () => {
+
+    showSlide(currentSlide - 1);
+
+    startHeroSlider();
+
+});
+
+
+/* PAUSE SLIDER ON HOVER AND KEYBOARD FOCUS */
+
+if (heroSlider) {
+
+    heroSlider.addEventListener("mouseenter", () => {
+
+        heroPaused = true;
+
+        stopHeroSlider();
+
+    });
+
+
+    heroSlider.addEventListener("mouseleave", () => {
+
+        heroPaused = false;
+
+        startHeroSlider();
+
+    });
+
+
+    heroSlider.addEventListener("focusin", () => {
+
+        heroPaused = true;
+
+        stopHeroSlider();
+
+    });
+
+
+    heroSlider.addEventListener("focusout", event => {
+
+        if (!heroSlider.contains(event.relatedTarget)) {
+
+            heroPaused = false;
+
+            startHeroSlider();
+
+        }
+
+    });
+
+}
+
+
+/* REDUCED MOTION SUPPORT */
+
+reduceMotion.addEventListener?.("change", () => {
+
+    if (reduceMotion.matches) {
+
+        stopHeroSlider();
+
+        if (progress) {
+            progress.style.animation = "none";
+        }
+
+    } else {
+
+        startHeroSlider();
+
+    }
+
+});
+
+
+startHeroSlider();
+
+
+/* RESPONSIVE HORIZONTAL SLIDERS */
+
+function createSlider(trackId, prevId, nextId) {
+
+    const track = document.getElementById(trackId);
+
+    const prev = document.getElementById(prevId);
+
+    const next = document.getElementById(nextId);
+
+    if (
+        !track ||
+        !prev ||
+        !next ||
+        !track.children.length
+    ) return;
+
+    let position = 0;
+
+    let resizeFrame = null;
+
+
+    function getVisible() {
+
+        if (window.innerWidth <= 650) return 1;
+
+        if (window.innerWidth <= 950) return 2;
+
+        return 3;
+
+    }
+
+
+    function update() {
+
+        const cards = track.children;
+
+        const visible = getVisible();
+
+        const maxPosition = Math.max(
+            0,
+            cards.length - visible
+        );
+
+        position = Math.min(position, maxPosition);
+
+        const cardWidth =
+            cards[0].getBoundingClientRect().width;
+
+        const gap = parseFloat(
+            getComputedStyle(track).columnGap ||
+            getComputedStyle(track).gap
+        ) || 0;
+
+        track.style.transform =
+            `translate3d(-${position * (cardWidth + gap)}px, 0, 0)`;
+
+        prev.disabled = maxPosition === 0;
+
+        next.disabled = maxPosition === 0;
+
+        prev.setAttribute(
+            "aria-disabled",
+            String(maxPosition === 0)
+        );
+
+        next.setAttribute(
+            "aria-disabled",
+            String(maxPosition === 0)
+        );
+
+    }
+
+
+    next.addEventListener("click", () => {
+
+        const maxPosition = Math.max(
+            0,
+            track.children.length - getVisible()
+        );
+
+        position = position >= maxPosition
+            ? 0
+            : position + 1;
+
+        update();
+
+    });
+
+
+    prev.addEventListener("click", () => {
+
+        const maxPosition = Math.max(
+            0,
+            track.children.length - getVisible()
+        );
+
+        position = position <= 0
+            ? maxPosition
+            : position - 1;
+
+        update();
+
+    });
+
+
+    window.addEventListener("resize", () => {
+
+        cancelAnimationFrame(resizeFrame);
+
+        resizeFrame = requestAnimationFrame(update);
+
+    }, { passive: true });
+
+
+    if ("ResizeObserver" in window) {
+
+        const observer = new ResizeObserver(update);
+
+        observer.observe(track.parentElement);
+
+    }
+
+
+    update();
+
+}
+
+
+createSlider(
+    "programmeTrack",
+    "programmePrev",
+    "programmeNext"
+);
+
+createSlider(
+    "storyTrack",
+    "storyPrev",
+    "storyNext"
+);
+
+
+/* SCROLL REVEAL — FALLBACK FOR OLDER BROWSERS */
+
+const revealElements = document.querySelectorAll(".reveal");
+
+
+if (
+    "IntersectionObserver" in window &&
+    !reduceMotion.matches
+) {
+
+    const revealObserver = new IntersectionObserver(
+        (entries, observer) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("show");
+
+                    observer.unobserve(entry.target);
+
+                }
+
+            });
+
+        },
+        { threshold: 0.12 }
+    );
+
+
+    revealElements.forEach(element => {
+
+        revealObserver.observe(element);
+
+    });
+
+} else {
+
+    revealElements.forEach(element => {
+
+        element.classList.add("show");
+
+    });
+
+}
+
+
+/* ANIMATED IMPACT COUNTERS */
+
+const counterElements = document.querySelectorAll(".counter");
+
+
+function animateCounter(element) {
+
+    const target = Number(element.dataset.target);
+
+    if (!Number.isFinite(target)) return;
+
+    const duration = 1600;
+
+    const startTime = performance.now();
+
+
+    function step(now) {
+
+        const progressValue = Math.min(
+            (now - startTime) / duration,
+            1
+        );
+
+        const eased = 1 - Math.pow(
+            1 - progressValue,
+            3
+        );
+
+        element.textContent = String(
+            Math.floor(target * eased)
+        );
+
+
+        if (progressValue < 1) {
+
+            requestAnimationFrame(step);
+
+        } else {
+
+            element.textContent = String(target);
+
+        }
+
+    }
+
+
+    if (reduceMotion.matches) {
+
+        element.textContent = String(target);
+
+    } else {
+
+        requestAnimationFrame(step);
+
+    }
+
+}
+
+
+if ("IntersectionObserver" in window) {
+
+    const counterObserver = new IntersectionObserver(
+        (entries, observer) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    animateCounter(entry.target);
+
+                    observer.unobserve(entry.target);
+
+                }
+
+            });
+
+        },
+        { threshold: 0.35 }
+    );
+
+
+    counterElements.forEach(element => {
+
+        counterObserver.observe(element);
+
+    });
+
+} else {
+
+    counterElements.forEach(animateCounter);
+
+}
+
+
+/* PAUSE AUTOPLAY WHEN THE TAB IS NOT VISIBLE */
+
+document.addEventListener("visibilitychange", () => {
+
+    if (document.hidden) {
+
+        stopHeroSlider();
+
+    } else {
+
+        startHeroSlider();
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
