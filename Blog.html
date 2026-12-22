@@ -1,0 +1,2299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Blog | UNITED – Stories That Inspire Change</title>
+
+<meta name="description" content="Explore ideas, perspectives and inspiring stories from UNITED. Discover the people and possibilities behind meaningful change.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<style>
+
+/* =================================
+   01. GLOBAL STYLES
+================================= */
+
+:root {
+    --green: #347b43;
+    --dark: #173b29;
+    --lime: #b8e8a8;
+    --pale: #f1f7ed;
+    --grey: #707c73;
+    --white: #ffffff;
+    --black: #18251c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fbfcf9;
+    color: var(--black);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+::selection {
+    background: var(--lime);
+    color: var(--dark);
+}
+
+
+/* =================================
+   02. NAVBAR
+   SAME STRUCTURE AS INDEX.HTML
+================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 20px rgba(0,0,0,0.04);
+}
+
+.logo {
+    text-decoration: none;
+    color: var(--dark);
+    font-family: 'Manrope', sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark);
+    font-size: 12px;
+    font-weight: 600;
+    transition: color .3s ease;
+    white-space: nowrap;
+}
+
+.nav-links a:hover {
+    color: var(--green);
+}
+
+.nav-links .nav-donate {
+    background: var(--green);
+    color: white;
+    padding: 14px 22px;
+    border-radius: 3px;
+    transition: background .3s ease, transform .3s ease;
+}
+
+.nav-links .nav-donate:hover {
+    background: var(--dark);
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   03. HERO SECTION
+================================= */
+
+.blog-hero {
+    min-height: 650px;
+    padding: 85px 8%;
+    background: #f2f5ed;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Oversized background number */
+
+.blog-hero::before {
+    content: "01";
+    position: absolute;
+    right: 3%;
+    bottom: -115px;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 330px;
+    font-weight: 800;
+
+    color: rgba(52,123,67,.035);
+    pointer-events: none;
+}
+
+
+/* Hero text */
+
+.hero-content {
+    max-width: 610px;
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 28px;
+    height: 2px;
+    background: var(--green);
+}
+
+.blog-hero h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(48px, 6vw, 79px);
+    line-height: 1.08;
+    letter-spacing: -5px;
+    font-weight: 800;
+
+    color: var(--dark);
+    margin: 28px 0;
+}
+
+.blog-hero h1 span {
+    color: var(--green);
+    font-style: italic;
+    font-weight: 500;
+}
+
+.hero-description {
+    max-width: 470px;
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.hero-bottom {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 16px 22px;
+
+    background: var(--dark);
+    color: white;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    transition: .35s ease;
+}
+
+.hero-button span {
+    font-size: 18px;
+    transition: transform .3s ease;
+}
+
+.hero-button:hover {
+    background: var(--green);
+    transform: translateY(-4px);
+}
+
+.hero-button:hover span {
+    transform: translate(4px,-4px);
+}
+
+.hero-note {
+    font-size: 9px;
+    color: var(--grey);
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+
+/* =================================
+   04. HERO IMAGE COLLAGE
+================================= */
+
+.hero-visual {
+    height: 465px;
+    width: 100%;
+    max-width: 540px;
+
+    justify-self: end;
+    position: relative;
+}
+
+/* Main image */
+
+.hero-photo-main {
+    position: absolute;
+    width: 77%;
+    height: 83%;
+    top: 0;
+    right: 0;
+    overflow: hidden;
+}
+
+.hero-photo-main img,
+.hero-photo-small img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .8s ease;
+}
+
+.hero-photo-main:hover img,
+.hero-photo-small:hover img {
+    transform: scale(1.07);
+}
+
+/* Overlapping image */
+
+.hero-photo-small {
+    position: absolute;
+    width: 47%;
+    height: 48%;
+    bottom: 0;
+    left: 0;
+
+    border: 9px solid #f2f5ed;
+    overflow: hidden;
+    z-index: 2;
+}
+
+/* Floating stamp */
+
+.hero-stamp {
+    position: absolute;
+    right: 0;
+    bottom: 28px;
+    z-index: 3;
+
+    padding: 17px 20px;
+    background: var(--lime);
+    color: var(--dark);
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    animation: stampFloat 4s ease-in-out infinite;
+}
+
+.hero-stamp span {
+    font-family: 'Manrope', sans-serif;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -3px;
+}
+
+.hero-stamp p {
+    font-size: 9px;
+    line-height: 1.6;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.hero-image-caption {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    margin-top: 13px;
+
+    font-size: 8px;
+    font-weight: 800;
+    color: var(--grey);
+    letter-spacing: 1.6px;
+}
+
+@keyframes stampFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-9px);
+    }
+}
+
+
+/* =================================
+   05. FEATURED STORY
+================================= */
+
+.featured-section {
+    padding: 105px 9%;
+    background: #ffffff;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(35px, 4vw, 50px);
+    line-height: 1.15;
+    letter-spacing: -2.5px;
+
+    color: var(--dark);
+    margin-top: 16px;
+}
+
+.section-heading > p {
+    max-width: 280px;
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* Featured layout */
+
+.featured-card {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+
+    background: #f0f5ec;
+    min-height: 430px;
+
+    overflow: hidden;
+}
+
+.featured-image {
+    position: relative;
+    overflow: hidden;
+    min-height: 420px;
+}
+
+.featured-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 420px;
+
+    object-fit: cover;
+    display: block;
+
+    transition: transform .8s ease;
+}
+
+.featured-card:hover .featured-image img {
+    transform: scale(1.06);
+}
+
+.image-label {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+
+    padding: 10px 15px;
+
+    background: var(--lime);
+    color: var(--dark);
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.featured-copy {
+    padding: 55px 9%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.story-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.story-meta span {
+    width: 5px;
+    height: 5px;
+    background: var(--green);
+    border-radius: 50%;
+}
+
+.featured-copy h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(28px, 3vw, 41px);
+    line-height: 1.2;
+    letter-spacing: -1.7px;
+
+    color: var(--dark);
+    margin: 22px 0;
+}
+
+.featured-copy p {
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.read-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+
+    width: fit-content;
+    margin-top: 30px;
+
+    color: var(--dark);
+    font-size: 11px;
+    font-weight: 800;
+
+    border-bottom: 1px solid var(--green);
+    padding-bottom: 9px;
+
+    transition: gap .3s ease;
+}
+
+.read-link:hover {
+    gap: 24px;
+}
+
+
+/* =================================
+   06. JOURNAL SECTION
+================================= */
+
+.journal-section {
+    padding: 100px 9%;
+    background: #f5f8f2;
+}
+
+.journal-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.journal-top h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(36px, 4vw, 52px);
+
+    color: var(--dark);
+    letter-spacing: -2.5px;
+    margin-top: 15px;
+}
+
+.journal-top p {
+    max-width: 350px;
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* =================================
+   07. CATEGORY FILTER
+================================= */
+
+.category-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 42px;
+}
+
+.filter-btn {
+    border: 1px solid #dce6d9;
+    background: transparent;
+
+    padding: 11px 19px;
+
+    color: var(--grey);
+    font-size: 10px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--dark);
+    color: white;
+    border-color: var(--dark);
+}
+
+
+/* =================================
+   08. ARTICLE GRID
+================================= */
+
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 34px 23px;
+}
+
+.article-card {
+    background: #ffffff;
+    overflow: hidden;
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease;
+}
+
+.article-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(23,59,41,.09);
+}
+
+.article-card.hide {
+    display: none;
+}
+
+/* Article image */
+
+.article-image {
+    height: 240px;
+    overflow: hidden;
+    position: relative;
+    background: var(--pale);
+}
+
+.article-image img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform .7s ease;
+}
+
+.article-card:hover .article-image img {
+    transform: scale(1.08);
+}
+
+.article-number {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+
+    width: 37px;
+    height: 37px;
+    border-radius: 50%;
+
+    background: var(--lime);
+    color: var(--dark);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 11px;
+    font-weight: 800;
+}
+
+
+/* Article details */
+
+.article-copy {
+    padding: 24px 22px 26px;
+}
+
+.article-category {
+    color: var(--green);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+    text-transform: uppercase;
+}
+
+.article-copy h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 21px;
+    line-height: 1.35;
+    letter-spacing: -.7px;
+
+    color: var(--dark);
+    margin: 13px 0;
+
+    transition: color .3s ease;
+}
+
+.article-card:hover .article-copy h3 {
+    color: var(--green);
+}
+
+.article-copy p {
+    font-size: 12px;
+    color: var(--grey);
+    line-height: 1.9;
+}
+
+.article-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 23px;
+    padding-top: 17px;
+
+    border-top: 1px solid #e7ede4;
+}
+
+.article-bottom span {
+    font-size: 10px;
+    color: var(--grey);
+}
+
+.article-bottom button {
+    border: none;
+    background: transparent;
+
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 800;
+
+    cursor: pointer;
+}
+
+.article-bottom button span {
+    color: var(--green);
+    font-size: 15px;
+    margin-left: 5px;
+
+    transition: margin .3s ease;
+}
+
+.article-bottom button:hover span {
+    margin-left: 10px;
+}
+
+
+/* =================================
+   09. EDITORIAL QUOTE
+================================= */
+
+.quote-section {
+    padding: 110px 9%;
+    background: var(--dark);
+    color: white;
+
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.quote-section::before,
+.quote-section::after {
+    content: "";
+
+    position: absolute;
+    width: 230px;
+    height: 230px;
+
+    border: 1px solid rgba(184,232,168,.16);
+    border-radius: 50%;
+}
+
+.quote-section::before {
+    top: -130px;
+    left: -80px;
+}
+
+.quote-section::after {
+    right: -100px;
+    bottom: -130px;
+}
+
+.quote-mark {
+    font-family: Georgia, serif;
+    color: var(--lime);
+    font-size: 75px;
+    line-height: .8;
+}
+
+.quote-section blockquote {
+    max-width: 850px;
+    margin: 25px auto;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(26px, 4vw, 45px);
+
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -1.7px;
+}
+
+.quote-section blockquote span {
+    color: var(--lime);
+    font-style: italic;
+}
+
+.quote-caption {
+    margin-top: 25px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #b8c8ba;
+}
+
+
+/* =================================
+   10. SHARE YOUR STORY
+================================= */
+
+.story-cta {
+    padding: 105px 9%;
+    background: #f1f7ed;
+}
+
+.story-cta-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+
+    padding: 55px 6%;
+
+    border: 1px solid #dcead7;
+    background: #ffffff;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.story-cta-copy {
+    max-width: 650px;
+    position: relative;
+    z-index: 2;
+}
+
+.story-cta h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(34px, 4vw, 51px);
+    line-height: 1.16;
+    letter-spacing: -2.5px;
+
+    color: var(--dark);
+    margin: 16px 0;
+}
+
+.story-cta p {
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 480px;
+}
+
+.cta-circle {
+    width: 145px;
+    min-width: 145px;
+    height: 145px;
+
+    background: var(--lime);
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--dark);
+    font-size: 48px;
+
+    transition: transform .5s ease;
+}
+
+.story-cta-inner:hover .cta-circle {
+    transform: rotate(-35deg) scale(1.08);
+}
+
+
+/* =================================
+   11. FOOTER
+================================= */
+
+.footer {
+    padding: 65px 9% 25px;
+    background: #112e20;
+    color: white;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+    gap: 45px;
+    flex-wrap: wrap;
+    padding-bottom: 45px;
+}
+
+.footer-brand {
+    max-width: 310px;
+}
+
+.footer-logo {
+    font-family: 'Manrope', sans-serif;
+    font-size: 31px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.footer-logo span {
+    color: var(--lime);
+}
+
+.footer-brand p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: #b4c5b8;
+    margin-top: 17px;
+}
+
+.footer-column h4 {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+
+    color: var(--lime);
+    text-transform: uppercase;
+}
+
+.footer-column a {
+    display: block;
+    width: fit-content;
+
+    color: #c4d0c7;
+    font-size: 12px;
+    margin-bottom: 13px;
+
+    transition: .3s ease;
+}
+
+.footer-column a:hover {
+    color: var(--lime);
+    transform: translateX(4px);
+}
+
+.footer-bottom {
+    padding-top: 23px;
+    border-top: 1px solid rgba(255,255,255,.13);
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    color: #a8b9ac;
+    font-size: 10px;
+}
+
+
+/* =================================
+   12. ARTICLE READING POPUP
+================================= */
+
+.story-dialog {
+    width: min(600px, calc(100% - 30px));
+    max-height: 85vh;
+
+    margin: auto;
+    padding: 45px;
+
+    border: none;
+    background: #fbfcf9;
+    color: var(--dark);
+}
+
+.story-dialog::backdrop {
+    background: rgba(9,30,19,.72);
+    backdrop-filter: blur(5px);
+}
+
+.dialog-close {
+    float: right;
+
+    border: none;
+    background: var(--pale);
+
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+
+    font-size: 21px;
+    cursor: pointer;
+}
+
+.story-dialog .article-category {
+    display: block;
+    margin-top: 35px;
+}
+
+.story-dialog h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin: 15px 0;
+}
+
+.story-dialog p {
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 2;
+    margin-top: 15px;
+}
+
+
+/* =================================
+   13. SCROLL ANIMATIONS
+================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.delay-1 {
+    transition-delay: .12s;
+}
+
+.delay-2 {
+    transition-delay: .24s;
+}
+
+.delay-3 {
+    transition-delay: .36s;
+}
+
+
+/* =================================
+   14. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1050px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .article-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 850px) {
+
+    .blog-hero {
+        grid-template-columns: 1fr;
+        gap: 55px;
+        padding: 75px 7%;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 600px;
+        justify-self: center;
+    }
+
+    .blog-hero h1 {
+        font-size: clamp(48px, 9vw, 70px);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    /* Navbar */
+
+    .navbar {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 17px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 13px 17px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .nav-links .nav-donate {
+        padding: 10px 13px;
+    }
+
+    /* Hero */
+
+    .blog-hero {
+        padding: 65px 7%;
+    }
+
+    .blog-hero h1 {
+        font-size: clamp(48px, 11vw, 70px);
+        letter-spacing: -3px;
+    }
+
+    .hero-visual {
+        height: 340px;
+    }
+
+    .hero-photo-small {
+        border-width: 6px;
+    }
+
+    .hero-stamp {
+        padding: 12px;
+    }
+
+    .hero-stamp span {
+        font-size: 26px;
+    }
+
+    .hero-image-caption {
+        font-size: 7px;
+    }
+
+    /* Featured */
+
+    .featured-section,
+    .journal-section,
+    .story-cta {
+        padding: 70px 7%;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .featured-card {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-image,
+    .featured-image img {
+        min-height: 300px;
+        height: 300px;
+    }
+
+    .featured-copy {
+        padding: 35px 27px;
+    }
+
+    /* Journal */
+
+    .journal-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .article-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .article-image {
+        height: 250px;
+    }
+
+    /* Quote */
+
+    .quote-section {
+        padding: 85px 7%;
+    }
+
+    /* CTA */
+
+    .story-cta-inner {
+        padding: 35px 25px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .cta-circle {
+        width: 90px;
+        min-width: 90px;
+        height: 90px;
+        font-size: 33px;
+    }
+
+    /* Footer */
+
+    .footer {
+        padding: 55px 7% 25px;
+    }
+
+    .footer-main {
+        gap: 35px;
+    }
+
+    /* Popup */
+
+    .story-dialog {
+        padding: 30px 23px;
+    }
+
+}
+
+
+@media (max-width: 380px) {
+
+    .nav-links {
+        gap: 11px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+    }
+
+    .filter-btn {
+        padding: 9px 12px;
+    }
+
+}
+
+
+/* =================================
+   15. REDUCED MOTION ACCESSIBILITY
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+
+    .hero-stamp {
+        animation: none;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =================================
+     NAVBAR
+     SAME HTML AS INDEX.HTML
+================================= -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        ◉ UNITED<span>.</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+
+        
+<a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="our-work.html">Our Work⌄</a>
+
+        <a href="Blog.html">Blog⌄</a>
+
+        <a href="campaigns.html">Campaign</a>
+
+        <a href="contact.html">Contact</a>
+
+        
+
+        <a href="Donate.html" class="nav-donate">Donate Now</a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =================================
+     HERO SECTION
+================================= -->
+
+<section class="blog-hero">
+
+    <div class="hero-content reveal">
+
+        <span class="eyebrow">
+            UNITED / THE JOURNAL / 01
+        </span>
+
+        <h1>
+            Behind every<br>
+            change, there is<br>
+            a <span>story.</span>
+        </h1>
+
+        <p class="hero-description">
+
+            A space for meaningful thoughts, inspiring perspectives
+            and stories that deserve to be heard. Discover the
+            people, ideas and everyday moments that remind us
+            what positive change can look like.
+
+        </p>
+
+        <div class="hero-bottom">
+
+            <a href="#campaigns" class="hero-button">
+
+                EXPLORE THE JOURNAL
+
+                <span>↗</span>
+
+            </a>
+
+            <span class="hero-note">
+                PEOPLE · PURPOSE · POSSIBILITY
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- IMAGE COLLAGE -->
+
+    <div class="hero-visual reveal">
+
+        <div class="hero-photo-main">
+
+            <img
+                src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1100&q=85"
+                alt="People coming together as a community"
+                fetchpriority="high"
+            >
+
+        </div>
+
+
+        <div class="hero-photo-small">
+
+            <img
+                src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=85"
+                alt="People sharing a meaningful moment"
+                loading="lazy"
+            >
+
+        </div>
+
+
+        <div class="hero-stamp">
+
+            <span>U.</span>
+
+            <p>
+                STORIES<br>
+                THAT MATTER
+            </p>
+
+        </div>
+
+
+        <div class="hero-image-caption">
+            A DIFFERENT PERSPECTIVE. A SHARED PURPOSE.
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================
+     FEATURED STORY
+================================= -->
+
+<section class="featured-section">
+
+    <div class="section-heading reveal">
+
+        <div>
+
+            <span class="eyebrow">
+                A STORY TO BEGIN WITH
+            </span>
+
+            <h2>
+                In the Spotlight.
+            </h2>
+
+        </div>
+
+
+        <p>
+
+            Some stories deserve more than a passing moment.
+            Here is one idea worth taking with you.
+
+        </p>
+
+    </div>
+
+
+
+    <div class="featured-card reveal">
+
+        <div class="featured-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1200&q=85"
+                alt="People sharing a moment together"
+                loading="lazy"
+            >
+
+            <span class="image-label">
+                FEATURED STORY
+            </span>
+
+        </div>
+
+
+        <div class="featured-copy">
+
+            <div class="story-meta">
+
+                COMMUNITY
+
+                <span></span>
+
+                A UNITED PERSPECTIVE
+
+            </div>
+
+
+            <h3>
+                The Beautiful Things That Happen When We Come Together.
+            </h3>
+
+
+            <p>
+
+                A community is built through more than shared spaces.
+                It grows through understanding, encouragement and
+                the willingness to stand beside one another.
+                Sometimes, the smallest moments of connection
+                can inspire the biggest possibilities.
+
+            </p>
+
+
+            <a href="#community-story" class="read-link">
+
+                DISCOVER THE STORY
+
+                <span>↗</span>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================
+     JOURNAL / ARTICLES
+================================= -->
+
+<section class="journal-section" id="campaigns">
+
+
+    <div class="journal-top reveal">
+
+        <div>
+
+            <span class="eyebrow">
+                EXPLORE THE JOURNAL
+            </span>
+
+            <h2>
+                Stories worth sharing.
+            </h2>
+
+        </div>
+
+
+        <p>
+
+            Different experiences. Different perspectives.
+            One shared belief that positive change is always
+            worth working towards.
+
+        </p>
+
+    </div>
+
+
+
+    <!-- CATEGORY FILTERS -->
+
+    <div class="category-filter reveal">
+
+        <button class="filter-btn active" data-filter="all">
+            All Stories
+        </button>
+
+        <button class="filter-btn" data-filter="community">
+            Community
+        </button>
+
+        <button class="filter-btn" data-filter="education">
+            Education
+        </button>
+
+        <button class="filter-btn" data-filter="wellbeing">
+            Wellbeing
+        </button>
+
+        <button class="filter-btn" data-filter="empowerment">
+            Empowerment
+        </button>
+
+    </div>
+
+
+
+    <!-- ARTICLE GRID -->
+
+    <div class="article-grid">
+
+
+        <!-- ARTICLE 01 -->
+
+        <article class="article-card reveal" data-category="community">
+
+            <div class="article-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=85"
+                    alt="People spending time together"
+                    loading="lazy"
+                >
+
+                <span class="article-number">01</span>
+
+            </div>
+
+
+            <div class="article-copy">
+
+                <span class="article-category">
+                    COMMUNITY
+                </span>
+
+                <h3>
+                    A Little Kindness Can Travel a Long Way.
+                </h3>
+
+                <p>
+
+                    Discover how thoughtful gestures and everyday
+                    connections can make people feel seen, supported
+                    and included.
+
+                </p>
+
+
+                <div class="article-bottom">
+
+                    <span>COMMUNITY NOTES</span>
+
+                    <button
+                        class="read-story"
+                        data-category="COMMUNITY"
+                        data-title="A Little Kindness Can Travel a Long Way"
+                        data-copy="Kindness does not always arrive through grand gestures. Sometimes it is a conversation, a helping hand or the decision to make room for someone else. These everyday choices help create communities where people feel welcomed, valued and supported.">
+
+                        Read Story <span>↗</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- ARTICLE 02 -->
+
+        <article class="article-card reveal delay-1" data-category="education">
+
+            <div class="article-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85"
+                    alt="Students learning together in a classroom"
+                    loading="lazy"
+                >
+
+                <span class="article-number">02</span>
+
+            </div>
+
+
+            <div class="article-copy">
+
+                <span class="article-category">
+                    EDUCATION
+                </span>
+
+                <h3>
+                    Every New Skill Opens Another Door.
+                </h3>
+
+                <p>
+
+                    Learning is not limited to classrooms.
+                    It is a lifelong journey that creates confidence,
+                    curiosity and new possibilities.
+
+                </p>
+
+
+                <div class="article-bottom">
+
+                    <span>LEARNING JOURNAL</span>
+
+                    <button
+                        class="read-story"
+                        data-category="EDUCATION"
+                        data-title="Every New Skill Opens Another Door"
+                        data-copy="A new skill can change the way someone sees the world and the opportunities around them. From reading and communication to practical knowledge, learning helps people explore choices, build confidence and take steps towards their aspirations.">
+
+                        Read Story <span>↗</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- ARTICLE 03 -->
+
+        <article class="article-card reveal delay-2" data-category="wellbeing">
+
+            <div class="article-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=85"
+                    alt="A person practising a healthy lifestyle"
+                    loading="lazy"
+                >
+
+                <span class="article-number">03</span>
+
+            </div>
+
+
+            <div class="article-copy">
+
+                <span class="article-category">
+                    WELLBEING
+                </span>
+
+                <h3>
+                    Wellbeing Begins With Being Heard.
+                </h3>
+
+                <p>
+
+                    A healthier community begins with awareness,
+                    access to support and the confidence to ask
+                    questions without hesitation.
+
+                </p>
+
+
+                <div class="article-bottom">
+
+                    <span>WELLBEING NOTES</span>
+
+                    <button
+                        class="read-story"
+                        data-category="WELLBEING"
+                        data-title="Wellbeing Begins With Being Heard"
+                        data-copy="Wellbeing is shaped by more than physical health. Feeling respected, understood and connected also matters. Creating welcoming spaces for conversations can help people share concerns, find support and become more aware of the resources around them.">
+
+                        Read Story <span>↗</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- ARTICLE 04 -->
+
+        <article class="article-card reveal" data-category="empowerment">
+
+            <div class="article-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=85"
+                    alt="People working together on an idea"
+                    loading="lazy"
+                >
+
+                <span class="article-number">04</span>
+
+            </div>
+
+
+            <div class="article-copy">
+
+                <span class="article-category">
+                    EMPOWERMENT
+                </span>
+
+                <h3>
+                    Confidence Grows When Opportunities Are Shared.
+                </h3>
+
+                <p>
+
+                    When people have room to develop their abilities,
+                    they can shape new goals and take ownership
+                    of their journeys.
+
+                </p>
+
+
+                <div class="article-bottom">
+
+                    <span>PEOPLE & PURPOSE</span>
+
+                    <button
+                        class="read-story"
+                        data-category="EMPOWERMENT"
+                        data-title="Confidence Grows When Opportunities Are Shared"
+                        data-copy="Opportunity can begin with someone recognising a person's potential and creating space for it to develop. Access to knowledge, practical experience and supportive networks can help people discover their strengths and move towards goals on their own terms.">
+
+                        Read Story <span>↗</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- ARTICLE 05 -->
+
+        <article class="article-card reveal delay-1" data-category="community">
+
+            <div class="article-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=900&q=85"
+                    alt="People joining hands for a shared purpose"
+                    loading="lazy"
+                >
+
+                <span class="article-number">05</span>
+
+            </div>
+
+
+            <div class="article-copy">
+
+                <span class="article-category">
+                    COMMUNITY
+                </span>
+
+                <h3>
+                    The Strength of Showing Up for Others.
+                </h3>
+
+                <p>
+
+                    Being present, listening carefully and sharing
+                    what we know can become meaningful contributions
+                    to the people around us.
+
+                </p>
+
+
+                <div class="article-bottom">
+
+                    <span>TOGETHER WE CAN</span>
+
+                    <button
+                        class="read-story"
+                        data-category="COMMUNITY"
+                        data-title="The Strength of Showing Up for Others"
+                        data-copy="Support often begins with presence. Giving someone our attention, offering to help or simply listening without judgement can create a sense of connection. Showing up consistently is one way people can turn shared intentions into meaningful relationships.">
+
+                        Read Story <span>↗</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- ARTICLE 06 -->
+
+        <article class="article-card reveal delay-2" data-category="education">
+
+            <div class="article-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=900&q=85"
+                    alt="A child reading a book"
+                    loading="lazy"
+                >
+
+                <span class="article-number">06</span>
+
+            </div>
+
+
+            <div class="article-copy">
+
+                <span class="article-category">
+                    EDUCATION
+                </span>
+
+                <h3>
+                    Let Curiosity Lead the Way.
+                </h3>
+
+                <p>
+
+                    The freedom to ask questions and explore ideas
+                    helps people discover interests and imagine
+                    new possibilities for themselves.
+
+                </p>
+
+
+                <div class="article-bottom">
+
+                    <span>FUTURE THINKING</span>
+
+                    <button
+                        class="read-story"
+                        data-category="EDUCATION"
+                        data-title="Let Curiosity Lead the Way"
+                        data-copy="Curiosity encourages people to look beyond what they already know. Every question can become the beginning of a new discovery. When learners are encouraged to explore, experiment and express ideas, learning becomes an active and personal experience.">
+
+                        Read Story <span>↗</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================
+     EDITORIAL QUOTE
+================================= -->
+
+<section class="quote-section reveal">
+
+    <div class="quote-mark">
+        “
+    </div>
+
+    <blockquote>
+
+        Change becomes meaningful when
+        <span>people become part of the story.</span>
+
+    </blockquote>
+
+    <p class="quote-caption">
+        THE IDEA BEHIND EVERY UNITED STORY
+    </p>
+
+</section>
+
+
+
+<!-- =================================
+     SHARE YOUR STORY
+================================= -->
+
+<section class="story-cta" id="community-story">
+
+    <div class="story-cta-inner reveal">
+
+
+        <div class="story-cta-copy">
+
+            <span class="eyebrow">
+                EVERY VOICE HAS A STORY
+            </span>
+
+            <h2>
+                Have a story that deserves to be heard?
+            </h2>
+
+            <p>
+
+                We believe meaningful experiences can inspire
+                others to think differently and take action.
+                Get in touch and share the story you would
+                like the world to hear.
+
+            </p>
+
+
+            <a href="contact.html" class="read-link">
+
+                SHARE YOUR STORY
+
+                <span>↗</span>
+
+            </a>
+
+        </div>
+
+
+        <div class="cta-circle">
+            ↗
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================
+     FOOTER
+================================= -->
+
+<footer class="footer" id="contact">
+
+
+    <div class="footer-main">
+
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="footer-logo">
+                ◉ UNITED<span>.</span>
+            </a>
+
+            <p>
+
+                Together, we can create opportunities,
+                strengthen communities and make meaningful
+                change possible.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+            <h4>Explore</h4>
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="our-work.html">Our Work</a>
+
+            <a href="blog.html">Blog</a>
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+            <h4>Get Involved</h4>
+
+            <a href="campaigns.html">Campaigns</a>
+
+            <a href="donate.html">Donate</a>
+
+            <a href="contact.html">Volunteer</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+            <h4>Connect</h4>
+
+            <a href="contact.html">Get in Touch</a>
+
+            <a href="contact.html">Share Your Story</a>
+
+            <a href="our-work.html">Our Initiatives</a>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <span>
+            © <span id="currentYear"></span> UNITED. All rights reserved.
+        </span>
+
+        <span>
+            TOGETHER WE CREATE CHANGE.
+        </span>
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- =================================
+     ARTICLE READING POPUP
+================================= -->
+
+<dialog class="story-dialog" id="storyDialog">
+
+    <button
+        class="dialog-close"
+        id="dialogClose"
+        aria-label="Close article">
+
+        ×
+
+    </button>
+
+
+    <span class="article-category" id="dialogCategory"></span>
+
+    <h2 id="dialogTitle"></h2>
+
+    <p id="dialogCopy"></p>
+
+</dialog>
+
+
+
+<!-- =================================
+     JAVASCRIPT
+================================= -->
+
+<script>
+
+
+/* =================================
+   01. SCROLL REVEAL ANIMATION
+================================= */
+
+const revealObserver = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("show");
+
+            revealObserver.unobserve(entry.target);
+
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+
+document.querySelectorAll(".reveal").forEach(element => {
+
+    revealObserver.observe(element);
+
+});
+
+
+
+/* =================================
+   02. ARTICLE CATEGORY FILTER
+================================= */
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+
+const articleCards = document.querySelectorAll(".article-card");
+
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+
+        filterButtons.forEach(btn => {
+
+            btn.classList.remove("active");
+
+        });
+
+
+        button.classList.add("active");
+
+
+        const selectedCategory = button.dataset.filter;
+
+
+        articleCards.forEach(card => {
+
+            const cardCategory = card.dataset.category;
+
+
+            if (
+                selectedCategory === "all" ||
+                selectedCategory === cardCategory
+            ) {
+
+                card.classList.remove("hide");
+
+
+                card.animate(
+                    [
+                        {
+                            opacity: 0,
+                            transform: "translateY(18px)"
+                        },
+                        {
+                            opacity: 1,
+                            transform: "translateY(0)"
+                        }
+                    ],
+                    {
+                        duration: 450,
+                        easing: "ease-out"
+                    }
+                );
+
+            } else {
+
+                card.classList.add("hide");
+
+            }
+
+        });
+
+    });
+
+});
+
+
+
+/* =================================
+   03. READ STORY POPUP
+================================= */
+
+const storyDialog = document.getElementById("storyDialog");
+
+const dialogClose = document.getElementById("dialogClose");
+
+const dialogCategory = document.getElementById("dialogCategory");
+
+const dialogTitle = document.getElementById("dialogTitle");
+
+const dialogCopy = document.getElementById("dialogCopy");
+
+
+document.querySelectorAll(".read-story").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+
+        dialogCategory.textContent = button.dataset.category;
+
+        dialogTitle.textContent = button.dataset.title;
+
+        dialogCopy.textContent = button.dataset.copy;
+
+
+        storyDialog.showModal();
+
+    });
+
+});
+
+
+
+/* Close popup button */
+
+dialogClose.addEventListener("click", () => {
+
+    storyDialog.close();
+
+});
+
+
+
+/* Close popup by clicking outside */
+
+storyDialog.addEventListener("click", event => {
+
+    if (event.target === storyDialog) {
+
+        storyDialog.close();
+
+    }
+
+});
+
+
+
+/* =================================
+   04. CURRENT FOOTER YEAR
+================================= */
+
+document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+
+</script>
+
+
+</body>
+</html>

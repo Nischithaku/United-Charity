@@ -1,0 +1,1969 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Donate | UNITED – Give With Purpose</title>
+
+<meta name="description" content="Make a contribution to UNITED. Choose an amount and become part of a shared effort to create meaningful opportunities.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<style>
+
+/* =====================================
+   01. GLOBAL STYLES
+===================================== */
+
+:root {
+    --green: #347b43;
+    --dark: #173b29;
+    --lime: #c2e99c;
+    --cream: #f7f5eb;
+    --paper: #fffefa;
+    --grey: #788078;
+    --black: #18251c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--black);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+::selection {
+    background: var(--lime);
+    color: var(--dark);
+}
+
+
+/* =====================================
+   02. NAVBAR
+   SAME STRUCTURE AS INDEX.HTML
+===================================== */
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #ffffff;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 3px 20px rgba(0,0,0,.04);
+}
+
+.logo {
+    color: var(--dark);
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: var(--dark);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: color .3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--green);
+}
+
+.nav-links .nav-donate {
+    padding: 14px 22px;
+    background: var(--green);
+    color: white;
+    border-radius: 3px;
+    transition: .3s ease;
+}
+
+.nav-links .nav-donate:hover {
+    background: var(--dark);
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   03. MAIN DONATION EXPERIENCE
+===================================== */
+
+.donation-main {
+    min-height: calc(100vh - 85px);
+    padding: 55px 7%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--dark);
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Decorative background */
+
+.donation-main::before {
+    content: "";
+
+    position: absolute;
+
+    width: 550px;
+    height: 550px;
+
+    left: -260px;
+    bottom: -320px;
+
+    border: 1px solid rgba(194,233,156,.12);
+    border-radius: 50%;
+}
+
+.donation-main::after {
+    content: "GIVE";
+
+    position: absolute;
+    left: 25px;
+    bottom: -100px;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 240px;
+    font-weight: 800;
+
+    color: rgba(255,255,255,.025);
+    pointer-events: none;
+}
+
+
+/* =====================================
+   04. LEFT EDITORIAL PANEL
+===================================== */
+
+.donation-story {
+    display: none;
+}
+
+.story-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--lime);
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.story-label::before {
+    content: "";
+    height: 2px;
+    width: 27px;
+    background: var(--lime);
+}
+
+.donation-story h1 {
+    font-family: 'DM Serif Display', serif;
+    font-weight: 400;
+
+    font-size: clamp(48px, 5.5vw, 77px);
+    line-height: 1.04;
+    letter-spacing: -2px;
+
+    margin: 34px 0 25px;
+}
+
+.donation-story h1 span {
+    display: block;
+    color: var(--lime);
+    font-style: italic;
+}
+
+.story-description {
+    max-width: 440px;
+
+    color: #c4d2c7;
+
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* Small editorial divider */
+
+.story-divider {
+    width: 55px;
+    height: 2px;
+    background: var(--lime);
+    margin: 35px 0;
+}
+
+
+/* =====================================
+   05. UNIQUE DECORATIVE COMPOSITION
+===================================== */
+
+.giving-composition {
+    width: 100%;
+    max-width: 430px;
+    min-height: 210px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.composition-circle {
+    width: 170px;
+    height: 170px;
+    min-width: 170px;
+
+    border: 1px solid rgba(194,233,156,.5);
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    animation: circleRotate 25s linear infinite;
+}
+
+.composition-circle::before {
+    content: "";
+
+    position: absolute;
+    inset: 16px;
+
+    border: 1px dashed rgba(194,233,156,.4);
+    border-radius: 50%;
+}
+
+.composition-circle::after {
+    content: "✳";
+
+    position: absolute;
+
+    top: 12px;
+    right: 22px;
+
+    color: var(--lime);
+    font-size: 19px;
+}
+
+.composition-circle strong {
+    font-family: 'DM Serif Display', serif;
+    font-size: 65px;
+    font-weight: 400;
+    color: var(--lime);
+    animation: circleCounter 25s linear infinite;
+}
+
+@keyframes circleRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes circleCounter {
+    to {
+        transform: rotate(-360deg);
+    }
+}
+
+
+.composition-copy {
+    max-width: 175px;
+}
+
+.composition-copy span {
+    color: var(--lime);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.composition-copy p {
+    color: #d0ddd2;
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    line-height: 1.4;
+    margin-top: 12px;
+}
+
+
+/* =====================================
+   06. BELOW VISUAL INFORMATION
+===================================== */
+
+.story-bottom {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+
+    margin-top: 24px;
+}
+
+.story-bottom-item {
+    border-left: 2px solid rgba(194,233,156,.55);
+    padding-left: 13px;
+}
+
+.story-bottom-item strong {
+    display: block;
+
+    color: var(--lime);
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.story-bottom-item span {
+    display: block;
+
+    color: #b6c8ba;
+
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+
+/* =====================================
+   07. RIGHT DONATION FORM PANEL
+===================================== */
+
+.donation-panel {
+    width: 100%;
+    max-width: 570px;
+
+    margin: 0 auto;
+    padding: 42px 40px;
+
+    background: var(--paper);
+
+    position: relative;
+    z-index: 3;
+
+    box-shadow: 0 20px 60px rgba(0,0,0,.16);
+
+    animation: formAppear .8s ease both;
+}
+
+@keyframes formAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Form header */
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+
+    margin-bottom: 29px;
+}
+
+.panel-heading small {
+    color: var(--green);
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.panel-heading h2 {
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 35px;
+    font-weight: 400;
+
+    color: var(--dark);
+    line-height: 1.2;
+
+    margin-top: 9px;
+}
+
+.panel-number {
+    color: #91a88e;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+/* =====================================
+   08. CONTRIBUTION AMOUNTS
+===================================== */
+
+.form-label {
+    display: block;
+
+    color: var(--dark);
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    margin-bottom: 13px;
+}
+
+.amount-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 11px;
+
+    margin-bottom: 21px;
+}
+
+.amount-option {
+    position: relative;
+    border: 1px solid #e1e8dc;
+
+    background: #ffffff;
+
+    min-height: 73px;
+    padding: 15px;
+
+    text-align: left;
+    cursor: pointer;
+
+    transition:
+        background .3s ease,
+        border .3s ease,
+        transform .3s ease;
+}
+
+.amount-option:hover {
+    border-color: var(--green);
+    transform: translateY(-3px);
+}
+
+.amount-option.active {
+    border: 2px solid var(--green);
+    background: #eef6e9;
+    padding: 14px;
+}
+
+.amount-option strong {
+    display: block;
+
+    font-family: 'Manrope', sans-serif;
+    color: var(--dark);
+    font-size: 21px;
+}
+
+.amount-option small {
+    display: block;
+
+    color: var(--grey);
+    font-size: 9px;
+    margin-top: 4px;
+}
+
+.amount-option.active strong {
+    color: var(--green);
+}
+
+.amount-option.active::after {
+    content: "✓";
+
+    position: absolute;
+    top: 10px;
+    right: 12px;
+
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+
+/* =====================================
+   09. CUSTOM AMOUNT
+===================================== */
+
+.custom-amount {
+    margin-bottom: 25px;
+}
+
+.custom-amount label {
+    display: block;
+
+    color: var(--dark);
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .8px;
+
+    margin-bottom: 10px;
+}
+
+.custom-field {
+    display: flex;
+    align-items: center;
+
+    border: 1px solid #e1e8dc;
+    background: white;
+
+    transition: .3s ease;
+}
+
+.custom-field:focus-within {
+    border-color: var(--green);
+    box-shadow: 0 0 0 4px rgba(52,123,67,.08);
+}
+
+.custom-field span {
+    padding-left: 15px;
+
+    color: var(--green);
+
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.custom-field input {
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: var(--dark);
+    font-size: 13px;
+}
+
+.custom-field input::placeholder {
+    color: #a3aaa3;
+}
+
+
+/* =====================================
+   10. DONOR DETAILS
+===================================== */
+
+.donor-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+
+    margin-bottom: 24px;
+}
+
+.detail-field label {
+    display: block;
+
+    font-size: 10px;
+    font-weight: 800;
+    color: var(--dark);
+
+    margin-bottom: 9px;
+}
+
+.detail-field input {
+    width: 100%;
+    padding: 14px;
+
+    border: 1px solid #e1e8dc;
+    outline: none;
+
+    background: white;
+    color: var(--dark);
+
+    font-size: 11px;
+
+    transition: .3s ease;
+}
+
+.detail-field input:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 4px rgba(52,123,67,.08);
+}
+
+.detail-field input::placeholder {
+    color: #a3aaa3;
+}
+
+
+/* =====================================
+   11. CONTRIBUTION SUMMARY
+===================================== */
+
+.contribution-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    padding: 17px 18px;
+
+    background: #eef5e9;
+
+    margin-bottom: 19px;
+}
+
+.summary-copy small {
+    display: block;
+
+    color: var(--grey);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.summary-copy strong {
+    display: block;
+
+    color: var(--dark);
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+
+    margin-top: 5px;
+}
+
+.summary-value {
+    color: var(--green);
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================
+   12. DONATION BUTTON
+===================================== */
+
+.donate-button {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 17px 20px;
+
+    border: none;
+
+    background: var(--green);
+    color: white;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+.donate-button span {
+    font-size: 19px;
+    transition: transform .3s ease;
+}
+
+.donate-button:hover {
+    background: var(--dark);
+    transform: translateY(-3px);
+}
+
+.donate-button:hover span {
+    transform: translateX(6px);
+}
+
+.form-disclaimer {
+    color: #8a928b;
+
+    font-size: 9px;
+    line-height: 1.7;
+
+    text-align: center;
+
+    margin-top: 15px;
+}
+
+
+/* =====================================
+   13. SMALL EDITORIAL DIVIDER
+===================================== */
+
+.donation-bottom {
+    background: var(--cream);
+    padding: 30px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    border-top: 1px solid #e8e9dd;
+}
+
+.bottom-message {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    color: var(--dark);
+}
+
+.bottom-message span {
+    color: var(--green);
+    font-style: italic;
+}
+
+.bottom-link {
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    border-bottom: 1px solid var(--green);
+    padding-bottom: 7px;
+
+    transition: .3s ease;
+}
+
+.bottom-link:hover {
+    gap: 10px;
+    color: var(--dark);
+    border-color: var(--dark);
+}
+
+
+/* =====================================
+   14. DONATION PREVIEW POPUP
+===================================== */
+
+.donation-dialog {
+    width: min(430px, calc(100% - 30px));
+
+    margin: auto;
+    padding: 40px 30px;
+
+    border: 1px solid #e3ecdf;
+
+    background: var(--paper);
+    color: var(--dark);
+
+    text-align: center;
+
+    box-shadow: 0 20px 60px rgba(0,0,0,.2);
+}
+
+.donation-dialog::backdrop {
+    background: rgba(12,38,25,.78);
+    backdrop-filter: blur(5px);
+}
+
+.dialog-icon {
+    width: 62px;
+    height: 62px;
+
+    margin: 0 auto 21px;
+
+    border-radius: 50%;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--lime);
+    color: var(--dark);
+
+    font-size: 27px;
+}
+
+.donation-dialog h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 29px;
+    font-weight: 400;
+    margin-bottom: 13px;
+}
+
+.donation-dialog p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.dialog-close {
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    margin-top: 23px;
+
+    background: var(--dark);
+    color: white;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.dialog-close:hover {
+    background: var(--green);
+}
+
+
+/* =====================================
+   15. FOOTER
+===================================== */
+
+.footer {
+    padding: 60px 9% 23px;
+    background: #102d20;
+    color: white;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.footer-brand {
+    max-width: 300px;
+}
+
+.footer-logo {
+    font-family: 'Manrope', sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.footer-logo span {
+    color: var(--lime);
+}
+
+.footer-brand p {
+    margin-top: 15px;
+
+    color: #b4c5b8;
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+.footer-column h4 {
+    color: var(--lime);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.footer-column a {
+    display: block;
+    width: fit-content;
+
+    color: #c4d0c7;
+    font-size: 11px;
+
+    margin-bottom: 13px;
+
+    transition: .3s ease;
+}
+
+.footer-column a:hover {
+    color: var(--lime);
+    transform: translateX(4px);
+}
+
+.footer-bottom {
+    padding-top: 21px;
+    border-top: 1px solid rgba(255,255,255,.13);
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    color: #a8b9ac;
+    font-size: 10px;
+}
+
+
+/* =====================================
+   16. SCROLL ANIMATION
+===================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(28px);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =====================================
+   17. RESPONSIVE DESIGN
+===================================== */
+
+@media(max-width: 1050px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .donation-main {
+        padding: 55px 5%;
+        gap: 35px;
+    }
+
+    .donation-story h1 {
+        font-size: 60px;
+    }
+
+    .donation-panel {
+        padding: 32px 27px;
+    }
+
+}
+
+
+@media(max-width: 850px) {
+
+    .donation-main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "form"
+            "story";
+
+        gap: 55px;
+        padding: 45px 7% 75px;
+    }
+
+    .donation-panel {
+        justify-self: center;
+        max-width: 620px;
+    }
+
+    .donation-story {
+        max-width: 620px;
+        width: 100%;
+        justify-self: center;
+    }
+
+    .donation-story h1 {
+        font-size: 65px;
+    }
+
+    .giving-composition {
+        margin-top: 25px;
+    }
+
+}
+
+
+@media(max-width: 700px) {
+
+    /* Navbar */
+
+    .navbar {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .nav-links {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 13px 17px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .nav-links .nav-donate {
+        padding: 10px 13px;
+    }
+
+    /* Donation area */
+
+    .donation-main {
+        padding: 35px 6% 60px;
+        gap: 45px;
+    }
+
+    .donation-panel {
+        padding: 29px 22px;
+    }
+
+    .panel-heading h2 {
+        font-size: 31px;
+    }
+
+    .amount-option {
+        min-height: 68px;
+        padding: 13px;
+    }
+
+    .amount-option.active {
+        padding: 12px;
+    }
+
+    .amount-option strong {
+        font-size: 19px;
+    }
+
+    .donor-details {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    /* Story */
+
+    .donation-story {
+        padding: 10px 0;
+    }
+
+    .donation-story h1 {
+        font-size: clamp(48px, 11vw, 66px);
+        letter-spacing: -2px;
+    }
+
+    .giving-composition {
+        transform: scale(.9);
+        transform-origin: left center;
+    }
+
+    .donation-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 27px 6%;
+    }
+
+    /* Footer */
+
+    .footer {
+        padding: 50px 7% 22px;
+    }
+
+    .footer-main {
+        gap: 30px;
+    }
+
+}
+
+
+@media(max-width: 380px) {
+
+    .nav-links {
+        gap: 11px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+    }
+
+    .donation-panel {
+        padding: 25px 17px;
+    }
+
+    .amount-option strong {
+        font-size: 17px;
+    }
+
+}
+
+
+/* =====================================
+   18. REDUCED MOTION
+===================================== */
+
+@media(prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition-duration: .01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     01. NAVBAR
+===================================== -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        ◉ UNITED<span>.</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+
+      <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="our-work.html">Our Work⌄</a>
+
+    
+
+        <a href="Blog.html">Blog⌄</a>
+
+        <a href="our-work.html">Campaign</a>
+
+        <a href="contact.html">Contact</a>
+
+        
+
+        <a href="Donate.html" class="nav-donate">Donate Now</a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =====================================
+     02. MAIN DONATION SECTION
+===================================== -->
+
+<main class="donation-main">
+
+
+    <!-- LEFT SIDE: EDITORIAL IDENTITY -->
+
+    <section class="donation-story reveal">
+
+        <span class="story-label">
+            UNITED / YOUR GIVING JOURNEY
+        </span>
+
+
+        <h1>
+
+            Choose to<br>
+            give. Choose<br>
+            <span>to care.</span>
+
+        </h1>
+
+
+        <p class="story-description">
+
+            A contribution begins with a personal decision.
+            Choose an amount that feels right and take a
+            thoughtful step towards being part of something
+            meaningful.
+
+        </p>
+
+
+        <div class="story-divider"></div>
+
+
+
+        <!-- UNIQUE DECORATIVE ART -->
+
+        <div class="giving-composition">
+
+            <div class="composition-circle">
+
+                <strong>U.</strong>
+
+            </div>
+
+
+            <div class="composition-copy">
+
+                <span>A SHARED BEGINNING</span>
+
+                <p>
+                    Small decisions can open new possibilities.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="story-bottom">
+
+            <div class="story-bottom-item">
+
+                <strong>YOUR CHOICE</strong>
+
+                <span>Choose what feels comfortable.</span>
+
+            </div>
+
+
+            <div class="story-bottom-item">
+
+                <strong>YOUR CONTRIBUTION</strong>
+
+                <span>Be part of a shared effort.</span>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- RIGHT SIDE: DONATION FORM DIRECTLY VISIBLE -->
+
+    <section class="donation-panel" id="donation-form">
+
+
+        <div class="panel-header">
+
+            <div class="panel-heading">
+
+                <small>MAKE A CONTRIBUTION / 01</small>
+
+                <h2>
+                    Your giving starts here.
+                </h2>
+
+            </div>
+
+
+            <span class="panel-number">
+                UNITED.
+            </span>
+
+        </div>
+
+
+
+        <form id="donationForm">
+
+
+            <!-- AMOUNT SELECTION -->
+
+            <label class="form-label">
+                CHOOSE YOUR CONTRIBUTION
+            </label>
+
+
+            <div class="amount-grid">
+
+
+                <button
+                    type="button"
+                    class="amount-option active"
+                    data-amount="500"
+                    aria-pressed="true">
+
+                    <strong>₹500</strong>
+
+                    <small>A thoughtful beginning</small>
+
+                </button>
+
+
+
+                <button
+                    type="button"
+                    class="amount-option"
+                    data-amount="1000"
+                    aria-pressed="false">
+
+                    <strong>₹1,000</strong>
+
+                    <small>Another step forward</small>
+
+                </button>
+
+
+
+                <button
+                    type="button"
+                    class="amount-option"
+                    data-amount="2500"
+                    aria-pressed="false">
+
+                    <strong>₹2,500</strong>
+
+                    <small>A generous choice</small>
+
+                </button>
+
+
+
+                <button
+                    type="button"
+                    class="amount-option"
+                    data-amount="5000"
+                    aria-pressed="false">
+
+                    <strong>₹5,000</strong>
+
+                    <small>A greater contribution</small>
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- CUSTOM AMOUNT -->
+
+            <div class="custom-amount">
+
+                <label for="customAmount">
+                    OR ENTER YOUR OWN AMOUNT
+                </label>
+
+
+                <div class="custom-field">
+
+                    <span>₹</span>
+
+                    <input
+                        type="number"
+                        id="customAmount"
+                        min="1"
+                        max="10000000"
+                        step="1"
+                        placeholder="Enter custom amount"
+                    >
+
+                </div>
+
+            </div>
+
+
+
+            <!-- DONOR DETAILS -->
+
+            <div class="donor-details">
+
+
+                <div class="detail-field">
+
+                    <label for="donorName">
+                        YOUR NAME
+                    </label>
+
+                    <input
+                        type="text"
+                        id="donorName"
+                        placeholder="Full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="detail-field">
+
+                    <label for="donorEmail">
+                        EMAIL ADDRESS
+                    </label>
+
+                    <input
+                        type="email"
+                        id="donorEmail"
+                        placeholder="Email address"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- SELECTED AMOUNT SUMMARY -->
+
+            <div class="contribution-summary">
+
+                <div class="summary-copy">
+
+                    <small>YOUR SELECTED CONTRIBUTION</small>
+
+                    <strong>One-time donation</strong>
+
+                </div>
+
+
+                <span
+                    class="summary-value"
+                    id="summaryAmount">
+
+                    ₹500
+
+                </span>
+
+            </div>
+
+
+
+            <!-- SUBMIT BUTTON -->
+
+            <button
+                type="submit"
+                class="donate-button">
+
+                REVIEW CONTRIBUTION
+
+                <span>↗</span>
+
+            </button>
+
+
+            <p class="form-disclaimer">
+
+                This is a demonstration form. Payment processing
+                has not been connected, and no payment or donor
+                information will be transmitted.
+
+            </p>
+
+
+            <input
+                type="hidden"
+                id="selectedAmount"
+                value="500"
+            >
+
+
+        </form>
+
+
+    </section>
+
+
+</main>
+
+
+
+<!-- =====================================
+     03. BOTTOM EDITORIAL MESSAGE
+===================================== -->
+
+<section class="donation-bottom">
+
+    <p class="bottom-message">
+
+        Give thoughtfully. Participate with <span>purpose.</span>
+
+    </p>
+
+
+    <a href="our-work.html" class="bottom-link">
+
+        DISCOVER OUR WORK ↗
+
+    </a>
+
+</section>
+
+
+
+<!-- =====================================
+     04. FOOTER
+===================================== -->
+
+<footer class="footer">
+
+
+    <div class="footer-main">
+
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="footer-logo">
+
+                ◉ UNITED<span>.</span>
+
+            </a>
+
+
+            <p>
+
+                Together, we can create opportunities,
+                strengthen communities and move towards
+                a more inclusive future.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+            <h4>EXPLORE</h4>
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="our-work.html">Our Work</a>
+
+            <a href="blog.html">Blog</a>
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+            <h4>GET INVOLVED</h4>
+
+            <a href="donate.html">Donate</a>
+
+            <a href="contact.html">Volunteer</a>
+
+            <a href="our-work.html">Campaigns</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </div>
+
+
+
+        <div class="footer-column">
+
+            <h4>CONNECT</h4>
+
+            <a href="contact.html">Get in Touch</a>
+
+            <a href="blog.html">Our Stories</a>
+
+            <a href="our-work.html">Our Initiatives</a>
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="footer-bottom">
+
+        <span>
+
+            © <span id="currentYear"></span>
+            UNITED. All rights reserved.
+
+        </span>
+
+
+        <span>
+            TOGETHER WE CREATE CHANGE.
+        </span>
+
+    </div>
+
+
+</footer>
+
+
+
+<!-- =====================================
+     05. CONTRIBUTION PREVIEW POPUP
+===================================== -->
+
+<dialog class="donation-dialog" id="donationDialog">
+
+
+    <div class="dialog-icon">
+        ♡
+    </div>
+
+
+    <h3>
+        Your contribution is selected.
+    </h3>
+
+
+    <p id="donationMessage">
+
+        Your selected contribution details are ready.
+
+    </p>
+
+
+    <p style="margin-top:12px;">
+
+        Secure payment checkout has not been connected.
+        No payment has been made.
+
+    </p>
+
+
+    <button
+        type="button"
+        class="dialog-close"
+        id="dialogClose">
+
+        CLOSE
+
+    </button>
+
+
+</dialog>
+
+
+
+<!-- =====================================
+     06. JAVASCRIPT
+===================================== -->
+
+<script>
+
+
+/* =====================================
+   01. SCROLL REVEAL
+===================================== */
+
+const revealObserver = new IntersectionObserver(
+
+    (entries) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("show");
+
+                revealObserver.unobserve(entry.target);
+
+            }
+
+        });
+
+    },
+
+    {
+        threshold: 0.12
+    }
+
+);
+
+
+document.querySelectorAll(".reveal").forEach(element => {
+
+    revealObserver.observe(element);
+
+});
+
+
+
+/* =====================================
+   02. DONATION AMOUNT SELECTION
+===================================== */
+
+const amountButtons =
+    document.querySelectorAll(".amount-option");
+
+const customAmount =
+    document.getElementById("customAmount");
+
+const summaryAmount =
+    document.getElementById("summaryAmount");
+
+const selectedAmountInput =
+    document.getElementById("selectedAmount");
+
+
+let selectedAmount = 500;
+
+
+function updateAmount(amount) {
+
+    selectedAmount = Number(amount);
+
+    selectedAmountInput.value = selectedAmount;
+
+    summaryAmount.textContent =
+        "₹" + selectedAmount.toLocaleString("en-IN");
+
+}
+
+
+
+/* Preset amount buttons */
+
+amountButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+
+        amountButtons.forEach(option => {
+
+            option.classList.remove("active");
+
+            option.setAttribute("aria-pressed", "false");
+
+        });
+
+
+        button.classList.add("active");
+
+        button.setAttribute("aria-pressed", "true");
+
+
+        customAmount.value = "";
+
+        updateAmount(button.dataset.amount);
+
+    });
+
+});
+
+
+
+/* =====================================
+   03. CUSTOM AMOUNT
+===================================== */
+
+customAmount.addEventListener("input", () => {
+
+    const amount = Number(customAmount.value);
+
+
+    amountButtons.forEach(button => {
+
+        button.classList.remove("active");
+
+        button.setAttribute("aria-pressed", "false");
+
+    });
+
+
+    if (
+        amount > 0 &&
+        Number.isSafeInteger(amount) &&
+        amount <= 10000000
+    ) {
+
+        updateAmount(amount);
+
+    } else {
+
+        selectedAmount = 0;
+
+        selectedAmountInput.value = "";
+
+        summaryAmount.textContent = "₹0";
+
+    }
+
+});
+
+
+
+/* =====================================
+   04. DONATION FORM PREVIEW
+===================================== */
+
+const donationForm =
+    document.getElementById("donationForm");
+
+const donationDialog =
+    document.getElementById("donationDialog");
+
+const donationMessage =
+    document.getElementById("donationMessage");
+
+
+donationForm.addEventListener("submit", event => {
+
+    event.preventDefault();
+
+
+    const donorName =
+        document.getElementById("donorName").value.trim();
+
+
+    const donorEmail =
+        document.getElementById("donorEmail").value.trim();
+
+
+    if (
+        !Number.isSafeInteger(selectedAmount) ||
+        selectedAmount <= 0 ||
+        selectedAmount > 10000000
+    ) {
+
+        alert("Please select or enter a valid donation amount.");
+
+        return;
+
+    }
+
+
+    if (!donorName || !donorEmail) {
+
+        alert("Please enter your name and email address.");
+
+        return;
+
+    }
+
+
+    const formattedAmount =
+        selectedAmount.toLocaleString("en-IN");
+
+
+    donationMessage.textContent =
+        "Thank you, " + donorName +
+        ". Your selected contribution is ₹" +
+        formattedAmount + ".";
+
+
+    donationDialog.showModal();
+
+});
+
+
+
+/* =====================================
+   05. CLOSE POPUP
+===================================== */
+
+document.getElementById("dialogClose").addEventListener("click", () => {
+
+    donationDialog.close();
+
+});
+
+
+donationDialog.addEventListener("click", event => {
+
+    if (event.target === donationDialog) {
+
+        donationDialog.close();
+
+    }
+
+});
+
+
+
+/* =====================================
+   06. FOOTER YEAR
+===================================== */
+
+document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+
+</script>
+
+
+</body>
+</html>

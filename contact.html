@@ -1,0 +1,2172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us | UNITED – Let's Connect</title>
+
+<meta name="description" content="Connect with UNITED. Share your ideas, ask questions and explore opportunities to create meaningful change.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<style>
+
+/* =====================================
+   01. GLOBAL STYLES
+===================================== */
+
+:root {
+    --green: #347b43;
+    --dark: #173b29;
+    --lime: #b8e8a8;
+    --pale: #f1f7ed;
+    --grey: #707c73;
+    --white: #ffffff;
+    --black: #18251c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--black);
+    background: #fbfcf9;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea {
+    font-family: inherit;
+}
+
+::selection {
+    background: var(--lime);
+    color: var(--dark);
+}
+
+
+/* =====================================
+   02. NAVBAR
+   SAME STRUCTURE AS INDEX.HTML
+===================================== */
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 20px rgba(0,0,0,.04);
+}
+
+.logo {
+    color: var(--dark);
+    font-family: 'Manrope', sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: var(--dark);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: color .3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--green);
+}
+
+.nav-links .nav-donate {
+    background: var(--green);
+    color: white;
+    padding: 14px 22px;
+    border-radius: 3px;
+    transition: .3s ease;
+}
+
+.nav-links .nav-donate:hover {
+    background: var(--dark);
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   03. CONTACT HERO
+===================================== */
+
+.contact-hero {
+    min-height: 560px;
+    padding: 85px 9%;
+    background: #f0f6eb;
+
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 50px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-hero::before {
+    content: "HELLO";
+    position: absolute;
+    right: -30px;
+    bottom: -90px;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(130px, 23vw, 300px);
+    font-weight: 800;
+    letter-spacing: -18px;
+    color: rgba(52,123,67,.035);
+
+    pointer-events: none;
+}
+
+.hero-copy {
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 27px;
+    height: 2px;
+    background: var(--green);
+}
+
+.contact-hero h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(48px, 6vw, 77px);
+    font-weight: 800;
+    line-height: 1.07;
+    letter-spacing: -5px;
+    color: var(--dark);
+    margin: 28px 0;
+}
+
+.contact-hero h1 span {
+    color: var(--green);
+    font-style: italic;
+    font-weight: 500;
+}
+
+.hero-description {
+    max-width: 490px;
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 17px;
+    padding: 16px 22px;
+    color: white;
+    background: var(--dark);
+    border: none;
+    font-size: 10px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .35s ease;
+}
+
+.hero-button span {
+    font-size: 17px;
+    transition: transform .3s ease;
+}
+
+.hero-button:hover {
+    background: var(--green);
+    transform: translateY(-4px);
+}
+
+.hero-button:hover span {
+    transform: translate(5px,-5px);
+}
+
+.hero-note {
+    font-size: 10px;
+    color: var(--grey);
+    font-weight: 700;
+}
+
+
+/* =====================================
+   04. ANIMATED CONTACT VISUAL
+===================================== */
+
+.contact-visual {
+    height: 370px;
+    max-width: 440px;
+    width: 100%;
+    justify-self: end;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+.visual-orbit {
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    border: 1px solid rgba(52,123,67,.25);
+    border-radius: 50%;
+    animation: orbitRotate 22s linear infinite;
+}
+
+.visual-orbit::before {
+    content: "";
+    position: absolute;
+    inset: 27px;
+    border: 1px dashed rgba(52,123,67,.35);
+    border-radius: 50%;
+}
+
+.visual-orbit::after {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    right: 38px;
+    top: 45px;
+    background: var(--green);
+    border-radius: 50%;
+    box-shadow: 0 0 0 9px rgba(52,123,67,.12);
+}
+
+@keyframes orbitRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.message-card {
+    width: 245px;
+    min-height: 205px;
+    padding: 28px;
+
+    position: relative;
+    z-index: 2;
+
+    background: var(--dark);
+    color: white;
+    box-shadow: 20px 20px 0 rgba(52,123,67,.13);
+
+    animation: messageFloat 4s ease-in-out infinite;
+}
+
+@keyframes messageFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-2deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(1deg);
+    }
+}
+
+.message-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--lime);
+    color: var(--dark);
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.message-card span {
+    color: var(--lime);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.message-card h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 23px;
+    line-height: 1.3;
+    margin-top: 10px;
+}
+
+.floating-note {
+    position: absolute;
+    z-index: 3;
+    padding: 13px 17px;
+    background: white;
+    color: var(--dark);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 25px rgba(23,59,41,.08);
+}
+
+.note-one {
+    top: 38px;
+    right: 0;
+    animation: noteFloat 5s ease-in-out infinite;
+}
+
+.note-two {
+    bottom: 28px;
+    left: 0;
+    animation: noteFloat 5s ease-in-out infinite;
+    animation-delay: 1s;
+}
+
+@keyframes noteFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-9px);
+    }
+}
+
+
+/* =====================================
+   05. INTRODUCTION
+===================================== */
+
+.contact-intro {
+    padding: 58px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    border-bottom: 1px solid #e8eee4;
+    background: white;
+}
+
+.intro-text {
+    max-width: 600px;
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(20px, 3vw, 30px);
+    line-height: 1.5;
+    letter-spacing: -.8px;
+    color: var(--dark);
+}
+
+.intro-text span {
+    color: var(--green);
+}
+
+.intro-number {
+    font-family: 'Manrope', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--green);
+    letter-spacing: 2px;
+}
+
+
+/* =====================================
+   06. CONTACT FORM SECTION
+===================================== */
+
+.contact-section {
+    padding: 100px 9%;
+    background: #fbfcf9;
+}
+
+.contact-section-heading {
+    margin-bottom: 48px;
+}
+
+.contact-section-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--dark);
+    font-size: clamp(34px, 4vw, 49px);
+    letter-spacing: -2px;
+    margin-top: 16px;
+}
+
+.contact-section-heading p {
+    max-width: 550px;
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 13px;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+
+/* =====================================
+   07. CONTACT INFORMATION PANEL
+===================================== */
+
+.contact-information {
+    background: var(--dark);
+    color: white;
+    padding: 45px 36px;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-information::before {
+    content: "";
+    width: 280px;
+    height: 280px;
+    position: absolute;
+    right: -150px;
+    bottom: -100px;
+    border: 1px solid rgba(184,232,168,.25);
+    border-radius: 50%;
+}
+
+.contact-information::after {
+    content: "";
+    width: 190px;
+    height: 190px;
+    position: absolute;
+    right: -100px;
+    bottom: -55px;
+    border: 1px solid rgba(184,232,168,.2);
+    border-radius: 50%;
+}
+
+.information-content {
+    position: relative;
+    z-index: 2;
+}
+
+.information-content .eyebrow {
+    color: var(--lime);
+}
+
+.information-content .eyebrow::before {
+    background: var(--lime);
+}
+
+.information-content h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 31px;
+    line-height: 1.25;
+    letter-spacing: -1px;
+    margin: 22px 0 15px;
+}
+
+.information-content > p {
+    color: #c4d2c7;
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 37px;
+}
+
+.contact-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px 0;
+    border-top: 1px solid rgba(255,255,255,.13);
+    transition: padding-left .3s ease;
+}
+
+.contact-option:hover {
+    padding-left: 8px;
+}
+
+.option-icon {
+    width: 39px;
+    height: 39px;
+    min-width: 39px;
+    background: rgba(184,232,168,.13);
+    color: var(--lime);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.option-copy h4 {
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.option-copy p {
+    color: #b9c9bd;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.information-footer {
+    margin-top: 38px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255,255,255,.13);
+    color: var(--lime);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+}
+
+
+/* =====================================
+   08. BASIC CONTACT FORM
+===================================== */
+
+.contact-form-container {
+    padding: 43px 42px;
+    background: white;
+    border: 1px solid #e8eee4;
+    box-shadow: 0 12px 45px rgba(23,59,41,.035);
+}
+
+.form-heading {
+    margin-bottom: 30px;
+}
+
+.form-heading h3 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--dark);
+    font-size: 27px;
+    letter-spacing: -1px;
+}
+
+.form-heading p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-top: 8px;
+}
+
+.form-group {
+    margin-bottom: 21px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--dark);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.form-group label span {
+    color: var(--green);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px 14px;
+    border: 1px solid #dfe7dc;
+    outline: none;
+    background: #fbfcf9;
+    color: var(--dark);
+    font-size: 12px;
+    transition: .3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #a2aaa3;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--green);
+    background: white;
+    box-shadow: 0 0 0 4px rgba(52,123,67,.09);
+}
+
+.form-group textarea {
+    min-height: 135px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.submit-button {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 17px 22px;
+
+    background: var(--green);
+    color: white;
+    border: none;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.submit-button span {
+    font-size: 19px;
+    transition: transform .3s ease;
+}
+
+.submit-button:hover {
+    background: var(--dark);
+    transform: translateY(-3px);
+}
+
+.submit-button:hover span {
+    transform: translateX(6px);
+}
+
+.form-note {
+    margin-top: 15px;
+    color: #879188;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   09. CONVERSATION POPUP
+===================================== */
+
+.conversation-dialog {
+    width: min(540px, calc(100% - 30px));
+    max-height: 85vh;
+    overflow-y: auto;
+    margin: auto;
+    padding: 42px;
+
+    border: 1px solid #e3ecdf;
+    background: #fbfcf9;
+    color: var(--dark);
+
+    box-shadow: 0 25px 80px rgba(0,0,0,.2);
+}
+
+.conversation-dialog[open] {
+    animation: conversationAppear .4s ease both;
+}
+
+.conversation-dialog::backdrop {
+    background: rgba(12,38,25,.75);
+    backdrop-filter: blur(6px);
+}
+
+@keyframes conversationAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.conversation-close {
+    float: right;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #eaf3e5;
+    color: var(--dark);
+    font-size: 22px;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.conversation-close:hover {
+    background: var(--dark);
+    color: white;
+    transform: rotate(90deg);
+}
+
+.conversation-content {
+    clear: both;
+    padding-top: 18px;
+}
+
+.conversation-content h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(30px, 6vw, 40px);
+    line-height: 1.2;
+    letter-spacing: -1.7px;
+    margin: 19px 0;
+}
+
+.conversation-content h2 span {
+    color: var(--green);
+    font-style: italic;
+}
+
+.conversation-content > p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.conversation-options {
+    display: grid;
+    gap: 10px;
+}
+
+.conversation-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #e1e9dc;
+    background: white;
+    color: var(--dark);
+    text-align: left;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.conversation-option:hover {
+    background: var(--pale);
+    border-color: var(--green);
+    transform: translateX(5px);
+}
+
+.conversation-option strong {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.conversation-option small {
+    display: block;
+    color: var(--grey);
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.conversation-option .option-arrow {
+    color: var(--green);
+    font-size: 20px;
+}
+
+.conversation-footnote {
+    margin-top: 23px;
+    padding-top: 18px;
+    border-top: 1px solid #e1e9dc;
+    color: var(--grey);
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   10. WHAT HAPPENS NEXT
+===================================== */
+
+.process-section {
+    padding: 100px 9%;
+    background: #f0f6eb;
+}
+
+.process-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.process-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(34px, 4vw, 46px);
+    letter-spacing: -2px;
+    color: var(--dark);
+    margin-top: 15px;
+}
+
+.process-heading p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-top: 13px;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.process-card {
+    min-height: 220px;
+    padding: 29px;
+    background: white;
+    border: 1px solid #e4ecdf;
+    position: relative;
+    overflow: hidden;
+    transition: .4s ease;
+}
+
+.process-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(23,59,41,.07);
+}
+
+.process-number {
+    font-family: 'Manrope', sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    color: #dcebd6;
+    line-height: 1;
+}
+
+.process-card h3 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--dark);
+    font-size: 19px;
+    margin: 22px 0 10px;
+}
+
+.process-card p {
+    color: var(--grey);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+.process-card::after {
+    content: "↗";
+    position: absolute;
+    right: 25px;
+    bottom: 24px;
+    color: var(--green);
+    font-size: 18px;
+    transition: transform .3s ease;
+}
+
+.process-card:hover::after {
+    transform: translate(4px,-4px);
+}
+
+
+/* =====================================
+   11. CLOSING QUOTE
+===================================== */
+
+.contact-quote {
+    padding: 95px 9%;
+    background: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-quote::before {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    top: -160px;
+    left: -100px;
+    border: 1px solid rgba(52,123,67,.16);
+    border-radius: 50%;
+}
+
+.contact-quote-mark {
+    color: #9ccc84;
+    font-family: Georgia, serif;
+    font-size: 75px;
+    line-height: 1;
+}
+
+.contact-quote h2 {
+    max-width: 750px;
+    margin: 20px auto;
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(28px, 4vw, 44px);
+    line-height: 1.35;
+    letter-spacing: -1.5px;
+    color: var(--dark);
+}
+
+.contact-quote h2 span {
+    color: var(--green);
+    font-style: italic;
+}
+
+.contact-quote p {
+    color: var(--grey);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+
+
+/* =====================================
+   12. FOOTER
+===================================== */
+
+.footer {
+    padding: 65px 9% 25px;
+    background: #112e20;
+    color: white;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+    gap: 45px;
+    flex-wrap: wrap;
+    padding-bottom: 45px;
+}
+
+.footer-brand {
+    max-width: 310px;
+}
+
+.footer-logo {
+    font-family: 'Manrope', sans-serif;
+    font-size: 31px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.footer-logo span {
+    color: var(--lime);
+}
+
+.footer-brand p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: #b4c5b8;
+    margin-top: 17px;
+}
+
+.footer-column h4 {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+    color: var(--lime);
+    text-transform: uppercase;
+}
+
+.footer-column a {
+    display: block;
+    width: fit-content;
+    color: #c4d0c7;
+    font-size: 12px;
+    margin-bottom: 13px;
+    transition: .3s ease;
+}
+
+.footer-column a:hover {
+    color: var(--lime);
+    transform: translateX(4px);
+}
+
+.footer-bottom {
+    padding-top: 23px;
+    border-top: 1px solid rgba(255,255,255,.13);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    color: #a8b9ac;
+    font-size: 10px;
+}
+
+
+/* =====================================
+   13. SCROLL REVEAL
+===================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.delay-1 {
+    transition-delay: .12s;
+}
+
+.delay-2 {
+    transition-delay: .24s;
+}
+
+
+/* =====================================
+   14. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1050px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .contact-hero {
+        padding: 80px 6%;
+        gap: 20px;
+    }
+
+    .contact-section,
+    .process-section {
+        padding: 80px 6%;
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .contact-hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact-visual {
+        justify-self: center;
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-information {
+        padding: 38px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 17px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 13px 17px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .nav-links .nav-donate {
+        padding: 10px 13px;
+    }
+
+    .contact-hero {
+        padding: 65px 7%;
+    }
+
+    .contact-hero h1 {
+        font-size: clamp(47px, 11vw, 67px);
+        letter-spacing: -3px;
+    }
+
+    .contact-visual {
+        height: 325px;
+    }
+
+    .visual-orbit {
+        width: 270px;
+        height: 270px;
+    }
+
+    .message-card {
+        width: 220px;
+        min-height: 185px;
+        padding: 23px;
+    }
+
+    .note-one {
+        right: -5px;
+    }
+
+    .note-two {
+        left: -5px;
+    }
+
+    .contact-intro {
+        padding: 43px 7%;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .contact-section {
+        padding: 70px 7%;
+    }
+
+    .contact-information {
+        padding: 35px 27px;
+    }
+
+    .contact-form-container {
+        padding: 32px 23px;
+    }
+
+    .process-section {
+        padding: 70px 7%;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .process-card {
+        min-height: 190px;
+    }
+
+    .contact-quote {
+        padding: 75px 7%;
+    }
+
+    .conversation-dialog {
+        padding: 28px 22px;
+    }
+
+    .footer {
+        padding: 55px 7% 25px;
+    }
+
+    .footer-main {
+        gap: 35px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .nav-links {
+        gap: 11px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+    }
+
+    .contact-visual {
+        transform: scale(.9);
+        transform-origin: center;
+    }
+
+}
+
+
+/* =====================================
+   15. REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+
+    .message-card,
+    .floating-note,
+    .visual-orbit {
+        animation: none;
+    }
+
+}
+/* MESSAGE CONFIRMATION POPUP */
+
+.success-dialog {
+    width: min(420px, calc(100% - 30px));
+    margin: auto;
+    padding: 40px 30px;
+    border: none;
+    text-align: center;
+    background: white;
+    color: var(--dark);
+    box-shadow: 0 20px 60px rgba(0,0,0,.2);
+}
+
+.success-dialog::backdrop {
+    background: rgba(12,38,25,.75);
+    backdrop-filter: blur(5px);
+}
+
+.success-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--pale);
+    color: var(--green);
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.success-dialog h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.success-dialog p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.success-dialog button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: var(--green);
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.success-dialog button:hover {
+    background: var(--dark);
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     01. NAVBAR
+===================================== -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        ◉ UNITED<span>.</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+<a href="index.html">Home</a>
+       <a href="about.html">About</a> 
+       <a href="our-work.html">Our work⌄</a>
+
+        <a href="Blog.html">Blog⌄</a>
+        <a href="campaigns.html">Campaign</a>
+        <a href="contact.html">Contact</a>
+        
+        <a href="Donate.html" class="nav-donate">Donate Now</a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =====================================
+     02. CONTACT HERO
+===================================== -->
+
+<section class="contact-hero">
+
+    <div class="hero-copy reveal">
+
+        <span class="eyebrow">
+            UNITED / LET'S CONNECT
+        </span>
+
+        <h1>
+            Every great<br>
+            idea begins<br>
+            with a <span>hello.</span>
+        </h1>
+
+        <p class="hero-description">
+            Have a question, an idea or a desire to be part
+            of something meaningful? We would love to hear
+            from you. Start a conversation and let's explore
+            what we can create together.
+        </p>
+
+        <div class="hero-actions">
+
+            <button
+                type="button"
+                class="hero-button"
+                id="openConversation"
+                aria-haspopup="dialog">
+
+                LET'S HAVE A CONVERSATION
+
+                <span>↗</span>
+
+            </button>
+
+            <span class="hero-note">
+                YOUR VOICE MATTERS.
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="contact-visual reveal">
+
+        <div class="visual-orbit"></div>
+
+        <div class="message-card">
+
+            <div class="message-icon">
+                ✉
+            </div>
+
+            <span>LET'S TALK</span>
+
+            <h3>
+                Something meaningful starts here.
+            </h3>
+
+        </div>
+
+        <div class="floating-note note-one">
+            IDEAS ARE WELCOME ✳
+        </div>
+
+        <div class="floating-note note-two">
+            LET'S CONNECT ↗
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     03. INTRODUCTION
+===================================== -->
+
+<section class="contact-intro reveal">
+
+    <p class="intro-text">
+        We believe that every meaningful connection
+        begins with <span>listening.</span> Tell us what's
+        on your mind.
+    </p>
+
+    <span class="intro-number">
+        01 — GET IN TOUCH
+    </span>
+
+</section>
+
+
+
+<!-- =====================================
+     04. CONTACT FORM
+===================================== -->
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-section-heading reveal">
+
+        <span class="eyebrow">
+            WE'RE HERE TO LISTEN
+        </span>
+
+        <h2>
+            Let's start a conversation.
+        </h2>
+
+        <p>
+            Whether you have a question, want to explore
+            a collaboration or would like to contribute,
+            use the form to tell us a little about it.
+        </p>
+
+    </div>
+
+
+    <div class="contact-layout">
+
+
+        <!-- CONTACT INFORMATION -->
+
+        <aside class="contact-information reveal">
+
+            <div class="information-content">
+
+                <span class="eyebrow">
+                    CONNECT WITH UNITED
+                </span>
+
+                <h3>
+                    Different ideas.
+                    One meaningful conversation.
+                </h3>
+
+                <p>
+                    Choose the kind of conversation you would
+                    like to begin. Share your thoughts and
+                    help us understand how we can connect.
+                </p>
+
+
+                <div class="contact-option">
+
+                    <div class="option-icon">✳</div>
+
+                    <div class="option-copy">
+
+                        <h4>General Enquiries</h4>
+
+                        <p>
+                            Questions, feedback or anything
+                            you would like us to know.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-option">
+
+                    <div class="option-icon">↗</div>
+
+                    <div class="option-copy">
+
+                        <h4>Partnerships & Collaboration</h4>
+
+                        <p>
+                            Ideas, proposals and opportunities
+                            to work together.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-option">
+
+                    <div class="option-icon">♡</div>
+
+                    <div class="option-copy">
+
+                        <h4>Volunteer With Us</h4>
+
+                        <p>
+                            Express your interest in contributing
+                            your time, skills or experience.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="information-footer">
+                    EVERY CONVERSATION COUNTS.
+                </div>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- BASIC CONTACT FORM -->
+
+        <div class="contact-form-container reveal delay-1">
+
+            <div class="form-heading">
+
+                <h3>Send us a message.</h3>
+
+                <p>
+                    Fill in the details below and tell us
+                    how we can help.
+                </p>
+
+            </div>
+
+
+            <form id="contactForm">
+
+                <div class="form-group">
+
+                    <label for="fullName">
+                        YOUR NAME <span>*</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="fullName"
+                        name="name"
+                        placeholder="Enter your name"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        EMAIL ADDRESS <span>*</span>
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="subject">
+                        SUBJECT <span>*</span>
+                    </label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Enter the subject"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">
+                        YOUR MESSAGE <span>*</span>
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="submit-button">
+
+                    SEND MESSAGE
+
+                    <span>↗</span>
+
+                </button>
+
+
+                <p class="form-note">
+                    All fields are required. Clicking Send Message
+                    will open your email application with the
+                    message prepared for you.
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     05. WHAT HAPPENS NEXT
+===================================== -->
+
+<section class="process-section">
+
+    <div class="process-heading reveal">
+
+        <span class="eyebrow">
+            A SIMPLE WAY TO BEGIN
+        </span>
+
+        <h2>
+            Here's how it starts.
+        </h2>
+
+        <p>
+            A little context can make every conversation
+            more meaningful.
+        </p>
+
+    </div>
+
+
+    <div class="process-grid">
+
+        <article class="process-card reveal">
+
+            <div class="process-number">01</div>
+
+            <h3>Share Your Thoughts.</h3>
+
+            <p>
+                Tell us what brings you here and what
+                you would like to discuss.
+            </p>
+
+        </article>
+
+
+        <article class="process-card reveal delay-1">
+
+            <div class="process-number">02</div>
+
+            <h3>Give Us the Details.</h3>
+
+            <p>
+                Share enough context to help us
+                understand your enquiry.
+            </p>
+
+        </article>
+
+
+        <article class="process-card reveal delay-2">
+
+            <div class="process-number">03</div>
+
+            <h3>Begin the Conversation.</h3>
+
+            <p>
+                Once your message reaches us, the
+                conversation can move forward.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     06. CLOSING QUOTE
+===================================== -->
+
+<section class="contact-quote reveal">
+
+    <div class="contact-quote-mark">“</div>
+
+    <h2>
+        Sometimes, all it takes to create
+        something meaningful is the courage
+        to <span>start a conversation.</span>
+    </h2>
+
+    <p>
+        UNITED — TOGETHER WE CREATE CHANGE.
+    </p>
+
+</section>
+
+
+
+<!-- =====================================
+     07. FOOTER
+===================================== -->
+
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="footer-logo">
+                ◉ UNITED<span>.</span>
+            </a>
+
+            <p>
+                Together, we can create opportunities,
+                strengthen communities and make meaningful
+                change possible.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Explore</h4>
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="our-work.html">Our Work</a>
+            <a href="blog.html">Blog</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Get Involved</h4>
+
+            <a href="campaigns.html">Campaigns</a>
+            <a href="donate.html">Donate</a>
+            <a href="contact.html">Volunteer</a>
+            <a href="contact.html">Contact Us</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>Connect</h4>
+
+            <a href="contact.html">Get in Touch</a>
+            <a href="blog.html">Our Stories</a>
+            <a href="our-work.html">Our Initiatives</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <span>
+            © <span id="currentYear"></span>
+            UNITED. All rights reserved.
+        </span>
+
+        <span>
+            TOGETHER WE CREATE CHANGE.
+        </span>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================
+     08. CONVERSATION POPUP
+===================================== -->
+
+<dialog
+    class="conversation-dialog"
+    id="conversationDialog"
+    aria-labelledby="conversationTitle">
+
+    <button
+        type="button"
+        class="conversation-close"
+        id="closeConversation"
+        aria-label="Close popup">
+
+        ×
+
+    </button>
+
+
+    <div class="conversation-content">
+
+        <span class="eyebrow">
+            A LITTLE HELLO FROM UNITED
+        </span>
+
+        <h2 id="conversationTitle">
+            Let's have a <span>conversation.</span>
+        </h2>
+
+        <p>
+            Every meaningful connection begins with a simple
+            conversation. Tell us what brings you here and
+            let's discover how we can connect.
+        </p>
+
+
+        <div class="conversation-options">
+
+
+            <button
+                type="button"
+                class="conversation-option"
+                data-enquiry="General Enquiry">
+
+                <span>
+
+                    <strong>
+                        I'd like to know more.
+                    </strong>
+
+                    <small>
+                        General questions and information.
+                    </small>
+
+                </span>
+
+                <span class="option-arrow">↗</span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="conversation-option"
+                data-enquiry="Partnership & Collaboration">
+
+                <span>
+
+                    <strong>
+                        I'd like to collaborate.
+                    </strong>
+
+                    <small>
+                        Partnerships and shared ideas.
+                    </small>
+
+                </span>
+
+                <span class="option-arrow">↗</span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="conversation-option"
+                data-enquiry="Volunteering">
+
+                <span>
+
+                    <strong>
+                        I'd like to get involved.
+                    </strong>
+
+                    <small>
+                        Volunteering and contributing my skills.
+                    </small>
+
+                </span>
+
+                <span class="option-arrow">↗</span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="conversation-option"
+                data-enquiry="Other">
+
+                <span>
+
+                    <strong>
+                        I have something else in mind.
+                    </strong>
+
+                    <small>
+                        Suggestions, feedback or other enquiries.
+                    </small>
+
+                </span>
+
+                <span class="option-arrow">↗</span>
+
+            </button>
+
+        </div>
+
+
+        <p class="conversation-footnote">
+            Whatever brings you here, we're glad you reached out.
+            Choose an option to continue to the message form.
+        </p>
+
+    </div>
+
+</dialog>
+<!-- MESSAGE CONFIRMATION POPUP -->
+
+<dialog class="success-dialog" id="successDialog">
+
+    <div class="success-icon">✓</div>
+
+    <h2>Your message is ready!</h2>
+
+    <p>
+        Your message has been prepared successfully.
+        Open your email application and press Send
+        to complete your enquiry.
+    </p>
+
+    <button type="button" id="openEmailButton">
+        OPEN EMAIL APP ↗
+    </button>
+
+</dialog>
+
+
+
+<!-- =====================================
+     09. JAVASCRIPT
+===================================== -->
+
+<script>
+
+
+/* =====================================
+   01. SCROLL REVEAL
+===================================== */
+
+const revealObserver = new IntersectionObserver(
+
+    (entries) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("show");
+
+                revealObserver.unobserve(entry.target);
+
+            }
+
+        });
+
+    },
+
+    {
+        threshold: 0.12
+    }
+
+);
+
+document.querySelectorAll(".reveal").forEach(element => {
+
+    revealObserver.observe(element);
+
+});
+
+
+
+/* =====================================
+   02. CONVERSATION POPUP
+===================================== */
+
+const conversationDialog =
+    document.getElementById("conversationDialog");
+
+const openConversation =
+    document.getElementById("openConversation");
+
+const closeConversation =
+    document.getElementById("closeConversation");
+
+
+/* Open popup */
+
+openConversation.addEventListener("click", () => {
+
+    conversationDialog.showModal();
+
+});
+
+
+/* Close popup */
+
+closeConversation.addEventListener("click", () => {
+
+    conversationDialog.close();
+
+});
+
+
+/* Close popup on outside click */
+
+conversationDialog.addEventListener("click", event => {
+
+    if (event.target === conversationDialog) {
+
+        conversationDialog.close();
+
+    }
+
+});
+
+
+/* Select enquiry and move to contact form */
+
+document.querySelectorAll(".conversation-option").forEach(option => {
+
+    option.addEventListener("click", () => {
+
+        const selectedEnquiry = option.dataset.enquiry;
+
+        document.getElementById("subject").value = selectedEnquiry;
+
+        conversationDialog.close();
+
+        document.getElementById("contact").scrollIntoView({
+            behavior: "smooth"
+        });
+
+        setTimeout(() => {
+
+            document.getElementById("fullName").focus({
+                preventScroll: true
+            });
+
+        }, 450);
+
+    });
+
+});
+
+
+
+/* =====================================
+   03. BASIC CONTACT FORM
+===================================== */
+/* BASIC CONTACT FORM */
+
+/* BASIC CONTACT FORM SUCCESS MESSAGE */
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    alert("Message sent successfully!");
+
+    this.reset();
+
+});
+
+
+/* =====================================
+   04. FOOTER YEAR
+===================================== */
+
+document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+
+</script>
+
+
+</body>
+</html>

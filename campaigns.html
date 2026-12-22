@@ -1,0 +1,1414 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Campaigns | UNITED</title>
+<meta name="description" content="Explore UNITED campaigns and discover ways to create meaningful change.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --outer: #eaf4e6;
+    --white: #ffffff;
+    --forest: #073b2d;
+    --deep: #062b21;
+    --green: #174e3b;
+    --lime: #c5f59b;
+    --light: #f3f8f0;
+    --grey: #78857d;
+    --text: #17251e;
+    --border: #e5ece5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--outer);
+    color: var(--text);
+    padding: 22px;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+.site-shell {
+    max-width: 1500px;
+    margin: auto;
+    background: var(--white);
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 15px 60px rgba(25, 65, 39, .06);
+}
+
+/* NAVIGATION */
+
+.navbar {
+    height: 88px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    position: relative;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Manrope', sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
+.logo span {
+    color: #78bd59;
+}
+
+/* =========================
+   HORIZONTAL NAVBAR
+========================= */
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 20px rgba(0, 0, 0, 0.04);
+}
+
+.logo {
+    text-decoration: none;
+    color: var(--dark);
+    font-family: 'Manrope', sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark);
+    font-size: 12px;
+    font-weight: 600;
+    transition: color .3s ease;
+    white-space: nowrap;
+}
+
+.nav-links a:hover {
+    color: var(--green);
+}
+
+.nav-links .nav-donate {
+    background: var(--green);
+    color: white;
+    padding: 14px 22px;
+    border-radius: 3px;
+    transition: background .3s ease, transform .3s ease;
+}
+
+.nav-links .nav-donate:hover {
+    background: var(--dark);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 900px) {
+    .navbar {
+        padding: 0 5%;
+        min-height: 75px;
+    }
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-wrap: wrap;
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .nav-links .nav-donate {
+        padding: 10px 15px;
+    }
+}
+
+/* COMMON */
+
+.section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #62934f;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-label::before {
+    content: "";
+    width: 23px;
+    height: 2px;
+    background: #8ac76c;
+}
+
+.section-title {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(34px, 4.5vw, 55px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+    font-weight: 700;
+}
+
+.section-description {
+    color: var(--grey);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* HERO */
+
+.hero {
+    padding: 75px 8% 85px;
+    background: var(--light);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 430px;
+    height: 430px;
+    border: 1px solid rgba(65, 120, 77, .12);
+    border-radius: 50%;
+    right: -100px;
+    top: -170px;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 290px;
+    height: 290px;
+    border: 1px solid rgba(65, 120, 77, .12);
+    border-radius: 50%;
+    right: -30px;
+    top: -100px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr .9fr;
+    align-items: center;
+    gap: 65px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-copy {
+    animation: slideUp .9s ease both;
+}
+
+.hero h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(48px, 6.4vw, 82px);
+    letter-spacing: -4px;
+    line-height: 1.04;
+    margin: 22px 0;
+    font-weight: 800;
+    color: var(--deep);
+}
+
+.hero h1 span {
+    color: #6caa51;
+}
+
+.hero-copy p {
+    max-width: 490px;
+    color: #718078;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.primary-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    padding: 16px 23px;
+    border-radius: 40px;
+    background: var(--forest);
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.primary-button span {
+    width: 27px;
+    height: 27px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--lime);
+    color: var(--forest);
+    border-radius: 50%;
+}
+
+.primary-button:hover {
+    background: #2b6748;
+    transform: translateY(-4px);
+}
+
+.hero-visual {
+    position: relative;
+    height: 420px;
+    animation: slideUp 1s .15s ease both;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0 25px 20px 35px;
+    overflow: hidden;
+    border-radius: 170px 170px 22px 22px;
+    background: #d9e3d8;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: transform 1s;
+}
+
+.hero:hover .hero-image img {
+    transform: scale(1.05);
+}
+
+.hero-note {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: var(--lime);
+    color: var(--forest);
+    padding: 20px 23px;
+    border-radius: 15px;
+    max-width: 215px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .08);
+    animation: float 4s ease-in-out infinite;
+}
+
+.hero-note strong {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.hero-note p {
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* CAMPAIGN INTRO */
+
+.campaign-intro {
+    padding: 100px 8% 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 35px;
+}
+
+.campaign-intro .section-title {
+    margin-top: 16px;
+}
+
+.campaign-intro .section-description {
+    max-width: 360px;
+}
+
+/* FEATURED CAMPAIGN */
+
+.featured {
+    padding: 20px 8% 90px;
+}
+
+.featured-card {
+    background: var(--forest);
+    color: white;
+    border-radius: 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    min-height: 400px;
+}
+
+.featured-image {
+    min-height: 400px;
+    overflow: hidden;
+}
+
+.featured-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: transform .8s;
+}
+
+.featured-card:hover .featured-image img {
+    transform: scale(1.06);
+}
+
+.featured-content {
+    padding: 55px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.featured-content .section-label {
+    color: var(--lime);
+}
+
+.featured-content h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(30px, 4vw, 47px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    margin: 20px 0;
+}
+
+.featured-content p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #d0ded5;
+    margin-bottom: 27px;
+    max-width: 430px;
+}
+
+.light-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 22px;
+    padding: 15px 21px;
+    border-radius: 40px;
+    background: var(--lime);
+    color: var(--forest);
+    font-size: 12px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.light-button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* CAMPAIGN COLLECTION */
+
+.collection {
+    padding: 25px 8% 110px;
+}
+
+.collection-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.collection-heading .section-title {
+    margin-top: 14px;
+}
+
+.collection-heading p {
+    max-width: 350px;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    padding: 11px 20px;
+    border: 1px solid #dce6dc;
+    background: white;
+    color: #65746a;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--forest);
+    border-color: var(--forest);
+    color: white;
+}
+
+.campaign-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.campaign-card {
+    border: 1px solid var(--border);
+    border-radius: 19px;
+    overflow: hidden;
+    background: white;
+    transition: transform .4s, box-shadow .4s, opacity .3s;
+}
+
+.campaign-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 18px 45px rgba(20, 61, 40, .10);
+}
+
+.campaign-card.hidden {
+    display: none;
+}
+
+.card-image {
+    height: 235px;
+    position: relative;
+    overflow: hidden;
+    background: #e5ebe4;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: transform .7s, filter .7s;
+}
+
+.campaign-card:hover .card-image img {
+    transform: scale(1.07);
+    filter: grayscale(35%);
+}
+
+.card-category {
+    position: absolute;
+    left: 17px;
+    top: 17px;
+    background: var(--lime);
+    color: var(--forest);
+    border-radius: 30px;
+    padding: 8px 13px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.card-content {
+    padding: 23px;
+}
+
+.card-content h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 21px;
+    line-height: 1.35;
+    margin-bottom: 11px;
+    color: var(--deep);
+}
+
+.card-content p {
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--forest);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.card-link span {
+    width: 27px;
+    height: 27px;
+    background: var(--light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .3s;
+}
+
+.card-link:hover span {
+    background: var(--lime);
+    transform: translateX(4px);
+}
+
+/* PARTICIPATION SECTION */
+
+.join-section {
+    margin: 0 8% 100px;
+    background: var(--light);
+    border-radius: 23px;
+    padding: 65px;
+    display: grid;
+    grid-template-columns: 1fr .7fr;
+    gap: 40px;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.join-section::after {
+    content: "✳";
+    position: absolute;
+    font-size: 260px;
+    color: rgba(104, 166, 79, .08);
+    right: -20px;
+    bottom: -130px;
+    animation: rotate 30s linear infinite;
+}
+
+.join-section h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(32px, 4vw, 49px);
+    line-height: 1.2;
+    letter-spacing: -2px;
+    color: var(--deep);
+    margin: 15px 0;
+}
+
+.join-section p {
+    color: var(--grey);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 500px;
+}
+
+.join-action {
+    position: relative;
+    z-index: 1;
+    justify-self: end;
+}
+
+.join-action p {
+    font-size: 12px;
+    margin-top: 15px;
+    max-width: 220px;
+}
+
+/* CLOSING */
+
+.closing {
+    padding: 0 8% 100px;
+    text-align: center;
+}
+
+.closing .section-label {
+    justify-content: center;
+}
+
+.closing h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(33px, 5vw, 58px);
+    line-height: 1.2;
+    letter-spacing: -2px;
+    max-width: 850px;
+    margin: 20px auto;
+    color: var(--deep);
+}
+
+.closing h2 span {
+    color: #6ca951;
+}
+
+.closing p {
+    color: var(--grey);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.footer {
+    background: var(--deep);
+    color: white;
+    padding: 65px 8% 30px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding-bottom: 45px;
+}
+
+.footer-logo {
+    font-family: 'Manrope', sans-serif;
+    font-size: 31px;
+    font-weight: 800;
+}
+
+.footer-logo span {
+    color: var(--lime);
+}
+
+.footer-top p {
+    color: #bdcdc3;
+    max-width: 350px;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 14px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.footer-links a {
+    color: #d3dfd7;
+    font-size: 12px;
+    transition: .3s;
+}
+
+.footer-links a:hover {
+    color: var(--lime);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.15);
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #a9bbb0;
+    font-size: 11px;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+@keyframes rotate {
+    from { transform: rotate(0); }
+    to { transform: rotate(360deg); }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+    .hero-grid {
+        gap: 30px;
+    }
+
+    .hero-visual {
+        height: 350px;
+    }
+
+    .campaign-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .featured-content {
+        padding: 35px;
+    }
+
+    .join-section {
+        padding: 45px;
+    }
+}
+
+@media(max-width: 700px) {
+    body {
+        padding: 9px;
+    }
+
+    .site-shell {
+        border-radius: 17px;
+    }
+
+    .navbar {
+        height: 76px;
+        padding: 0 6%;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .hero h1 {
+        font-size: clamp(47px, 12vw, 68px);
+        letter-spacing: -3px;
+    }
+
+    .hero-visual {
+        height: 330px;
+    }
+
+    .hero-image {
+        inset: 0 10px 15px 25px;
+    }
+
+    .campaign-intro,
+    .collection-heading {
+        padding-left: 7%;
+        padding-right: 7%;
+        display: block;
+    }
+
+    .campaign-intro {
+        padding-top: 75px;
+    }
+
+    .campaign-intro .section-description,
+    .collection-heading p {
+        margin-top: 18px;
+    }
+
+    .featured {
+        padding: 15px 7% 70px;
+    }
+
+    .featured-card {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-image,
+    .featured-image img {
+        min-height: 270px;
+        height: 270px;
+    }
+
+    .featured-content {
+        padding: 32px 25px 38px;
+    }
+
+    .collection {
+        padding: 20px 7% 75px;
+    }
+
+    .filters {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 10px 14px;
+    }
+
+    .campaign-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .card-image {
+        height: 245px;
+    }
+
+    .join-section {
+        margin: 0 7% 75px;
+        padding: 38px 25px;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .join-action {
+        justify-self: start;
+    }
+
+    .closing {
+        padding: 0 7% 75px;
+    }
+
+    .footer {
+        padding: 50px 7% 25px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+    }
+
+    .footer-links {
+        gap: 17px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        padding: 30px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="site-shell">
+
+    <!-- NAVBAR -->
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        ◉ UNITED<span>.</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+       <a href="about.html">About</a> 
+       <a href="our-work.html">Our Work⌄</a>
+    
+        <a href="Blog.html">Blog⌄</a>
+        <a href="our-work.html">Campaign</a>
+        <a href="contact.html">Contact</a>
+        
+        <a href="Donate.html" class="nav-donate">Donate Now</a>
+    </nav>
+
+</header>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+        <div class="hero-grid">
+
+            <div class="hero-copy">
+                <span class="section-label">Our campaigns</span>
+
+                <h1>
+                    Together,<br>
+                    we create<br>
+                    <span>possibility.</span>
+                </h1>
+
+                <p>
+                    Real change begins when people come together
+                    around a shared purpose. Discover the initiatives
+                    that turn compassion into action and create
+                    opportunities for communities to move forward.
+                </p>
+
+                <a href="#campaign-collection" class="primary-button">
+                    Explore campaigns
+                    <span>↘</span>
+                </a>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=1100&q=85"
+                        alt="Volunteers coming together to support their community">
+                </div>
+
+                <div class="hero-note">
+                    <strong>Change begins together.</strong>
+                    <p>Every effort can become part of something meaningful.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="campaign-intro reveal">
+        <div>
+            <span class="section-label">What we stand for</span>
+            <h2 class="section-title">
+                Purposeful action.<br>
+                Meaningful change.
+            </h2>
+        </div>
+
+        <p class="section-description">
+            Our campaigns focus on important community needs.
+            Each initiative creates an opportunity for people
+            to participate, contribute and make a difference
+            where it matters.
+        </p>
+    </section>
+
+
+    <!-- FEATURED CAMPAIGN -->
+
+    <section class="featured reveal">
+        <div class="featured-card">
+
+            <div class="featured-image">
+                <img
+                    src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1100&q=85"
+                    alt="Children learning together in a classroom">
+            </div>
+
+            <div class="featured-content">
+                <span class="section-label">Featured initiative</span>
+
+                <h2>Every child deserves a chance to learn.</h2>
+
+                <p>
+                    Education can shape possibilities that last a lifetime.
+                    Through learning resources, encouragement and
+                    supportive environments, we aim to help children
+                    discover their potential.
+                </p>
+
+                <a href="donate.html" class="light-button">
+                    Support this initiative ↗
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CAMPAIGN COLLECTION -->
+
+    <section class="collection" id="campaign-collection">
+
+        <div class="collection-heading reveal">
+            <div>
+                <span class="section-label">Explore our initiatives</span>
+                <h2 class="section-title">Find a cause<br>that moves you.</h2>
+            </div>
+
+            <p class="section-description">
+                Different needs call for different actions.
+                Explore our areas of focus and find a way
+                to be part of the change.
+            </p>
+        </div>
+
+
+        <!-- CATEGORY FILTERS -->
+
+        <div class="filters reveal">
+            <button class="filter-btn active" data-filter="all">All Campaigns</button>
+            <button class="filter-btn" data-filter="education">Education</button>
+            <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+            <button class="filter-btn" data-filter="women">Women</button>
+            <button class="filter-btn" data-filter="community">Community</button>
+        </div>
+
+
+        <!-- CAMPAIGN CARDS -->
+
+        <div class="campaign-grid">
+
+            <article class="campaign-card reveal" data-category="education">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=85"
+                         alt="Children learning in a classroom">
+                    <span class="card-category">Education</span>
+                </div>
+
+                <div class="card-content">
+                    <h3>A Classroom of Possibilities</h3>
+                    <p>
+                        Supporting learning through educational
+                        resources, guidance and environments
+                        where children can grow.
+                    </p>
+                    <a href="donate.html" class="card-link">
+                        Be part of it <span>↗</span>
+                    </a>
+                </div>
+            </article>
+
+
+            <article class="campaign-card reveal" data-category="healthcare">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=85"
+                         alt="Healthcare professional helping a patient">
+                    <span class="card-category">Healthcare</span>
+                </div>
+
+                <div class="card-content">
+                    <h3>Care Within Reach</h3>
+                    <p>
+                        Encouraging health awareness, preventive
+                        care and access to essential community
+                        health support.
+                    </p>
+                    <a href="donate.html" class="card-link">
+                        Be part of it <span>↗</span>
+                    </a>
+                </div>
+            </article>
+
+
+            <article class="campaign-card reveal" data-category="women">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=85"
+                         alt="Women working together">
+                    <span class="card-category">Women</span>
+                </div>
+
+                <div class="card-content">
+                    <h3>Her Next Chapter</h3>
+                    <p>
+                        Creating opportunities for women through
+                        skill development, confidence and
+                        pathways to independence.
+                    </p>
+                    <a href="donate.html" class="card-link">
+                        Be part of it <span>↗</span>
+                    </a>
+                </div>
+            </article>
+
+
+            <article class="campaign-card reveal" data-category="community">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=85"
+                         alt="Community volunteers working together">
+                    <span class="card-category">Community</span>
+                </div>
+
+                <div class="card-content">
+                    <h3>A Neighbourhood Reimagined</h3>
+                    <p>
+                        Bringing neighbours together to improve
+                        shared spaces and encourage a stronger
+                        sense of community.
+                    </p>
+                    <a href="donate.html" class="card-link">
+                        Be part of it <span>↗</span>
+                    </a>
+                </div>
+            </article>
+
+
+            <article class="campaign-card reveal" data-category="community">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=800&q=85"
+                         alt="Volunteers joining hands">
+                    <span class="card-category">Community</span>
+                </div>
+
+                <div class="card-content">
+                    <h3>Seeds of Tomorrow</h3>
+                    <p>
+                        Inspiring greener everyday choices and
+                        encouraging communities to care for
+                        their shared environment.
+                    </p>
+                    <a href="donate.html" class="card-link">
+                        Be part of it <span>↗</span>
+                    </a>
+                </div>
+            </article>
+
+
+            <article class="campaign-card reveal" data-category="education">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=800&q=85"
+                         alt="Young people learning together">
+                    <span class="card-category">Education</span>
+                </div>
+
+                <div class="card-content">
+                    <h3>The First Step Forward</h3>
+                    <p>
+                        Encouraging practical learning, guidance
+                        and skills that help individuals work
+                        towards new opportunities.
+                    </p>
+                    <a href="donate.html" class="card-link">
+                        Be part of it <span>↗</span>
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- JOIN UNITED -->
+
+    <section class="join-section reveal">
+
+        <div>
+            <span class="section-label">Your role matters</span>
+
+            <h2>
+                A better tomorrow<br>
+                begins with us.
+            </h2>
+
+            <p>
+                Whether you contribute your time, share your skills
+                or support an initiative, your participation can
+                help create a positive difference. Join UNITED
+                and become part of something meaningful.
+            </p>
+        </div>
+
+        <div class="join-action">
+            <a href="donate.html" class="primary-button">
+                Support our mission <span>↗</span>
+            </a>
+
+            <p>
+                Every contribution starts with a simple decision
+                to make a difference.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- CLOSING MESSAGE -->
+
+    <section class="closing reveal">
+        <span class="section-label">One shared purpose</span>
+
+        <h2>
+            When we come together,
+            <span>possibilities grow.</span>
+        </h2>
+
+        <p>
+            Be part of the movement. Be part of the change.
+        </p>
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div>
+                <a href="index.html" class="footer-logo">UNITED<span>.</span></a>
+
+                <p>
+                    Bringing people together to create opportunities,
+                    strengthen communities and make meaningful change
+                    possible.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="our-work.html">Our Work</a>
+                <a href="campaigns.html">Campaigns</a>
+                <a href="stories.html">Our Stories</a>
+                <a href="contact.html">Contact</a>
+                <a href="donate.html">Donate</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 UNITED. All Rights Reserved.</span>
+            <span>United by purpose. Driven by change.</span>
+        </div>
+
+    </footer>
+
+</div>
+
+
+<script>
+
+// SLIDE-OUT NAVIGATION
+
+
+
+
+// CAMPAIGN FILTER
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const campaignCards = document.querySelectorAll(".campaign-card");
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        filterButtons.forEach(item => item.classList.remove("active"));
+        button.classList.add("active");
+
+        const selected = button.dataset.filter;
+
+        campaignCards.forEach(card => {
+
+            const category = card.dataset.category;
+
+            if (selected === "all" || selected === category) {
+                card.classList.remove("hidden");
+            } else {
+                card.classList.add("hidden");
+            }
+
+        });
+
+    });
+
+});
+
+
+// SCROLL REVEAL
+
+const revealElements = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+
+    const observer = new IntersectionObserver((entries, obs) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                obs.unobserve(entry.target);
+            }
+
+        });
+
+    }, {
+        threshold: 0.12
+    });
+
+    revealElements.forEach(element => observer.observe(element));
+
+} else {
+
+    revealElements.forEach(element => element.classList.add("visible"));
+
+}
+
+</script>
+
+</body>
+</html>
+
