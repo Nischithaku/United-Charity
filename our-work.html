@@ -1672,7 +1672,1162 @@ img {
         animation: none !important;
     }
 }
+/* ==========================================
+   1. CHANGE IN EVERY COMMUNITY
+========================================== */
 
+.community-change-section {
+    padding: 110px 9%;
+    background: #fff;
+    overflow: hidden;
+}
+
+.community-change-heading {
+    max-width: 760px;
+    margin-bottom: 55px;
+}
+
+.community-change-heading h2,
+.action-heading h2,
+.difference-heading h2,
+.stories-heading h2,
+.self-reliance-heading h2,
+.people-heading h2,
+.possibilities-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.12;
+    letter-spacing: -2.5px;
+    margin: 18px 0;
+    color: var(--dark);
+}
+
+.community-change-heading h2 span,
+.action-heading h2 span,
+.difference-heading h2 span,
+.stories-heading h2 span,
+.self-reliance-heading h2 span,
+.people-heading h2 span,
+.possibilities-heading h2 span {
+    color: #86bd77;
+    font-style: italic;
+}
+
+.community-change-heading p,
+.action-heading p,
+.difference-heading p,
+.stories-heading p,
+.self-reliance-heading p,
+.people-heading p,
+.possibilities-heading p {
+    font-size: 13px;
+    line-height: 2;
+    color: var(--grey);
+    max-width: 570px;
+}
+
+.community-change-layout {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.community-change-image {
+    height: 490px;
+    position: relative;
+    overflow: hidden;
+}
+
+.community-change-image img {
+    height: 100%;
+    transition: transform 1s ease;
+}
+
+.community-change-image:hover img {
+    transform: scale(1.07);
+}
+
+.community-change-label {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    background: var(--lime);
+    color: var(--dark);
+    padding: 17px 22px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.community-change-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.change-point {
+    display: grid;
+    grid-template-columns: 55px 1fr;
+    gap: 20px;
+    padding: 30px 0;
+    border-bottom: 1px solid #e4ece2;
+}
+
+.change-point > span {
+    font-family: 'Manrope', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    color: #9acb8d;
+}
+
+.change-point h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.change-point p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* ==========================================
+   2. OUR WORK IN ACTION
+========================================== */
+
+.action-section {
+    padding: 110px 9%;
+    background: #f2f8ef;
+}
+
+.action-heading {
+    max-width: 750px;
+    margin-bottom: 55px;
+}
+
+.action-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.action-card {
+    background: white;
+    overflow: hidden;
+    transition: transform .5s ease, box-shadow .5s ease;
+}
+
+.action-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 20px 50px rgba(0, 37, 27, .09);
+}
+
+.action-image {
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+
+.action-image img {
+    height: 100%;
+    transition: transform .9s ease;
+}
+
+.action-card:hover .action-image img {
+    transform: scale(1.08);
+}
+
+.action-index {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    background: var(--lime);
+    color: var(--dark);
+    font-weight: 800;
+    font-size: 12px;
+}
+
+.action-content {
+    padding: 30px;
+}
+
+.action-content > span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #85b979;
+}
+
+.action-content h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 27px;
+    letter-spacing: -1px;
+    margin: 13px 0;
+}
+
+.action-content p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.action-content a {
+    display: inline-block;
+    color: var(--dark);
+    font-size: 12px;
+    font-weight: 800;
+    margin-top: 20px;
+    transition: color .3s;
+}
+
+.action-content a:hover {
+    color: #82b873;
+}
+
+
+/* ==========================================
+   3. THE DIFFERENCE WE AIM TO MAKE
+========================================== */
+
+.difference-section {
+    padding: 110px 9%;
+    background: white;
+}
+
+.difference-heading {
+    max-width: 750px;
+    margin-bottom: 55px;
+}
+
+.difference-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid #e3ebe1;
+    border-bottom: 1px solid #e3ebe1;
+}
+
+.difference-card {
+    padding: 35px 23px;
+    border-right: 1px solid #e3ebe1;
+    position: relative;
+    transition: background .4s, transform .4s;
+}
+
+.difference-card:last-child {
+    border-right: 0;
+}
+
+.difference-card:hover {
+    background: #f1f8ed;
+    transform: translateY(-5px);
+}
+
+.difference-icon {
+    font-size: 37px;
+    color: #8bc67c;
+    display: block;
+    margin-bottom: 25px;
+}
+
+.difference-card h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 19px;
+    margin-bottom: 14px;
+}
+
+.difference-card p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.difference-bottom {
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #80b576;
+}
+
+.difference-note {
+    margin-top: 35px;
+    padding: 22px;
+    background: #f0f7ec;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--dark);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.difference-note span {
+    font-size: 25px;
+    color: #8bc67c;
+}
+
+
+/* ==========================================
+   4. STORIES BEHIND THE CHANGE
+========================================== */
+
+.stories-section {
+    padding: 110px 9%;
+    background: #f2f7ef;
+}
+
+.stories-heading {
+    max-width: 750px;
+    margin-bottom: 55px;
+}
+
+.stories-layout {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 25px;
+}
+
+.story-main {
+    position: relative;
+    height: 590px;
+    overflow: hidden;
+    background: var(--dark);
+}
+
+.story-main img {
+    height: 100%;
+    filter: brightness(.65);
+    transition: transform 1s ease;
+}
+
+.story-main:hover img {
+    transform: scale(1.07);
+}
+
+.story-main-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 35px;
+    background: linear-gradient(transparent, rgba(0, 25, 17, .95));
+    color: white;
+}
+
+.story-main-overlay > span,
+.story-small > div > span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: var(--lime);
+}
+
+.story-main-overlay h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 34px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.story-main-overlay p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: #dce7df;
+}
+
+.stories-side {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.story-small {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 22px;
+    align-items: center;
+    background: white;
+    padding: 15px;
+    flex: 1;
+}
+
+.story-small-image {
+    height: 100%;
+    min-height: 210px;
+    overflow: hidden;
+}
+
+.story-small-image img {
+    height: 100%;
+    transition: transform .8s ease;
+}
+
+.story-small:hover img {
+    transform: scale(1.08);
+}
+
+.story-small > div > span {
+    color: #86bd77;
+}
+
+.story-small h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 19px;
+    line-height: 1.4;
+    margin: 12px 0;
+}
+
+.story-small p {
+    color: var(--grey);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.stories-disclaimer {
+    font-size: 10px;
+    color: var(--grey);
+    margin-top: 20px;
+    line-height: 1.7;
+}
+
+
+/* ==========================================
+   5. FROM SUPPORT TO SELF-RELIANCE
+========================================== */
+
+.self-reliance-section {
+    padding: 110px 9%;
+    background: #f1f8ed;
+}
+
+.self-reliance-heading {
+    max-width: 780px;
+    margin-bottom: 65px;
+}
+
+.self-reliance-steps {
+    display: grid;
+    grid-template-columns: 1fr 45px 1fr 45px 1fr;
+    align-items: center;
+    gap: 12px;
+}
+
+.self-step {
+    min-height: 310px;
+    padding: 30px;
+    background: white;
+    position: relative;
+    overflow: hidden;
+    transition: transform .4s, background .4s;
+}
+
+.self-step:hover {
+    transform: translateY(-10px);
+}
+
+.self-step-featured {
+    background: var(--dark);
+    color: white;
+}
+
+.self-step-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.self-step-top > span {
+    color: #85b979;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.self-step-icon {
+    font-size: 35px;
+    color: #8bc67c;
+}
+
+.self-step h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 29px;
+    margin: 65px 0 15px;
+}
+
+.self-step p {
+    font-size: 12px;
+    color: var(--grey);
+    line-height: 1.9;
+}
+
+.self-step-featured p {
+    color: #c5d4c9;
+}
+
+.self-step-line {
+    height: 3px;
+    width: 45px;
+    background: #9bd28d;
+    position: absolute;
+    bottom: 0;
+    left: 30px;
+    transition: width .5s;
+}
+
+.self-step:hover .self-step-line {
+    width: calc(100% - 60px);
+}
+
+.self-connector {
+    text-align: center;
+    font-size: 27px;
+    color: #87bd79;
+    animation: connectorPulse 2s ease-in-out infinite;
+}
+
+@keyframes connectorPulse {
+    50% {
+        transform: translateX(7px);
+    }
+}
+
+.self-reliance-bottom {
+    text-align: center;
+    margin-top: 45px;
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--dark);
+}
+
+
+/* ==========================================
+   6. THE PEOPLE BEHIND THE PURPOSE
+========================================== */
+
+.people-section {
+    padding: 110px 9%;
+    background: white;
+}
+
+.people-heading {
+    max-width: 750px;
+    margin-bottom: 55px;
+}
+
+.people-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.people-card {
+    background: #f3f8f0;
+    overflow: hidden;
+    transition: transform .5s;
+}
+
+.people-card:hover {
+    transform: translateY(-9px);
+}
+
+.people-image {
+    height: 290px;
+    overflow: hidden;
+}
+
+.people-image img {
+    height: 100%;
+    transition: transform .9s;
+}
+
+.people-card:hover .people-image img {
+    transform: scale(1.08);
+}
+
+.people-info {
+    padding: 25px;
+}
+
+.people-info > span {
+    color: #86bd77;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.people-info h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 22px;
+    line-height: 1.3;
+    margin: 13px 0;
+}
+
+.people-info p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.people-footer {
+    margin-top: 45px;
+    padding: 25px;
+    border-top: 1px solid #e4ece2;
+    border-bottom: 1px solid #e4ece2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    color: var(--dark);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.people-footer-symbol {
+    color: #8bc67c;
+    font-size: 27px;
+    animation: futureSpin 15s linear infinite;
+}
+
+
+/* ==========================================
+   7. ONE MISSION, MANY POSSIBILITIES
+========================================== */
+
+.possibilities-section {
+    padding: 110px 9%;
+    background: #f0f7ec;
+}
+
+.possibilities-heading {
+    max-width: 750px;
+    margin-bottom: 55px;
+}
+
+.possibilities-layout {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.possibility-main {
+    background: var(--dark);
+    color: white;
+    padding: 35px;
+    text-align: center;
+    min-height: 490px;
+}
+
+.possibility-label {
+    display: block;
+    text-align: left;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--lime);
+}
+
+.possibility-orbit {
+    width: 280px;
+    height: 280px;
+    margin: 35px auto;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.orbit-ring {
+    position: absolute;
+    border: 1px solid rgba(199, 255, 186, .35);
+    border-radius: 50%;
+}
+
+.orbit-ring-one {
+    inset: 15px;
+    animation: beyondRotate 20s linear infinite;
+}
+
+.orbit-ring-two {
+    inset: 40px;
+    animation: beyondRotate 15s linear infinite reverse;
+}
+
+.possibility-center {
+    width: 120px;
+    height: 120px;
+    background: var(--lime);
+    color: var(--dark);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Manrope', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    z-index: 2;
+    box-shadow: 0 0 45px rgba(199, 255, 186, .15);
+}
+
+.possibility-center small {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.orbit-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--lime);
+    position: absolute;
+    animation: beyondPulse 2s infinite;
+}
+
+.orbit-dot-one {
+    top: 25px;
+    left: 65px;
+}
+
+.orbit-dot-two {
+    right: 22px;
+    top: 125px;
+}
+
+.orbit-dot-three {
+    bottom: 20px;
+    left: 125px;
+}
+
+.possibility-main h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.possibility-main > p {
+    color: #c0d1c5;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.possibility-list {
+    border-top: 1px solid #d4e4ce;
+}
+
+.possibility-item {
+    display: grid;
+    grid-template-columns: 40px 1fr 30px;
+    gap: 15px;
+    align-items: center;
+    padding: 25px 10px;
+    border-bottom: 1px solid #d4e4ce;
+    transition: background .3s, padding .3s;
+}
+
+.possibility-item:hover {
+    background: white;
+    padding-left: 20px;
+}
+
+.possibility-item > span:first-child {
+    color: #86bd77;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.possibility-item h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.possibility-item p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.possibility-arrow {
+    font-size: 20px;
+    color: #87bd79;
+    transition: transform .3s;
+}
+
+.possibility-item:hover .possibility-arrow {
+    transform: translate(5px, -5px);
+}
+
+
+/* ==========================================
+   8. THE JOURNEY NEVER STOPS
+========================================== */
+
+.journey-section {
+    padding: 115px 9%;
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.journey-background-circle {
+    width: 650px;
+    height: 650px;
+    border: 1px solid rgba(199, 255, 186, .12);
+    border-radius: 50%;
+    position: absolute;
+    top: -300px;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.journey-background-circle::before,
+.journey-background-circle::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(199, 255, 186, .1);
+    border-radius: 50%;
+    inset: 50px;
+}
+
+.journey-background-circle::after {
+    inset: 110px;
+}
+
+.journey-content {
+    max-width: 850px;
+    margin: auto;
+    position: relative;
+    z-index: 1;
+}
+
+.journey-content .eyebrow {
+    color: var(--lime);
+}
+
+.journey-content h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(40px, 6vw, 72px);
+    line-height: 1.1;
+    letter-spacing: -3px;
+    margin: 22px 0;
+}
+
+.journey-content h2 span {
+    color: var(--lime);
+    font-style: italic;
+}
+
+.journey-content > p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #c1d0c5;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.journey-line {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 65px 0 50px;
+    position: relative;
+}
+
+.journey-line::before {
+    content: "";
+    position: absolute;
+    top: 21px;
+    left: 12.5%;
+    right: 12.5%;
+    height: 1px;
+    background: #527260;
+}
+
+.journey-point {
+    position: relative;
+    z-index: 1;
+}
+
+.journey-point span {
+    width: 43px;
+    height: 43px;
+    margin: auto;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--lime);
+    background: var(--dark);
+    border-radius: 50%;
+    color: var(--lime);
+    font-size: 11px;
+    transition: background .3s, color .3s, transform .3s;
+}
+
+.journey-point:hover span {
+    background: var(--lime);
+    color: var(--dark);
+    transform: scale(1.15);
+}
+
+.journey-point p {
+    font-size: 11px;
+    margin-top: 15px;
+    letter-spacing: 1px;
+}
+
+.journey-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    padding: 17px 27px;
+    border-radius: 40px;
+    background: var(--lime);
+    color: var(--dark);
+    font-size: 12px;
+    font-weight: 800;
+    transition: transform .3s, background .3s;
+}
+
+.journey-button:hover {
+    background: white;
+    transform: translateY(-5px);
+}
+
+.journey-button span {
+    transition: transform .3s;
+}
+
+.journey-button:hover span {
+    transform: translate(5px, -5px);
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN - ALL NEW SECTIONS
+========================================== */
+
+@media(max-width:950px) {
+
+    .community-change-layout,
+    .stories-layout,
+    .possibilities-layout {
+        gap: 30px;
+    }
+
+    .difference-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .difference-card:nth-child(2) {
+        border-right: 0;
+    }
+
+    .difference-card:nth-child(1),
+    .difference-card:nth-child(2) {
+        border-bottom: 1px solid #e3ebe1;
+    }
+
+    .self-reliance-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .self-connector {
+        transform: rotate(90deg);
+        padding: 8px;
+    }
+
+    .self-connector:hover {
+        transform: rotate(90deg);
+    }
+
+    .people-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media(max-width:650px) {
+
+    .community-change-section,
+    .action-section,
+    .difference-section,
+    .stories-section,
+    .self-reliance-section,
+    .people-section,
+    .possibilities-section {
+        padding: 70px 7%;
+    }
+
+    .community-change-layout,
+    .stories-layout,
+    .possibilities-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .community-change-image {
+        height: 340px;
+    }
+
+    .community-change-heading,
+    .action-heading,
+    .difference-heading,
+    .stories-heading,
+    .self-reliance-heading,
+    .people-heading,
+    .possibilities-heading {
+        margin-bottom: 40px;
+    }
+
+    .community-change-heading h2,
+    .action-heading h2,
+    .difference-heading h2,
+    .stories-heading h2,
+    .self-reliance-heading h2,
+    .people-heading h2,
+    .possibilities-heading h2 {
+        letter-spacing: -2px;
+    }
+
+    .action-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .action-image {
+        height: 250px;
+    }
+
+    .difference-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .difference-card {
+        border-right: 0;
+        border-bottom: 1px solid #e3ebe1;
+    }
+
+    .difference-card:last-child {
+        border-bottom: 0;
+    }
+
+    .story-main {
+        height: 420px;
+    }
+
+    .story-main-overlay {
+        padding: 22px;
+    }
+
+    .story-main-overlay h3 {
+        font-size: 27px;
+    }
+
+    .story-small {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .story-small-image {
+        height: 220px;
+    }
+
+    .self-step {
+        min-height: 260px;
+    }
+
+    .self-step h3 {
+        margin-top: 45px;
+    }
+
+    .people-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .people-image {
+        height: 280px;
+    }
+
+    .people-footer {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .possibility-main {
+        min-height: 440px;
+        padding: 25px;
+    }
+
+    .possibility-orbit {
+        width: 260px;
+        height: 260px;
+    }
+
+    .possibility-item {
+        grid-template-columns: 30px 1fr 25px;
+        gap: 10px;
+    }
+
+    .journey-section {
+        padding: 80px 7%;
+    }
+
+    .journey-content h2 {
+        letter-spacing: -2px;
+    }
+
+    .journey-line {
+        margin: 45px 0;
+    }
+
+    .journey-point p {
+        font-size: 9px;
+        letter-spacing: 0;
+    }
+
+    .journey-point span {
+        width: 37px;
+        height: 37px;
+        font-size: 10px;
+    }
+
+    .journey-line::before {
+        top: 18px;
+    }
+
+}
+
+
+/* ==========================================
+   REDUCED MOTION FOR NEW SECTIONS
+========================================== */
+
+@media(prefers-reduced-motion: reduce) {
+
+    .self-connector,
+    .possibility-orbit,
+    .orbit-ring,
+    .orbit-dot,
+    .people-footer-symbol {
+        animation: none !important;
+    }
+
+    .journey-point span,
+    .action-card,
+    .people-card,
+    .difference-card,
+    .self-step {
+        transition: none !important;
+    }
+
+}
 
 </style>
 </head>
@@ -1682,7 +2837,7 @@ img {
 <div class="outer">
 <div class="site">
 
-<!-- ==================================
+<!-- ==================================g
      NAVIGATION
 ================================== -->
 <header class="navbar">
@@ -1802,6 +2957,80 @@ img {
         <a href="about.html" class="btn">
             Know More About UNITED ↗
         </a>
+
+    </div>
+
+</section>
+<section class="community-change-section">
+
+    <div class="community-change-heading reveal">
+        <span class="eyebrow">Change Starts Close to Home</span>
+
+        <h2>
+            Every Community Has
+            <span>a Story Worth Changing.</span>
+        </h2>
+
+        <p>
+            Behind every community are individuals with dreams,
+            aspirations and the determination to build a better
+            future. We believe meaningful change begins by
+            understanding their stories and recognising
+            their potential.
+        </p>
+    </div>
+
+    <div class="community-change-layout">
+
+        <div class="community-change-image reveal">
+            <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=1200&q=85"
+                 alt="Volunteers supporting a community">
+
+            <div class="community-change-label">
+                LISTEN. UNDERSTAND. ACT.
+            </div>
+        </div>
+
+        <div class="community-change-content">
+
+            <article class="change-point reveal">
+                <span>01</span>
+                <div>
+                    <h3>Understand Every Story</h3>
+                    <p>
+                        Every individual has different experiences
+                        and aspirations. Listening helps us
+                        understand what meaningful support
+                        can look like.
+                    </p>
+                </div>
+            </article>
+
+            <article class="change-point reveal">
+                <span>02</span>
+                <div>
+                    <h3>Recognise Every Possibility</h3>
+                    <p>
+                        We believe everyone deserves opportunities
+                        to learn, discover their strengths and
+                        move towards their goals.
+                    </p>
+                </div>
+            </article>
+
+            <article class="change-point reveal">
+                <span>03</span>
+                <div>
+                    <h3>Build Change Together</h3>
+                    <p>
+                        When people come together with a shared
+                        purpose, individual efforts can become
+                        meaningful collective progress.
+                    </p>
+                </div>
+            </article>
+
+        </div>
 
     </div>
 
@@ -1958,6 +3187,116 @@ img {
     </div>
 
 </section>
+<section class="action-section">
+
+    <div class="action-heading reveal">
+
+        <span class="eyebrow">Our Work in Action</span>
+
+        <h2>
+            Turning Purpose Into
+            <span>Possibility.</span>
+        </h2>
+
+        <p>
+            Every area of our work represents an opportunity
+            to support individuals, strengthen communities
+            and encourage a more inclusive future.
+        </p>
+
+    </div>
+
+    <div class="action-grid">
+
+        <article class="action-card reveal">
+
+            <div class="action-image">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=85"
+                     alt="Students learning together">
+
+                <span class="action-index">01</span>
+            </div>
+
+            <div class="action-content">
+                <span>LEARNING & GROWTH</span>
+                <h3>Education Opens Doors.</h3>
+                <p>
+                    Encouraging access to learning and creating
+                    opportunities for individuals to discover
+                    their abilities.
+                </p>
+                <a href="campaigns.html">Discover More ↗</a>
+            </div>
+
+        </article>
+
+        <article class="action-card reveal">
+
+            <div class="action-image">
+                <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1000&q=85"
+                     alt="Healthcare professional supporting a patient">
+
+                <span class="action-index">02</span>
+            </div>
+
+            <div class="action-content">
+                <span>HEALTH & WELL-BEING</span>
+                <h3>Care Creates Confidence.</h3>
+                <p>
+                    Promoting awareness, essential support and
+                    the importance of healthier communities.
+                </p>
+                <a href="campaigns.html">Discover More ↗</a>
+            </div>
+
+        </article>
+
+        <article class="action-card reveal">
+
+            <div class="action-image">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1000&q=85"
+                     alt="Woman working confidently">
+
+                <span class="action-index">03</span>
+            </div>
+
+            <div class="action-content">
+                <span>WOMEN & OPPORTUNITY</span>
+                <h3>Empowerment Creates Change.</h3>
+                <p>
+                    Supporting access to knowledge, skills
+                    and opportunities that encourage
+                    confidence and independence.
+                </p>
+                <a href="campaigns.html">Discover More ↗</a>
+            </div>
+
+        </article>
+
+        <article class="action-card reveal">
+
+            <div class="action-image">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85"
+                     alt="People collaborating at work">
+
+                <span class="action-index">04</span>
+            </div>
+
+            <div class="action-content">
+                <span>SKILLS & LIVELIHOOD</span>
+                <h3>Skills Build Futures.</h3>
+                <p>
+                    Encouraging skill development and meaningful
+                    opportunities for sustainable livelihoods.
+                </p>
+                <a href="campaigns.html">Discover More ↗</a>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
 
 
 <!-- ==================================
@@ -2106,6 +3445,76 @@ img {
     </div>
 
 </section>
+<section class="difference-section">
+
+    <div class="difference-heading reveal">
+
+        <span class="eyebrow">The Difference We Aim to Make</span>
+
+        <h2>
+            Impact Begins With
+            <span>Meaningful Possibilities.</span>
+        </h2>
+
+        <p>
+            Change is not always measured through numbers.
+            Sometimes, it can be seen in a new opportunity,
+            a stronger community or the confidence
+            to take another step forward.
+        </p>
+
+    </div>
+
+    <div class="difference-grid">
+
+        <article class="difference-card reveal">
+            <span class="difference-icon">✳</span>
+            <h3>Access to Education</h3>
+            <p>
+                Creating awareness around learning opportunities
+                and the possibilities that knowledge can bring.
+            </p>
+            <span class="difference-bottom">KNOWLEDGE & GROWTH</span>
+        </article>
+
+        <article class="difference-card reveal">
+            <span class="difference-icon">♡</span>
+            <h3>Healthier Communities</h3>
+            <p>
+                Encouraging awareness, care and support
+                for individual and community well-being.
+            </p>
+            <span class="difference-bottom">CARE & WELL-BEING</span>
+        </article>
+
+        <article class="difference-card reveal">
+            <span class="difference-icon">↗</span>
+            <h3>Greater Independence</h3>
+            <p>
+                Supporting opportunities that help individuals
+                build skills and work towards self-reliance.
+            </p>
+            <span class="difference-bottom">SKILLS & CONFIDENCE</span>
+        </article>
+
+        <article class="difference-card reveal">
+            <span class="difference-icon">◎</span>
+            <h3>Stronger Connections</h3>
+            <p>
+                Bringing people together through participation,
+                collaboration and shared responsibility.
+            </p>
+            <span class="difference-bottom">UNITY & PARTICIPATION</span>
+        </article>
+
+    </div>
+
+    <div class="difference-note reveal">
+        <span>✳</span>
+        Meaningful progress begins when possibilities become accessible to everyone.
+    </div>
+
+</section>
 
 
 <!-- ==================================
@@ -2196,6 +3605,91 @@ img {
     </div>
 
 </section>
+<section class="stories-section">
+
+    <div class="stories-heading reveal">
+
+        <span class="eyebrow">Beyond the Initiatives</span>
+
+        <h2>
+            Every Change Has
+            <span>a Human Story.</span>
+        </h2>
+
+        <p>
+            Behind every meaningful effort are people,
+            experiences and possibilities that remind us
+            why working together matters.
+        </p>
+
+    </div>
+
+    <div class="stories-layout">
+
+        <article class="story-main reveal">
+
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1400&q=85"
+                 alt="Children learning and interacting">
+
+            <div class="story-main-overlay">
+                <span>01 / THE POWER OF LEARNING</span>
+                <h3>A World of Possibilities Begins With Education.</h3>
+                <p>
+                    Every learning opportunity can inspire curiosity,
+                    strengthen confidence and encourage new dreams.
+                </p>
+            </div>
+
+        </article>
+
+        <div class="stories-side">
+
+            <article class="story-small reveal">
+
+                <div class="story-small-image">
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=85"
+                         alt="Women working together">
+                </div>
+
+                <div>
+                    <span>02 / EMPOWERMENT</span>
+                    <h3>When Opportunities Grow, So Does Confidence.</h3>
+                    <p>
+                        Encouraging individuals to discover
+                        their strengths and possibilities.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="story-small reveal">
+
+                <div class="story-small-image">
+                    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=85"
+                         alt="People sharing a community moment">
+                </div>
+
+                <div>
+                    <span>03 / TOGETHERNESS</span>
+                    <h3>Stronger Communities Begin With Connection.</h3>
+                    <p>
+                        Shared experiences can create
+                        stronger relationships and belonging.
+                    </p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+    <p class="stories-disclaimer">
+        Illustrative imagery. Stories and photographs of actual
+        beneficiaries can be added as documented initiatives become available.
+    </p>
+
+</section>
 
 <!-- ==================================
      CHANGE IN MOTION
@@ -2273,6 +3767,96 @@ img {
     </div>
 
 </section>
+<section class="self-reliance-section">
+
+    <div class="self-reliance-heading reveal">
+
+        <span class="eyebrow">Creating Opportunities That Last</span>
+
+        <h2>
+            From Receiving Support
+            <span>to Creating Possibilities.</span>
+        </h2>
+
+        <p>
+            Meaningful support can become the starting point
+            for something greater. We believe in encouraging
+            individuals to develop the confidence, knowledge
+            and abilities to shape their own futures.
+        </p>
+
+    </div>
+
+    <div class="self-reliance-steps">
+
+        <article class="self-step reveal">
+
+            <div class="self-step-top">
+                <span>01</span>
+                <div class="self-step-icon">♡</div>
+            </div>
+
+            <h3>Support</h3>
+
+            <p>
+                Recognising needs and creating access to
+                meaningful support and opportunities.
+            </p>
+
+            <div class="self-step-line"></div>
+
+        </article>
+
+        <div class="self-connector reveal">→</div>
+
+        <article class="self-step self-step-featured reveal">
+
+            <div class="self-step-top">
+                <span>02</span>
+                <div class="self-step-icon">✳</div>
+            </div>
+
+            <h3>Develop</h3>
+
+            <p>
+                Encouraging learning, skill development
+                and the confidence to explore new possibilities.
+            </p>
+
+            <div class="self-step-line"></div>
+
+        </article>
+
+        <div class="self-connector reveal">→</div>
+
+        <article class="self-step reveal">
+
+            <div class="self-step-top">
+                <span>03</span>
+                <div class="self-step-icon">↗</div>
+            </div>
+
+            <h3>Grow</h3>
+
+            <p>
+                Supporting individuals as they work towards
+                greater independence and their aspirations.
+            </p>
+
+            <div class="self-step-line"></div>
+
+        </article>
+
+    </div>
+
+    <div class="self-reliance-bottom reveal">
+        <p>
+            The goal is not simply to make a difference today,
+            but to encourage possibilities for tomorrow.
+        </p>
+    </div>
+
+</section>
 
 
 <!-- ==================================
@@ -2328,6 +3912,94 @@ img {
 
         </div>
 
+    </div>
+
+</section>
+<section class="people-section">
+
+    <div class="people-heading reveal">
+
+        <span class="eyebrow">The People Behind UNITED</span>
+
+        <h2>
+            Change Is Never
+            <span>a One-Person Journey.</span>
+        </h2>
+
+        <p>
+            Every meaningful initiative depends on people
+            who believe in a shared purpose. Different
+            experiences and abilities come together
+            to create opportunities for positive change.
+        </p>
+
+    </div>
+
+    <div class="people-grid">
+
+        <article class="people-card reveal">
+
+            <div class="people-image">
+                <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=900&q=85"
+                     alt="Community volunteers working together">
+            </div>
+
+            <div class="people-info">
+                <span>01 / VOLUNTEERS</span>
+                <h3>The Power of Giving Time.</h3>
+                <p>
+                    Individuals who share their time,
+                    energy and enthusiasm to support
+                    meaningful initiatives.
+                </p>
+            </div>
+
+        </article>
+
+        <article class="people-card reveal">
+
+            <div class="people-image">
+                <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=85"
+                     alt="Young people learning together">
+            </div>
+
+            <div class="people-info">
+                <span>02 / COMMUNITIES</span>
+                <h3>The Strength of Participation.</h3>
+                <p>
+                    People whose voices, experiences
+                    and involvement help shape
+                    meaningful community progress.
+                </p>
+            </div>
+
+        </article>
+
+        <article class="people-card reveal">
+
+            <div class="people-image">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85"
+                     alt="Collaborators working together">
+            </div>
+
+            <div class="people-info">
+                <span>03 / COLLABORATORS</span>
+                <h3>The Value of Working Together.</h3>
+                <p>
+                    Individuals and organisations
+                    bringing different strengths
+                    towards a common purpose.
+                </p>
+            </div>
+
+        </article>
+
+    </div>
+
+    <div class="people-footer reveal">
+        <span>ONE SHARED PURPOSE</span>
+        <span class="people-footer-symbol">✳</span>
+        <span>MANY PEOPLE. MANY POSSIBILITIES.</span>
     </div>
 
 </section>
@@ -2426,6 +4098,109 @@ img {
     </div>
 
 </section>
+<section class="possibilities-section">
+
+    <div class="possibilities-heading reveal">
+
+        <span class="eyebrow">One Mission. Many Possibilities.</span>
+
+        <h2>
+            Different Efforts.
+            <span>One Shared Direction.</span>
+        </h2>
+
+        <p>
+            Positive change can take many forms.
+            Every effort, whether big or small,
+            can become part of a larger purpose.
+        </p>
+
+    </div>
+
+    <div class="possibilities-layout">
+
+        <div class="possibility-main reveal">
+
+            <span class="possibility-label">THE UNITED VISION</span>
+
+            <div class="possibility-orbit">
+                <div class="orbit-ring orbit-ring-one"></div>
+                <div class="orbit-ring orbit-ring-two"></div>
+
+                <div class="possibility-center">
+                    UNITED
+                    <small>TOGETHER</small>
+                </div>
+
+                <span class="orbit-dot orbit-dot-one"></span>
+                <span class="orbit-dot orbit-dot-two"></span>
+                <span class="orbit-dot orbit-dot-three"></span>
+            </div>
+
+            <h3>Many Paths. One Purpose.</h3>
+
+            <p>
+                Bringing people and possibilities together
+                to encourage meaningful change.
+            </p>
+
+        </div>
+
+        <div class="possibility-list">
+
+            <article class="possibility-item reveal">
+                <span>01</span>
+                <div>
+                    <h3>Learn</h3>
+                    <p>
+                        Discover knowledge, explore ideas
+                        and create new opportunities.
+                    </p>
+                </div>
+                <span class="possibility-arrow">↗</span>
+            </article>
+
+            <article class="possibility-item reveal">
+                <span>02</span>
+                <div>
+                    <h3>Care</h3>
+                    <p>
+                        Encourage compassion, awareness
+                        and community well-being.
+                    </p>
+                </div>
+                <span class="possibility-arrow">↗</span>
+            </article>
+
+            <article class="possibility-item reveal">
+                <span>03</span>
+                <div>
+                    <h3>Empower</h3>
+                    <p>
+                        Help individuals discover their
+                        strengths and build confidence.
+                    </p>
+                </div>
+                <span class="possibility-arrow">↗</span>
+            </article>
+
+            <article class="possibility-item reveal">
+                <span>04</span>
+                <div>
+                    <h3>Unite</h3>
+                    <p>
+                        Bring people together through
+                        shared responsibility and action.
+                    </p>
+                </div>
+                <span class="possibility-arrow">↗</span>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
 
 
 <!-- ==================================
@@ -2453,6 +4228,58 @@ img {
 
         <a href="contact.html" class="future-link">
             Connect With UNITED <span>↗</span>
+        </a>
+
+    </div>
+
+</section>
+<section class="journey-section">
+
+    <div class="journey-background-circle"></div>
+
+    <div class="journey-content reveal">
+
+        <span class="eyebrow">A Journey Without Limits</span>
+
+        <h2>
+            Change Doesn't End
+            <span>With One Step.</span>
+        </h2>
+
+        <p>
+            Every possibility creates room for another.
+            Every connection can inspire a new beginning.
+            And every meaningful effort reminds us that
+            a better future is something we can continue
+            working towards together.
+        </p>
+
+        <div class="journey-line">
+
+            <div class="journey-point">
+                <span>01</span>
+                <p>Imagine</p>
+            </div>
+
+            <div class="journey-point">
+                <span>02</span>
+                <p>Connect</p>
+            </div>
+
+            <div class="journey-point">
+                <span>03</span>
+                <p>Act</p>
+            </div>
+
+            <div class="journey-point">
+                <span>04</span>
+                <p>Continue</p>
+            </div>
+
+        </div>
+
+        <a href="contact.html" class="journey-button">
+            Be Part of the Journey <span>↗</span>
         </a>
 
     </div>
@@ -2624,6 +4451,46 @@ if ("IntersectionObserver" in window && !reduceMotion.matches) {
     });
 
 }
+/* ==========================================
+   STAGGERED ANIMATION FOR NEW SECTIONS
+========================================== */
+
+const animatedGroups = document.querySelectorAll(
+    ".action-grid, .difference-grid, .people-grid, .self-reliance-steps, .possibility-list, .journey-line"
+);
+
+animatedGroups.forEach(group => {
+
+    const children = group.querySelectorAll(".reveal");
+
+    children.forEach((item, index) => {
+
+        item.style.transitionDelay = `${index * 0.12}s`;
+
+    });
+
+});
+
+
+/* ==========================================
+   IMAGE REVEAL EFFECT
+========================================== */
+
+const imageSections = document.querySelectorAll(
+    ".community-change-image, .action-image, .story-main, .story-small-image, .people-image"
+);
+
+imageSections.forEach(section => {
+
+    section.addEventListener("mouseenter", () => {
+        section.classList.add("image-active");
+    });
+
+    section.addEventListener("mouseleave", () => {
+        section.classList.remove("image-active");
+    });
+
+});
 
 </script>
 

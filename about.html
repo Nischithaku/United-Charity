@@ -1404,6 +1404,499 @@ img {
     }
 }
 
+/* =========================================
+   NEW ABOUT PAGE CONTENT
+   UNIQUE ANIMATION COLLECTION
+========================================= */
+
+/* SECTION 1 — CHANGE HAS MANY FACES */
+
+.faces-section {
+    padding: 105px 9%;
+    background: #fff;
+    overflow: hidden;
+}
+
+.faces-heading {
+    max-width: 720px;
+    margin-bottom: 55px;
+}
+
+.faces-heading h2 {
+    font: 600 clamp(36px, 5vw, 57px) 'Manrope', sans-serif;
+    line-height: 1.15;
+    letter-spacing: -2.5px;
+    margin: 17px 0;
+    color: var(--dark);
+}
+
+.faces-heading p {
+    max-width: 550px;
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.faces-grid {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 22px;
+}
+
+.faces-feature {
+    position: relative;
+    min-height: 510px;
+    overflow: hidden;
+    background: #eaf8e7;
+}
+
+.faces-feature img {
+    width: 100%;
+    height: 100%;
+    min-height: 510px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    clip-path: inset(0 100% 0 0);
+    transition: filter .8s ease, transform 1s ease;
+}
+
+.faces-feature.show img {
+    animation: facesImageReveal 1.5s cubic-bezier(.77, 0, .18, 1) forwards;
+}
+
+@keyframes facesImageReveal {
+    to {
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+.faces-feature:hover img {
+    filter: grayscale(0);
+    transform: scale(1.045);
+}
+
+.faces-caption {
+    position: absolute;
+    left: 28px;
+    right: 28px;
+    bottom: 28px;
+    padding: 25px;
+    background: rgba(0, 37, 27, .88);
+    color: white;
+    transform: translateY(35px);
+    opacity: 0;
+    transition: .7s ease .4s;
+}
+
+.faces-feature.show .faces-caption {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.faces-caption span {
+    color: var(--lime);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.faces-caption h3 {
+    font: 600 25px 'Manrope', sans-serif;
+    margin: 10px 0;
+}
+
+.faces-caption p {
+    color: #d2e0d7;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.faces-side {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 22px;
+}
+
+.faces-small {
+    display: grid;
+    grid-template-columns: 42% 1fr;
+    min-height: 244px;
+    background: #f3f8f0;
+    overflow: hidden;
+}
+
+.faces-small-image {
+    overflow: hidden;
+}
+
+.faces-small img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transform: scale(1.15);
+    transition: transform 1s ease, filter .7s ease;
+}
+
+.faces-small.show img {
+    transform: scale(1);
+}
+
+.faces-small:hover img {
+    filter: grayscale(0);
+    transform: scale(1.08);
+}
+
+.faces-small-content {
+    padding: 25px 20px;
+    align-self: center;
+}
+
+.faces-small-content span {
+    color: #79a96b;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.faces-small-content h3 {
+    color: var(--dark);
+    font: 600 20px 'Manrope', sans-serif;
+    margin: 12px 0;
+}
+
+.faces-small-content p {
+    color: var(--grey);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+/* SECTION 2 — FROM AWARENESS TO ACTION */
+
+.action-section {
+    padding: 105px 9%;
+    background: #f0f8ed;
+    overflow: hidden;
+}
+
+.action-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 70px;
+}
+
+.action-heading h2 {
+    font: 600 clamp(35px, 5vw, 56px) 'Manrope', sans-serif;
+    letter-spacing: -2.5px;
+    line-height: 1.2;
+    margin: 17px 0;
+    color: var(--dark);
+}
+
+.action-heading p {
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.action-track {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    position: relative;
+}
+
+.action-track::before {
+    content: "";
+    position: absolute;
+    top: 36px;
+    left: 8%;
+    right: 8%;
+    height: 1px;
+    background: #c9ddc2;
+}
+
+.action-step {
+    position: relative;
+    padding: 0 15px 25px;
+    text-align: center;
+}
+
+.action-step-number {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 27px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    z-index: 1;
+    border-radius: 50%;
+    background: var(--dark);
+    color: var(--lime);
+    font: 700 20px 'Manrope', sans-serif;
+    outline: 7px solid #f0f8ed;
+    transition: background .5s ease, color .5s ease;
+}
+
+.action-step:hover .action-step-number {
+    background: var(--green);
+    color: var(--dark);
+}
+
+.action-step h3 {
+    font: 600 19px 'Manrope', sans-serif;
+    color: var(--dark);
+    margin-bottom: 13px;
+}
+
+.action-step p {
+    font-size: 11px;
+    line-height: 1.9;
+    color: var(--grey);
+}
+
+/* Each step rises into view with a different delay */
+
+.action-step {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.action-section.show .action-step:nth-child(1) {
+    transition-delay: .1s;
+}
+
+.action-section.show .action-step:nth-child(2) {
+    transition-delay: .3s;
+}
+
+.action-section.show .action-step:nth-child(3) {
+    transition-delay: .5s;
+}
+
+.action-section.show .action-step:nth-child(4) {
+    transition-delay: .7s;
+}
+
+.action-section.show .action-step {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* SECTION 3 — THE FUTURE WE BUILD */
+
+.future-section {
+    position: relative;
+    padding: 115px 10%;
+    background: #00251b;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+.future-section::before {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border: 1px solid rgba(199,255,186,.13);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(.65);
+    opacity: 0;
+    transition: transform 1.8s ease, opacity 1.8s ease;
+}
+
+.future-section.show::before {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+}
+
+.future-content {
+    max-width: 850px;
+    margin: auto;
+    position: relative;
+    z-index: 1;
+}
+
+.future-content .eyebrow {
+    color: var(--lime);
+}
+
+.future-content h2 {
+    font: 600 clamp(38px, 6vw, 70px) 'Manrope', sans-serif;
+    line-height: 1.12;
+    letter-spacing: -3px;
+    margin: 25px 0;
+}
+
+.future-content h2 span {
+    display: inline-block;
+    color: var(--lime);
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 1.2s cubic-bezier(.77, 0, .18, 1) .5s;
+}
+
+.future-section.show .future-content h2 span {
+    clip-path: inset(0 0 0 0);
+}
+
+.future-content p {
+    max-width: 570px;
+    margin: 0 auto;
+    color: #c2d2c8;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.future-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 35px;
+    padding: 16px 27px;
+    border: 1px solid rgba(199,255,186,.55);
+    border-radius: 40px;
+    color: var(--lime);
+    font-size: 11px;
+    font-weight: 700;
+    transition: background .4s ease, color .4s ease, gap .4s ease;
+}
+
+.future-link:hover {
+    background: var(--lime);
+    color: var(--dark);
+    gap: 23px;
+}
+
+
+/* RESPONSIVE — NEW SECTIONS */
+
+@media(max-width: 850px) {
+    .faces-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .faces-feature,
+    .faces-feature img {
+        min-height: 430px;
+    }
+
+    .action-track {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 35px;
+    }
+
+    .action-track::before {
+        display: none;
+    }
+}
+
+@media(max-width: 580px) {
+    .faces-section,
+    .action-section {
+        padding: 70px 7%;
+    }
+
+    .faces-feature,
+    .faces-feature img {
+        min-height: 350px;
+    }
+
+    .faces-caption {
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+        padding: 18px;
+    }
+
+    .faces-side {
+        gap: 14px;
+    }
+
+    .faces-small {
+        grid-template-columns: 38% 1fr;
+        min-height: 190px;
+    }
+
+    .faces-small-content {
+        padding: 15px 12px;
+    }
+
+    .faces-small-content h3 {
+        font-size: 16px;
+    }
+
+    .faces-small-content p {
+        font-size: 10px;
+    }
+
+    .action-track {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 10px;
+    }
+
+    .action-step {
+        padding: 0 7px 15px;
+    }
+
+    .action-step-number {
+        width: 60px;
+        height: 60px;
+        font-size: 17px;
+    }
+
+    .action-step h3 {
+        font-size: 16px;
+    }
+
+    .future-section {
+        padding: 85px 7%;
+    }
+
+    .future-content h2 {
+        letter-spacing: -2px;
+    }
+
+    .future-section::before {
+        width: 380px;
+        height: 380px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    .faces-feature.show img,
+    .action-step,
+    .future-section::before,
+    .future-content h2 span {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .faces-feature img {
+        clip-path: none;
+    }
+
+    .action-step {
+        opacity: 1;
+        transform: none;
+    }
+
+    .future-section::before {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+
+    .future-content h2 span {
+        clip-path: none;
+    }
+}
+
+
 
 </style>
 
@@ -2189,6 +2682,237 @@ img {
     </div>
 
 </section>
+
+<!-- =====================================
+     CHANGE HAS MANY FACES
+===================================== -->
+
+<section class="faces-section">
+
+    <div class="faces-heading reveal">
+
+        <span class="eyebrow">CHANGE IN EVERY COMMUNITY</span>
+
+        <h2>
+            Every Life Has A Story. Every Story Deserves A Chance.
+        </h2>
+
+        <p>
+            Progress means recognising different needs,
+            listening to individual experiences and
+            creating opportunities that allow people
+            to move forward with confidence.
+        </p>
+
+    </div>
+
+
+    <div class="faces-grid">
+
+        <article class="faces-feature reveal">
+
+            <img
+                src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1100&q=85"
+                alt="Children learning and growing together">
+
+            <div class="faces-caption">
+
+                <span>01 / CHILDHOOD & OPPORTUNITY</span>
+
+                <h3>A Brighter Beginning.</h3>
+
+                <p>
+                    Every child deserves the space to discover
+                    their abilities, learn new things and
+                    imagine a future full of possibilities.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <div class="faces-side">
+
+            <article class="faces-small reveal">
+
+                <div class="faces-small-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=85"
+                        alt="Women working together">
+
+                </div>
+
+                <div class="faces-small-content">
+
+                    <span>02 / EQUALITY</span>
+
+                    <h3>Room To Rise.</h3>
+
+                    <p>
+                        Encouraging confidence, participation
+                        and opportunities for women.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="faces-small reveal">
+
+                <div class="faces-small-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=700&q=85"
+                        alt="Community volunteers working together">
+
+                </div>
+
+                <div class="faces-small-content">
+
+                    <span>03 / COMMUNITY</span>
+
+                    <h3>Stronger Together.</h3>
+
+                    <p>
+                        Building connections through shared
+                        effort, understanding and care.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     FROM AWARENESS TO ACTION
+===================================== -->
+
+<section class="action-section reveal">
+
+    <div class="action-heading">
+
+        <span class="eyebrow">HOW CHANGE BEGINS</span>
+
+        <h2>
+            Good Intentions Become Meaningful Actions.
+        </h2>
+
+        <p>
+            Creating change is a continuous process.
+            It begins with understanding, grows through
+            participation and becomes stronger through
+            shared responsibility.
+        </p>
+
+    </div>
+
+
+    <div class="action-track">
+
+        <article class="action-step">
+
+            <div class="action-step-number">01</div>
+
+            <h3>Listen.</h3>
+
+            <p>
+                Understand the experiences, challenges
+                and aspirations of the people and
+                communities around us.
+            </p>
+
+        </article>
+
+
+        <article class="action-step">
+
+            <div class="action-step-number">02</div>
+
+            <h3>Understand.</h3>
+
+            <p>
+                Recognise the needs and explore
+                thoughtful ways to make a
+                positive difference.
+            </p>
+
+        </article>
+
+
+        <article class="action-step">
+
+            <div class="action-step-number">03</div>
+
+            <h3>Take Action.</h3>
+
+            <p>
+                Turn ideas into meaningful efforts
+                through involvement, cooperation
+                and commitment.
+            </p>
+
+        </article>
+
+
+        <article class="action-step">
+
+            <div class="action-step-number">04</div>
+
+            <h3>Keep Growing.</h3>
+
+            <p>
+                Learn from every experience and
+                continue working towards stronger
+                and more inclusive communities.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     THE FUTURE WE BUILD
+===================================== -->
+
+<section class="future-section reveal">
+
+    <div class="future-content">
+
+        <span class="eyebrow">OUR FUTURE IS SHARED</span>
+
+        <h2>
+            The World We Hope For
+            <span>Begins With What We Do Today.</span>
+        </h2>
+
+        <p>
+            We believe a more compassionate world is possible
+            when people choose to listen, care, participate
+            and stand alongside one another. There is a place
+            for everyone in creating a better tomorrow.
+        </p>
+
+        <a href="contact.html" class="future-link">
+            Connect With UNITED
+            <span>↗</span>
+        </a>
+
+    </div>
+
+</section>
+
 
 
 

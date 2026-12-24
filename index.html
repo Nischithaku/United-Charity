@@ -1109,6 +1109,472 @@ scroll-behavior:auto!important;
         padding: 0 16px 17px;
     }
 }
+/* =========================================
+   ADDITIONAL UNITED CONTENT & ANIMATIONS
+   ========================================= */
+
+.extra-section {
+    padding: 75px 9%;
+    position: relative;
+    overflow: hidden;
+}
+
+.extra-kicker {
+    display: inline-block;
+    color: #71956b;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 13px;
+}
+
+.extra-heading {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(30px, 4vw, 45px);
+    line-height: 1.2;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+
+.extra-description {
+    color: #68766b;
+    font-size: 11px;
+    line-height: 1.9;
+    max-width: 570px;
+}
+
+.extra-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.extra-image-wrap {
+    position: relative;
+    overflow: hidden;
+    min-height: 330px;
+    background: #dcebd7;
+}
+
+.extra-image-wrap img {
+    width: 100%;
+    height: 100%;
+    min-height: 330px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: transform .8s ease, filter .8s ease;
+}
+
+.extra-image-wrap:hover img {
+    transform: scale(1.07);
+    filter: grayscale(0%);
+}
+
+.extra-image-tag {
+    position: absolute;
+    left: 18px;
+    bottom: 18px;
+    background: #c7ffba;
+    color: #00251b;
+    padding: 10px 15px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.extra-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+    margin-top: 35px;
+}
+
+.extra-card {
+    background: #fff;
+    border: 1px solid #e5eee2;
+    padding: 25px 21px;
+    position: relative;
+    overflow: hidden;
+    transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.extra-card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 3px;
+    background: #8fd77f;
+    transition: width .45s ease;
+}
+
+.extra-card:hover::before {
+    width: 100%;
+}
+
+.extra-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 37, 27, .08);
+}
+
+.extra-card-icon {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #eaf8e7;
+    color: #00251b;
+    font-size: 20px;
+    margin-bottom: 20px;
+    transition: transform .5s ease, background .4s ease;
+}
+
+.extra-card:hover .extra-card-icon {
+    transform: rotate(15deg) scale(1.1);
+    background: #c7ffba;
+}
+
+.extra-card h3 {
+    font: 600 15px 'Manrope', sans-serif;
+    margin-bottom: 10px;
+}
+
+.extra-card p {
+    font-size: 10px;
+    line-height: 1.9;
+    color: #68766b;
+}
+
+.extra-dark {
+    background: #00251b;
+    color: #fff;
+}
+
+.extra-dark .extra-kicker {
+    color: #b9f29e;
+}
+
+.extra-dark .extra-description {
+    color: #c0d0c5;
+}
+
+.extra-dark .extra-card {
+    background: #10382c;
+    border-color: rgba(255,255,255,.1);
+}
+
+.extra-dark .extra-card h3 {
+    color: #fff;
+}
+
+.extra-dark .extra-card p {
+    color: #c0d0c5;
+}
+
+.extra-dark .extra-card-icon {
+    background: #c7ffba;
+}
+
+.extra-number {
+    font: 600 35px 'Manrope', sans-serif;
+    color: #8fd77f;
+    letter-spacing: -2px;
+    margin-bottom: 12px;
+}
+
+.extra-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 38px;
+}
+
+.extra-step {
+    padding: 22px 18px;
+    border-top: 1px solid rgba(255,255,255,.35);
+    transition: background .35s ease, transform .35s ease;
+}
+
+.extra-step:hover {
+    background: rgba(255,255,255,.06);
+    transform: translateY(-6px);
+}
+
+.extra-step span {
+    display: block;
+    color: #b9f29e;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.extra-step h3 {
+    font: 600 14px 'Manrope', sans-serif;
+    margin-bottom: 9px;
+}
+
+.extra-step p {
+    color: #b9cbbf;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+.extra-story-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.extra-story-main,
+.extra-story-side {
+    position: relative;
+    overflow: hidden;
+    min-height: 300px;
+    background: #00251b;
+}
+
+.extra-story-main img,
+.extra-story-side img {
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: transform .8s ease, filter .8s ease;
+}
+
+.extra-story-main:hover img,
+.extra-story-side:hover img {
+    transform: scale(1.06);
+    filter: grayscale(0%);
+}
+
+.extra-story-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    color: white;
+    background: linear-gradient(transparent, rgba(0, 25, 17, .85));
+}
+
+.extra-story-overlay span {
+    color: #c7ffba;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 9px;
+    text-transform: uppercase;
+}
+
+.extra-story-overlay h3 {
+    font: 600 21px 'Manrope', sans-serif;
+    line-height: 1.3;
+}
+
+.extra-story-overlay p {
+    font-size: 10px;
+    line-height: 1.7;
+    margin-top: 8px;
+    color: #e1eee5;
+}
+
+.extra-people-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.extra-person {
+    text-align: center;
+    padding: 22px;
+    background: #f1f9ee;
+    transition: transform .4s ease;
+}
+
+.extra-person:hover {
+    transform: translateY(-7px);
+}
+
+.extra-person-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #c7ffba;
+    color: #00251b;
+    font-size: 25px;
+    animation: extraPulse 3s ease-in-out infinite;
+}
+
+.extra-person h3 {
+    font: 600 14px 'Manrope', sans-serif;
+    margin-bottom: 7px;
+}
+
+.extra-person p {
+    color: #68766b;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+@keyframes extraPulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(135, 207, 118, .3); }
+    50% { box-shadow: 0 0 0 10px rgba(135, 207, 118, 0); }
+}
+
+.extra-cta {
+    background: #c7ffba;
+    text-align: center;
+    padding: 65px 9%;
+    position: relative;
+    overflow: hidden;
+}
+
+.extra-cta h2 {
+    font: 600 clamp(30px, 4vw, 45px) 'Manrope', sans-serif;
+    letter-spacing: -2px;
+    margin-bottom: 13px;
+}
+
+.extra-cta p {
+    max-width: 520px;
+    margin: 0 auto 23px;
+    color: #526451;
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+.extra-cta a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: #00251b;
+    color: #fff;
+    border-radius: 30px;
+    padding: 13px 22px;
+    font-size: 10px;
+    font-weight: 700;
+    transition: transform .3s ease, background .3s ease;
+}
+
+.extra-cta a:hover {
+    background: #315c31;
+    transform: translateY(-4px);
+}
+
+.extra-cta-symbol {
+    position: absolute;
+    right: 7%;
+    top: 15px;
+    font-size: 100px;
+    color: rgba(0, 37, 27, .07);
+    animation: extraRotate 18s linear infinite;
+}
+
+@keyframes extraRotate {
+    to { transform: rotate(360deg); }
+}
+
+.extra-pillars {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.extra-pillar {
+    padding: 20px;
+    background: #f0f8ed;
+    border-left: 3px solid #9bdc8b;
+    transition: transform .35s ease;
+}
+
+.extra-pillar:hover {
+    transform: translateX(7px);
+}
+
+.extra-pillar h3 {
+    font: 600 13px 'Manrope', sans-serif;
+    margin-bottom: 8px;
+}
+
+.extra-pillar p {
+    color: #68766b;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+@media(max-width:850px) {
+    .extra-split {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .extra-card-grid,
+    .extra-people-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .extra-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .extra-story-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width:580px) {
+    .extra-section {
+        padding: 50px 7%;
+    }
+
+    .extra-heading {
+        font-size: 33px;
+    }
+
+    .extra-card-grid,
+    .extra-people-grid,
+    .extra-steps,
+    .extra-pillars {
+        grid-template-columns: 1fr;
+    }
+
+    .extra-story-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .extra-image-wrap,
+    .extra-image-wrap img {
+        min-height: 250px;
+    }
+
+    .extra-story-main,
+    .extra-story-side,
+    .extra-story-main img,
+    .extra-story-side img {
+        min-height: 250px;
+    }
+
+    .extra-cta {
+        padding: 50px 7%;
+    }
+
+    .extra-cta-symbol {
+        right: 2%;
+        font-size: 65px;
+    }
+}
 
 </style>
 </head>
@@ -1234,6 +1700,42 @@ kindness, compassion and meaningful action.
 <p>Spreading kindness, creating hope and inspiring positive action.</p>
 </div>
 
+</section>
+<!-- ADDITIONAL SECTION 1: COMMUNITY CHANGE -->
+<section class="extra-section">
+    <div class="extra-split">
+
+        <div class="reveal">
+            <span class="extra-kicker">The Heart of Our Purpose</span>
+            <h2 class="extra-heading">
+                Change Begins in Every Community.
+            </h2>
+
+            <p class="extra-description">
+                Every community has its own dreams, strengths and
+                challenges. We believe meaningful progress begins
+                by listening, understanding local needs and
+                encouraging people to work together.
+            </p>
+
+            <br>
+
+            <p class="extra-description">
+                From creating learning opportunities to encouraging
+                healthier lives, our purpose is to help build
+                communities where everyone feels valued, supported
+                and empowered to move forward.
+            </p>
+        </div>
+
+        <div class="extra-image-wrap reveal">
+            <img
+                src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=1000&q=85"
+                alt="People joining hands for community development">
+            <span class="extra-image-tag">TOGETHER WE GROW</span>
+        </div>
+
+    </div>
 </section>
 
 <!-- MOVING TEXT -->
@@ -1435,6 +1937,80 @@ everyone has the opportunity to thrive.
 
 </div>
 </section>
+<!-- ADDITIONAL SECTION 2: AREAS OF ACTION -->
+<section class="extra-section" style="background:#f7fbf5;">
+
+    <div class="section-heading reveal">
+        <span>Our Areas of Action</span>
+        <h2>Creating Change That Matters.</h2>
+        <p>
+            We believe a stronger future is built through
+            opportunities, care, inclusion and collective action.
+        </p>
+    </div>
+
+    <div class="extra-card-grid">
+
+        <article class="extra-card reveal">
+            <div class="extra-card-icon">✎</div>
+            <h3>Learning Without Limits</h3>
+            <p>
+                Encouraging access to education, learning resources
+                and opportunities that help individuals discover
+                their potential.
+            </p>
+        </article>
+
+        <article class="extra-card reveal">
+            <div class="extra-card-icon">♡</div>
+            <h3>Health and Wellbeing</h3>
+            <p>
+                Promoting awareness, preventive care and healthier
+                choices that support the wellbeing of individuals
+                and families.
+            </p>
+        </article>
+
+        <article class="extra-card reveal">
+            <div class="extra-card-icon">✳</div>
+            <h3>Equal Opportunities</h3>
+            <p>
+                Encouraging dignity, inclusion and opportunities
+                for people to participate and contribute to society.
+            </p>
+        </article>
+
+        <article class="extra-card reveal">
+            <div class="extra-card-icon">↗</div>
+            <h3>Community Development</h3>
+            <p>
+                Supporting collaboration and local participation
+                to help communities become stronger and more
+                resilient.
+            </p>
+        </article>
+
+        <article class="extra-card reveal">
+            <div class="extra-card-icon">♧</div>
+            <h3>A Sustainable Tomorrow</h3>
+            <p>
+                Inspiring responsible choices and greater awareness
+                of the environment we share.
+            </p>
+        </article>
+
+        <article class="extra-card reveal">
+            <div class="extra-card-icon">∞</div>
+            <h3>Empowering Individuals</h3>
+            <p>
+                Helping people recognise their strengths, build
+                confidence and take meaningful steps towards
+                independence.
+            </p>
+        </article>
+
+    </div>
+</section>
 
 <!-- CAMPAIGNS -->
 <section class="campaign-section" id="campaigns">
@@ -1552,6 +2128,61 @@ to a stronger tomorrow.
 </div>
 
 </section>
+<!-- ADDITIONAL SECTION 3: FROM COMPASSION TO ACTION -->
+<section class="extra-section extra-dark">
+
+    <div class="reveal">
+        <span class="extra-kicker">How We Create Progress</span>
+        <h2 class="extra-heading">
+            From Compassion to Action.
+        </h2>
+        <p class="extra-description">
+            Meaningful change takes more than good intentions.
+            It grows through understanding, collaboration and
+            consistent efforts.
+        </p>
+    </div>
+
+    <div class="extra-steps">
+
+        <article class="extra-step reveal">
+            <span>01 / LISTEN</span>
+            <h3>Understand the Need</h3>
+            <p>
+                Begin by listening to people and understanding
+                the challenges and aspirations within communities.
+            </p>
+        </article>
+
+        <article class="extra-step reveal">
+            <span>02 / CONNECT</span>
+            <h3>Bring People Together</h3>
+            <p>
+                Encourage volunteers, supporters and communities
+                to work towards a shared purpose.
+            </p>
+        </article>
+
+        <article class="extra-step reveal">
+            <span>03 / ACT</span>
+            <h3>Turn Ideas Into Action</h3>
+            <p>
+                Support meaningful initiatives that respond
+                to needs and create opportunities for progress.
+            </p>
+        </article>
+
+        <article class="extra-step reveal">
+            <span>04 / GROW</span>
+            <h3>Build a Lasting Future</h3>
+            <p>
+                Learn, improve and encourage continued
+                participation for sustainable positive change.
+            </p>
+        </article>
+
+    </div>
+</section>
 
 <!-- TESTIMONIALS SECTION -->
 <section class="testimonials-section" id="testimonials">
@@ -1633,6 +2264,53 @@ to a stronger tomorrow.
         <strong>One Purpose.</strong>
     </div>
 
+</section>
+<!-- ADDITIONAL SECTION 4: STORIES OF HOPE -->
+<section class="extra-section">
+
+    <div class="section-heading reveal">
+        <span>Beyond the Headlines</span>
+        <h2>Every Story Deserves a Chance.</h2>
+        <p>
+            Behind every effort is a human story.
+            Behind every opportunity is the possibility
+            of a brighter tomorrow.
+        </p>
+    </div>
+
+    <div class="extra-story-grid">
+
+        <article class="extra-story-main reveal">
+            <img
+                src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=85"
+                alt="Children learning in a classroom">
+
+            <div class="extra-story-overlay">
+                <span>The Power of Education</span>
+                <h3>A World of Possibilities Begins With Learning.</h3>
+                <p>
+                    Every learning opportunity can open a door
+                    to confidence, creativity and new possibilities.
+                </p>
+            </div>
+        </article>
+
+        <article class="extra-story-side reveal">
+            <img
+                src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=900&q=85"
+                alt="Volunteers supporting a community initiative">
+
+            <div class="extra-story-overlay">
+                <span>The Spirit of Giving</span>
+                <h3>When People Come Together, Hope Grows.</h3>
+                <p>
+                    Small acts of kindness can inspire
+                    meaningful connections and collective action.
+                </p>
+            </div>
+        </article>
+
+    </div>
 </section>
 
 
@@ -1772,6 +2450,183 @@ to a stronger tomorrow.
 
         </div>
 
+    </div>
+
+</section>
+<!-- ADDITIONAL SECTION 5: PEOPLE BEHIND THE PURPOSE -->
+<section class="extra-section" style="background:#f7fbf5;">
+
+    <div class="section-heading reveal">
+        <span>People Make the Difference</span>
+        <h2>The People Behind the Purpose.</h2>
+        <p>
+            Positive change is never created alone.
+            It takes people who care, contribute and believe
+            in the possibility of a better tomorrow.
+        </p>
+    </div>
+
+    <div class="extra-people-grid">
+
+        <article class="extra-person reveal">
+            <div class="extra-person-icon">♡</div>
+            <h3>Our Volunteers</h3>
+            <p>
+                Individuals who share their time, energy
+                and compassion to support meaningful causes.
+            </p>
+        </article>
+
+        <article class="extra-person reveal">
+            <div class="extra-person-icon">✳</div>
+            <h3>Our Supporters</h3>
+            <p>
+                People who believe in our purpose and help
+                encourage positive action through their support.
+            </p>
+        </article>
+
+        <article class="extra-person reveal">
+            <div class="extra-person-icon">∞</div>
+            <h3>Our Communities</h3>
+            <p>
+                The individuals and families whose voices,
+                participation and aspirations inspire our work.
+            </p>
+        </article>
+
+    </div>
+</section>
+<!-- ADDITIONAL SECTION 6: FUTURE VISION -->
+<section class="extra-section">
+
+    <div class="extra-split">
+
+        <div class="extra-image-wrap reveal">
+            <img
+                src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=1000&q=85"
+                alt="Children looking towards a hopeful future">
+            <span class="extra-image-tag">HOPE FOR TOMORROW</span>
+        </div>
+
+        <div class="reveal">
+            <span class="extra-kicker">Looking Ahead</span>
+            <h2 class="extra-heading">
+                A Better Future Starts Today.
+            </h2>
+
+            <p class="extra-description">
+                The future we imagine is one where opportunities
+                are within reach, communities are connected and
+                every individual has the chance to live with
+                dignity and confidence.
+            </p>
+
+            <br>
+
+            <p class="extra-description">
+                We know that meaningful progress takes time.
+                Every conversation, every contribution and
+                every helping hand can become part of a
+                much bigger movement.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="extra-pillars">
+
+        <article class="extra-pillar reveal">
+            <h3>Opportunity for All</h3>
+            <p>
+                A future where people are encouraged to learn,
+                grow and reach their potential.
+            </p>
+        </article>
+
+        <article class="extra-pillar reveal">
+            <h3>Stronger Together</h3>
+            <p>
+                A future shaped by understanding, inclusion
+                and shared responsibility.
+            </p>
+        </article>
+
+        <article class="extra-pillar reveal">
+            <h3>Lasting Positive Change</h3>
+            <p>
+                A future built through thoughtful action
+                and continued commitment.
+            </p>
+        </article>
+
+    </div>
+</section>
+<!-- ADDITIONAL SECTION 7: JOIN THE MOVEMENT -->
+<section class="extra-section extra-dark">
+
+    <div class="section-heading reveal">
+        <span style="color:#b9f29e;">Be Part of Something Meaningful</span>
+        <h2 style="color:#fff;">One Mission. Many Helping Hands.</h2>
+        <p style="color:#c0d0c5;">
+            There are many ways to make a difference.
+            Find a way to contribute that feels meaningful to you.
+        </p>
+    </div>
+
+    <div class="extra-card-grid">
+
+        <article class="extra-card reveal">
+            <div class="extra-card-icon">♡</div>
+            <h3>Volunteer Your Time</h3>
+            <p>
+                Share your skills, energy and time to support
+                initiatives that bring people together.
+            </p>
+        </article>
+
+        <article class="extra-card reveal">
+            <div class="extra-card-icon">✳</div>
+            <h3>Spread Awareness</h3>
+            <p>
+                Help more people discover important causes
+                and encourage conversations that inspire action.
+            </p>
+        </article>
+
+        <article class="extra-card reveal">
+            <div class="extra-card-icon">↗</div>
+            <h3>Support Our Mission</h3>
+            <p>
+                Contribute towards meaningful initiatives
+                and help encourage positive community action.
+            </p>
+        </article>
+
+    </div>
+</section>
+<!-- ADDITIONAL SECTION 8: FINAL CALL TO ACTION -->
+<section class="extra-cta">
+
+    <div class="extra-cta-symbol">✳</div>
+
+    <div class="reveal">
+        <span class="extra-kicker">The Journey Continues</span>
+
+        <h2>
+            Your Action Can Create Change.
+        </h2>
+
+        <p>
+            A brighter tomorrow begins with the choices
+            we make today. Join UNITED in encouraging
+            compassion, opportunity and meaningful action.
+            Together, we can help make a difference.
+        </p>
+
+        <a href="Donate.html">
+            Be Part of the Change <span>↗</span>
+        </a>
     </div>
 
 </section>

@@ -965,6 +965,612 @@ button {
         transform: none;
     }
 }
+/* =====================================
+   16. CAMPAIGN STORY SECTION
+===================================== */
+
+.campaign-story {
+    padding: 100px 8%;
+    background: #f3f8f0;
+    overflow: hidden;
+}
+
+.campaign-story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.campaign-story-visual {
+    min-height: 430px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.campaign-story-image {
+    width: 85%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 180px 180px 18px 18px;
+    position: relative;
+    z-index: 1;
+    animation: campaignImageFloat 6s ease-in-out infinite;
+}
+
+@keyframes campaignImageFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.campaign-story-ring {
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    border: 1px solid rgba(23, 78, 59, .25);
+    border-radius: 50%;
+    animation: campaignRingRotate 25s linear infinite;
+}
+
+.campaign-story-ring::after {
+    content: "";
+    position: absolute;
+    top: 35px;
+    right: 35px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: #78bd59;
+    box-shadow: 0 0 0 8px rgba(120, 189, 89, .15);
+}
+
+@keyframes campaignRingRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.campaign-story-tag {
+    position: absolute;
+    z-index: 2;
+    bottom: 35px;
+    right: 0;
+    padding: 17px 21px;
+    background: var(--lime);
+    color: var(--forest);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.08);
+    animation: campaignTagFloat 4s ease-in-out infinite;
+}
+
+@keyframes campaignTagFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0);
+    }
+    50% {
+        transform: translateY(-9px) rotate(-2deg);
+    }
+}
+
+.campaign-story-copy h2 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--deep);
+    font-size: clamp(34px, 4.5vw, 52px);
+    line-height: 1.17;
+    letter-spacing: -2px;
+    margin: 20px 0;
+}
+
+.campaign-story-copy h2 span {
+    color: #6caa51;
+}
+
+.campaign-story-copy > p {
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.story-points {
+    display: grid;
+    gap: 17px;
+    margin-top: 30px;
+}
+
+.story-point {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: var(--forest);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.story-point span {
+    width: 31px;
+    height: 31px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: #dcebd6;
+    color: var(--forest);
+    border-radius: 50%;
+    transition: transform .35s ease;
+}
+
+.story-point:hover span {
+    transform: rotate(360deg);
+}
+
+
+/* =====================================
+   17. WAYS TO TAKE PART
+===================================== */
+
+.participation-section {
+    padding: 100px 8%;
+    background: white;
+}
+
+.participation-heading {
+    max-width: 650px;
+    margin-bottom: 45px;
+}
+
+.participation-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--deep);
+    font-size: clamp(35px, 4.5vw, 52px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin-top: 16px;
+}
+
+.participation-heading p {
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 15px;
+}
+
+.participation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.participation-card {
+    min-height: 300px;
+    padding: 32px 27px;
+    border: 1px solid var(--border);
+    background: #fbfdf9;
+    position: relative;
+    overflow: hidden;
+    transition: transform .45s ease, box-shadow .45s ease;
+}
+
+.participation-card::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    right: -85px;
+    top: -85px;
+    border: 1px solid rgba(104, 166, 79, .25);
+    border-radius: 50%;
+    transition: transform .6s ease;
+}
+
+.participation-card:hover {
+    transform: translateY(-11px);
+    box-shadow: 0 20px 45px rgba(20, 61, 40, .09);
+}
+
+.participation-card:hover::before {
+    transform: scale(2);
+}
+
+.participation-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    background: var(--forest);
+    color: var(--lime);
+    font-size: 25px;
+    margin-bottom: 30px;
+    transition: transform .4s ease, border-radius .4s ease;
+}
+
+.participation-card:hover .participation-icon {
+    transform: rotate(-10deg) scale(1.08);
+    border-radius: 50%;
+}
+
+.participation-card small {
+    color: #6caa51;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.participation-card h3 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--deep);
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.participation-card p {
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.participation-card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    color: var(--forest);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.participation-card a span {
+    transition: transform .3s ease;
+}
+
+.participation-card a:hover span {
+    transform: translate(5px, -5px);
+}
+
+
+/* =====================================
+   18. CAMPAIGN JOURNEY
+===================================== */
+
+.campaign-journey {
+    padding: 100px 8%;
+    background: var(--forest);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.campaign-journey::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    right: -180px;
+    top: -210px;
+    border: 1px solid rgba(197, 245, 155, .16);
+    border-radius: 50%;
+    animation: journeyOrbit 30s linear infinite;
+}
+
+.campaign-journey::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    left: -160px;
+    bottom: -160px;
+    border: 1px solid rgba(197, 245, 155, .16);
+    border-radius: 50%;
+}
+
+@keyframes journeyOrbit {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.journey-heading {
+    max-width: 650px;
+    margin-bottom: 55px;
+    position: relative;
+    z-index: 1;
+}
+
+.journey-heading .section-label {
+    color: var(--lime);
+}
+
+.journey-heading .section-label::before {
+    background: var(--lime);
+}
+
+.journey-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(35px, 4.5vw, 52px);
+    line-height: 1.2;
+    letter-spacing: -2px;
+    margin-top: 17px;
+}
+
+.journey-heading p {
+    color: #c5d6ca;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 15px;
+}
+
+.journey-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    position: relative;
+    z-index: 1;
+}
+
+.journey-card {
+    padding: 28px 23px;
+    min-height: 220px;
+    background: rgba(255,255,255,.07);
+    border: 1px solid rgba(255,255,255,.14);
+    transition: transform .4s ease, background .4s ease;
+}
+
+.journey-card:hover {
+    transform: translateY(-9px);
+    background: rgba(255,255,255,.13);
+}
+
+.journey-card-number {
+    color: var(--lime);
+    font-family: 'Manrope', sans-serif;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.journey-card h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 17px;
+    margin: 20px 0 10px;
+}
+
+.journey-card p {
+    color: #c5d6ca;
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   19. CAMPAIGN VALUES
+===================================== */
+
+.campaign-values {
+    padding: 90px 8%;
+    background: var(--light);
+}
+
+.values-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.values-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--deep);
+    font-size: clamp(33px, 4vw, 47px);
+    letter-spacing: -2px;
+    margin-top: 15px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.value-item {
+    padding: 30px 22px;
+    background: white;
+    border-bottom: 3px solid transparent;
+    transition: transform .4s ease, border-color .4s ease;
+}
+
+.value-item:hover {
+    transform: translateY(-8px);
+    border-color: #78bd59;
+}
+
+.value-symbol {
+    color: #78bd59;
+    font-size: 29px;
+    margin-bottom: 20px;
+}
+
+.value-item h3 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--deep);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.value-item p {
+    color: var(--grey);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   20. FINAL CAMPAIGN INVITATION
+===================================== */
+
+.campaign-invitation {
+    padding: 80px 8%;
+    background: white;
+}
+
+.invitation-inner {
+    padding: 55px;
+    background: #eaf4e6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    position: relative;
+    overflow: hidden;
+}
+
+.invitation-inner::after {
+    content: "UNITED";
+    position: absolute;
+    right: -20px;
+    bottom: -55px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 120px;
+    font-weight: 800;
+    letter-spacing: -8px;
+    color: rgba(23, 78, 59, .045);
+    pointer-events: none;
+}
+
+.invitation-copy {
+    position: relative;
+    z-index: 1;
+}
+
+.invitation-copy h2 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--deep);
+    font-size: clamp(29px, 3.5vw, 42px);
+    letter-spacing: -1.5px;
+    margin: 13px 0;
+}
+
+.invitation-copy p {
+    max-width: 550px;
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.invitation-inner .primary-button {
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =====================================
+   21. NEW SECTIONS RESPONSIVE
+===================================== */
+
+@media (max-width: 950px) {
+
+    .campaign-story-grid {
+        gap: 35px;
+    }
+
+    .journey-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .campaign-story,
+    .participation-section,
+    .campaign-journey,
+    .campaign-values {
+        padding: 70px 7%;
+    }
+
+    .campaign-story-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .campaign-story-visual {
+        min-height: 320px;
+    }
+
+    .campaign-story-image {
+        height: 290px;
+    }
+
+    .campaign-story-ring {
+        width: 260px;
+        height: 260px;
+    }
+
+    .campaign-story-tag {
+        bottom: 12px;
+        right: -3px;
+    }
+
+    .participation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .participation-card {
+        min-height: 260px;
+    }
+
+    .journey-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .journey-card {
+        min-height: 185px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .campaign-invitation {
+        padding: 55px 7%;
+    }
+
+    .invitation-inner {
+        padding: 35px 25px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .invitation-inner::after {
+        font-size: 75px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .campaign-story-image,
+    .campaign-story-ring,
+    .campaign-story-tag,
+    .campaign-journey::before {
+        animation: none !important;
+    }
+
+}
+.campaign-story-visual.story-hover .campaign-story-ring {
+    animation-duration: 7s;
+}
+
+.campaign-story-visual.story-hover .campaign-story-image {
+    filter: saturate(1.15);
+}
 </style>
 </head>
 
@@ -1250,6 +1856,383 @@ button {
         </div>
 
     </section>
+    <!-- =====================================
+     10. THE STORY BEHIND EVERY CAMPAIGN
+===================================== -->
+
+<section class="campaign-story">
+
+    <div class="campaign-story-grid">
+
+        <div class="campaign-story-visual reveal">
+
+            <div class="campaign-story-ring"></div>
+
+            <img
+                class="campaign-story-image"
+                src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=1000&q=85"
+                alt="People joining hands to support a shared cause"
+                loading="lazy"
+            >
+
+            <div class="campaign-story-tag">
+                PURPOSE IN EVERY ACTION ✳
+            </div>
+
+        </div>
+
+
+        <div class="campaign-story-copy reveal">
+
+            <span class="section-label">
+                BEHIND EVERY INITIATIVE
+            </span>
+
+            <h2>
+                Every cause has a story.
+                <span>Every story deserves attention.</span>
+            </h2>
+
+            <p>
+                Behind every campaign is a human experience,
+                a need waiting to be understood and an
+                opportunity to make a positive difference.
+
+                We believe meaningful initiatives begin
+                with listening, understanding and bringing
+                people together around a shared purpose.
+            </p>
+
+            <div class="story-points">
+
+                <div class="story-point">
+                    <span>✓</span>
+                    Understanding the needs of communities.
+                </div>
+
+                <div class="story-point">
+                    <span>✓</span>
+                    Encouraging participation and collaboration.
+                </div>
+
+                <div class="story-point">
+                    <span>✓</span>
+                    Supporting ideas that create possibilities.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     11. WAYS TO TAKE PART
+===================================== -->
+
+<section class="participation-section">
+
+    <div class="participation-heading reveal">
+
+        <span class="section-label">
+            THERE IS A PLACE FOR EVERYONE
+        </span>
+
+        <h2>
+            Your contribution can take many forms.
+        </h2>
+
+        <p>
+            You don't need to make a big gesture to begin.
+            Every meaningful contribution starts with a
+            willingness to participate.
+        </p>
+
+    </div>
+
+
+    <div class="participation-grid">
+
+        <article class="participation-card reveal">
+
+            <div class="participation-icon">♡</div>
+
+            <small>01 / SUPPORT</small>
+
+            <h3>Support a Cause.</h3>
+
+            <p>
+                Help support initiatives that work towards
+                learning, well-being and stronger communities.
+                Every contribution can be part of a shared effort.
+            </p>
+
+            <a href="donate.html">
+                Explore giving <span>↗</span>
+            </a>
+
+        </article>
+
+
+        <article class="participation-card reveal">
+
+            <div class="participation-icon">✳</div>
+
+            <small>02 / VOLUNTEER</small>
+
+            <h3>Share Your Time.</h3>
+
+            <p>
+                Bring your enthusiasm, experience and skills.
+                Your time and participation can help build
+                connections and support collective action.
+            </p>
+
+            <a href="contact.html">
+                Get involved <span>↗</span>
+            </a>
+
+        </article>
+
+
+        <article class="participation-card reveal">
+
+            <div class="participation-icon">↗</div>
+
+            <small>03 / COLLABORATE</small>
+
+            <h3>Bring an Idea.</h3>
+
+            <p>
+                Have a new perspective or an idea worth
+                exploring? Connect with UNITED and discover
+                opportunities to work together.
+            </p>
+
+            <a href="contact.html">
+                Start a conversation <span>↗</span>
+            </a>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     12. HOW A CAMPAIGN JOURNEY GROWS
+===================================== -->
+
+<section class="campaign-journey">
+
+    <div class="journey-heading reveal">
+
+        <span class="section-label">
+            FROM PURPOSE TO PARTICIPATION
+        </span>
+
+        <h2>
+            Every meaningful journey begins with a first step.
+        </h2>
+
+        <p>
+            A shared purpose can bring people together.
+            Here's a simple way to understand how an idea
+            can grow into collective action.
+        </p>
+
+    </div>
+
+
+    <div class="journey-grid">
+
+        <article class="journey-card reveal">
+
+            <div class="journey-card-number">01</div>
+
+            <h3>Listen & Understand.</h3>
+
+            <p>
+                Begin by understanding the needs, experiences
+                and aspirations behind a cause.
+            </p>
+
+        </article>
+
+
+        <article class="journey-card reveal">
+
+            <div class="journey-card-number">02</div>
+
+            <h3>Imagine Possibilities.</h3>
+
+            <p>
+                Explore thoughtful ideas and discover
+                different ways to approach a challenge.
+            </p>
+
+        </article>
+
+
+        <article class="journey-card reveal">
+
+            <div class="journey-card-number">03</div>
+
+            <h3>Come Together.</h3>
+
+            <p>
+                Encourage people to share their strengths,
+                perspectives and willingness to participate.
+            </p>
+
+        </article>
+
+
+        <article class="journey-card reveal">
+
+            <div class="journey-card-number">04</div>
+
+            <h3>Move Forward.</h3>
+
+            <p>
+                Turn shared intentions into meaningful
+                steps and keep learning along the way.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     13. WHAT GUIDES OUR CAMPAIGNS
+===================================== -->
+
+<section class="campaign-values">
+
+    <div class="values-heading reveal">
+
+        <span class="section-label">
+            THE PRINCIPLES BEHIND OUR WORK
+        </span>
+
+        <h2>
+            What guides every initiative.
+        </h2>
+
+    </div>
+
+
+    <div class="values-grid">
+
+        <article class="value-item reveal">
+
+            <div class="value-symbol">✳</div>
+
+            <h3>Purpose</h3>
+
+            <p>
+                Every initiative begins with understanding
+                why the work matters.
+            </p>
+
+        </article>
+
+
+        <article class="value-item reveal">
+
+            <div class="value-symbol">♡</div>
+
+            <h3>Empathy</h3>
+
+            <p>
+                Listening to people and respecting
+                different experiences.
+            </p>
+
+        </article>
+
+
+        <article class="value-item reveal">
+
+            <div class="value-symbol">∞</div>
+
+            <h3>Togetherness</h3>
+
+            <p>
+                Recognising the value of shared effort
+                and collective participation.
+            </p>
+
+        </article>
+
+
+        <article class="value-item reveal">
+
+            <div class="value-symbol">↗</div>
+
+            <h3>Possibility</h3>
+
+            <p>
+                Remaining open to ideas, opportunities
+                and meaningful progress.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     14. FINAL CAMPAIGN INVITATION
+===================================== -->
+
+<section class="campaign-invitation">
+
+    <div class="invitation-inner reveal">
+
+        <div class="invitation-copy">
+
+            <span class="section-label">
+                BE PART OF SOMETHING MEANINGFUL
+            </span>
+
+            <h2>
+                The next chapter starts with you.
+            </h2>
+
+            <p>
+                Explore the causes that matter to you,
+                discover ways to contribute and become
+                part of the UNITED journey.
+            </p>
+
+        </div>
+
+
+        <a href="contact.html" class="primary-button">
+
+            Let's connect
+
+            <span>↗</span>
+
+        </a>
+
+    </div>
+
+</section>
 
 
     <!-- JOIN UNITED -->
@@ -1404,6 +2387,52 @@ if ("IntersectionObserver" in window) {
 } else {
 
     revealElements.forEach(element => element.classList.add("visible"));
+
+}
+/* =====================================
+   04. STAGGERED CAMPAIGN ANIMATIONS
+===================================== */
+
+const staggerGroups = [
+    ".participation-grid",
+    ".journey-grid",
+    ".values-grid"
+];
+
+staggerGroups.forEach(selector => {
+
+    const group = document.querySelector(selector);
+
+    if (!group) return;
+
+    const items = group.children;
+
+    Array.from(items).forEach((item, index) => {
+
+        item.style.transitionDelay = `${index * 0.13}s`;
+
+    });
+
+});
+
+
+/* =====================================
+   05. CAMPAIGN IMAGE INTERACTION
+===================================== */
+
+const storyVisual = document.querySelector(
+    ".campaign-story-visual"
+);
+
+if (storyVisual) {
+
+    storyVisual.addEventListener("mouseenter", () => {
+        storyVisual.classList.add("story-hover");
+    });
+
+    storyVisual.addEventListener("mouseleave", () => {
+        storyVisual.classList.remove("story-hover");
+    });
 
 }
 

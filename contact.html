@@ -1327,6 +1327,528 @@ textarea {
 .success-dialog button:hover {
     background: var(--dark);
 }
+/* =====================================
+   16. ADDITIONAL CONTACT CONTENT
+===================================== */
+
+/* WAYS TO CONNECT */
+
+.connection-section {
+    padding: 100px 9%;
+    background: white;
+}
+
+.connection-heading {
+    max-width: 650px;
+    margin-bottom: 48px;
+}
+
+.connection-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--dark);
+    font-size: clamp(34px, 4vw, 48px);
+    letter-spacing: -2px;
+    line-height: 1.2;
+    margin-top: 16px;
+}
+
+.connection-heading p {
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 15px;
+}
+
+.connection-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.connection-card {
+    min-height: 270px;
+    padding: 32px 28px;
+    background: #f4f8f1;
+    border: 1px solid #e6eee1;
+    position: relative;
+    overflow: hidden;
+    transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.connection-card::before {
+    content: "";
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    right: -65px;
+    top: -65px;
+    border: 1px solid rgba(52,123,67,.16);
+    border-radius: 50%;
+    transition: transform .6s ease;
+}
+
+.connection-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 45px rgba(23,59,41,.09);
+}
+
+.connection-card:hover::before {
+    transform: scale(1.8);
+}
+
+.connection-icon {
+    width: 53px;
+    height: 53px;
+    display: grid;
+    place-items: center;
+    background: var(--dark);
+    color: var(--lime);
+    font-size: 23px;
+    margin-bottom: 28px;
+    transition: transform .4s ease, background .4s ease;
+}
+
+.connection-card:hover .connection-icon {
+    transform: rotate(-8deg) scale(1.08);
+    background: var(--green);
+}
+
+.connection-card small {
+    color: var(--green);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.connection-card h3 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--dark);
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.connection-card p {
+    color: var(--grey);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+
+/* A CONVERSATION CAN BEGIN ANYWHERE */
+
+.conversation-feature {
+    padding: 95px 9%;
+    background: #f0f6eb;
+    overflow: hidden;
+}
+
+.conversation-feature-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.conversation-feature-visual {
+    min-height: 390px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.conversation-feature-image {
+    width: 83%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    position: relative;
+    z-index: 1;
+    box-shadow: 18px 18px 0 rgba(52,123,67,.13);
+    animation: featureImageFloat 6s ease-in-out infinite;
+}
+
+@keyframes featureImageFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.feature-circle {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(52,123,67,.25);
+    border-radius: 50%;
+    animation: featureCircleRotate 25s linear infinite;
+}
+
+.feature-circle::after {
+    content: "";
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    background: var(--green);
+    border-radius: 50%;
+    top: 25px;
+    right: 45px;
+    box-shadow: 0 0 0 8px rgba(52,123,67,.12);
+}
+
+@keyframes featureCircleRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.feature-floating-label {
+    position: absolute;
+    z-index: 2;
+    right: 0;
+    bottom: 35px;
+    padding: 15px 20px;
+    background: white;
+    color: var(--dark);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    box-shadow: 0 10px 30px rgba(23,59,41,.1);
+    animation: labelDrift 4s ease-in-out infinite;
+}
+
+@keyframes labelDrift {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.conversation-feature-copy h2 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--dark);
+    font-size: clamp(34px, 4vw, 49px);
+    line-height: 1.2;
+    letter-spacing: -2px;
+    margin: 20px 0;
+}
+
+.conversation-feature-copy h2 span {
+    color: var(--green);
+    font-style: italic;
+}
+
+.conversation-feature-copy > p {
+    color: var(--grey);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.feature-points {
+    margin-top: 28px;
+    display: grid;
+    gap: 15px;
+}
+
+.feature-point {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: var(--dark);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.feature-point span {
+    width: 27px;
+    height: 27px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #dcebd6;
+    color: var(--green);
+}
+
+
+/* YOUR VOICE MATTERS */
+
+.voice-section {
+    padding: 95px 9%;
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.voice-section::before,
+.voice-section::after {
+    content: "";
+    position: absolute;
+    width: 270px;
+    height: 270px;
+    border: 1px solid rgba(184,232,168,.15);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.voice-section::before {
+    left: -140px;
+    top: -130px;
+}
+
+.voice-section::after {
+    right: -140px;
+    bottom: -150px;
+}
+
+.voice-content {
+    max-width: 760px;
+    margin: auto;
+    position: relative;
+    z-index: 1;
+}
+
+.voice-content .eyebrow {
+    color: var(--lime);
+}
+
+.voice-content .eyebrow::before {
+    background: var(--lime);
+}
+
+.voice-content h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.2;
+    letter-spacing: -2.5px;
+    margin: 25px 0;
+}
+
+.voice-content h2 span {
+    color: var(--lime);
+    font-style: italic;
+}
+
+.voice-content p {
+    max-width: 570px;
+    margin: auto;
+    color: #c4d2c7;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.voice-decoration {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+.voice-decoration span {
+    width: 8px;
+    height: 8px;
+    background: var(--lime);
+    border-radius: 50%;
+    animation: voicePulse 1.5s ease-in-out infinite;
+}
+
+.voice-decoration span:nth-child(2) {
+    animation-delay: .2s;
+}
+
+.voice-decoration span:nth-child(3) {
+    animation-delay: .4s;
+}
+
+@keyframes voicePulse {
+    0%, 100% {
+        opacity: .35;
+        transform: scale(.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.4);
+    }
+}
+
+
+/* CONTACT CTA */
+
+.contact-cta {
+    padding: 75px 9%;
+    background: white;
+}
+
+.contact-cta-inner {
+    padding: 48px 55px;
+    background: #f0f6eb;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-cta-inner::after {
+    content: "UNITED";
+    position: absolute;
+    right: -20px;
+    bottom: -45px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 110px;
+    font-weight: 800;
+    letter-spacing: -8px;
+    color: rgba(52,123,67,.045);
+    pointer-events: none;
+}
+
+.contact-cta-copy {
+    position: relative;
+    z-index: 1;
+}
+
+.contact-cta-copy h2 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--dark);
+    font-size: clamp(27px, 3vw, 37px);
+    letter-spacing: -1.5px;
+    margin: 12px 0;
+}
+
+.contact-cta-copy p {
+    max-width: 510px;
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.contact-cta-button {
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    padding: 17px 23px;
+    background: var(--dark);
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: .3s ease;
+}
+
+.contact-cta-button:hover {
+    background: var(--green);
+    transform: translateY(-4px);
+}
+
+.contact-cta-button span {
+    font-size: 18px;
+    transition: transform .3s ease;
+}
+
+.contact-cta-button:hover span {
+    transform: translate(4px, -4px);
+}
+
+
+/* NEW SECTIONS: RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .connection-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .conversation-feature-inner {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .conversation-feature-visual {
+        min-height: 350px;
+    }
+
+    .conversation-feature-copy {
+        max-width: 650px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .connection-section,
+    .conversation-feature {
+        padding: 70px 7%;
+    }
+
+    .connection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .connection-card {
+        min-height: 235px;
+    }
+
+    .conversation-feature-visual {
+        min-height: 300px;
+    }
+
+    .conversation-feature-image {
+        height: 270px;
+    }
+
+    .feature-circle {
+        width: 245px;
+        height: 245px;
+    }
+
+    .feature-floating-label {
+        right: -3px;
+        bottom: 15px;
+    }
+
+    .voice-section {
+        padding: 75px 7%;
+    }
+
+    .contact-cta {
+        padding: 55px 7%;
+    }
+
+    .contact-cta-inner {
+        padding: 35px 25px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .contact-cta-inner::after {
+        font-size: 75px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .conversation-feature-image,
+    .feature-circle,
+    .feature-floating-label,
+    .voice-decoration span {
+        animation: none !important;
+    }
+
+}
 
 </style>
 
@@ -1759,6 +2281,235 @@ textarea {
     </div>
 
 </section>
+<!-- =====================================
+     06. MORE WAYS TO CONNECT
+===================================== -->
+
+<section class="connection-section">
+
+    <div class="connection-heading reveal">
+
+        <span class="eyebrow">
+            THERE'S MORE THAN ONE WAY
+        </span>
+
+        <h2>
+            Every connection begins somewhere.
+        </h2>
+
+        <p>
+            Whether you have a question, a new perspective
+            or a desire to contribute, there's room for
+            different voices and ideas at UNITED.
+        </p>
+
+    </div>
+
+
+    <div class="connection-grid">
+
+        <article class="connection-card reveal">
+
+            <div class="connection-icon">✳</div>
+
+            <small>01 / ASK</small>
+
+            <h3>Curiosity Starts Here.</h3>
+
+            <p>
+                Have questions about our work, our purpose
+                or the ideas behind UNITED? We're always
+                open to thoughtful conversations.
+            </p>
+
+        </article>
+
+
+        <article class="connection-card reveal delay-1">
+
+            <div class="connection-icon">↗</div>
+
+            <small>02 / COLLABORATE</small>
+
+            <h3>Bring an Idea Forward.</h3>
+
+            <p>
+                Have a proposal or a vision for working
+                together? Share your thoughts and explore
+                the possibilities of collaboration.
+            </p>
+
+        </article>
+
+
+        <article class="connection-card reveal delay-2">
+
+            <div class="connection-icon">♡</div>
+
+            <small>03 / PARTICIPATE</small>
+
+            <h3>Be Part of the Journey.</h3>
+
+            <p>
+                Interested in contributing your time,
+                knowledge or skills? Tell us how you
+                would like to get involved.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     07. A CONVERSATION CAN BEGIN ANYWHERE
+===================================== -->
+
+<section class="conversation-feature">
+
+    <div class="conversation-feature-inner">
+
+        <div class="conversation-feature-visual reveal">
+
+            <div class="feature-circle"></div>
+
+            <img
+                class="conversation-feature-image"
+                src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1000&q=85"
+                alt="People connecting and sharing ideas together"
+                loading="lazy"
+            >
+
+            <div class="feature-floating-label">
+                CONNECTION CREATES POSSIBILITY ✳
+            </div>
+
+        </div>
+
+
+        <div class="conversation-feature-copy reveal delay-1">
+
+            <span class="eyebrow">
+                MORE THAN JUST A MESSAGE
+            </span>
+
+            <h2>
+                A conversation can become
+                <span>something bigger.</span>
+            </h2>
+
+            <p>
+                A question can introduce a new perspective.
+                An idea can bring people together. A shared
+                interest can become the beginning of
+                something meaningful.
+            </p>
+
+            <div class="feature-points">
+
+                <div class="feature-point">
+                    <span>✓</span>
+                    Every perspective deserves to be heard.
+                </div>
+
+                <div class="feature-point">
+                    <span>✓</span>
+                    Every thoughtful idea has value.
+                </div>
+
+                <div class="feature-point">
+                    <span>✓</span>
+                    Every connection creates an opportunity.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     08. YOUR VOICE MATTERS
+===================================== -->
+
+<section class="voice-section">
+
+    <div class="voice-content reveal">
+
+        <span class="eyebrow">
+            THE POWER OF TOGETHERNESS
+        </span>
+
+        <h2>
+            Different voices.
+            Shared purpose.
+            <span>One possibility.</span>
+        </h2>
+
+        <p>
+            We believe meaningful change begins when people
+            listen, exchange ideas and find common ground.
+            Your thoughts, questions and experiences can
+            be part of that conversation.
+        </p>
+
+        <div class="voice-decoration">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     09. FINAL CONTACT INVITATION
+===================================== -->
+
+<section class="contact-cta">
+
+    <div class="contact-cta-inner reveal">
+
+        <div class="contact-cta-copy">
+
+            <span class="eyebrow">
+                THE NEXT STEP STARTS WITH YOU
+            </span>
+
+            <h2>
+                Have something on your mind?
+            </h2>
+
+            <p>
+                Don't keep a good idea waiting.
+                Share your thoughts with us and let's
+                start a meaningful conversation.
+            </p>
+
+        </div>
+
+
+        <a href="#contact" class="contact-cta-button">
+
+            START A CONVERSATION
+
+            <span>↗</span>
+
+        </a>
+
+    </div>
+
+</section>
 
 
 
@@ -2163,6 +2914,44 @@ document.getElementById("contactForm").addEventListener("submit", function(event
 
 document.getElementById("currentYear").textContent =
     new Date().getFullYear();
+    /* =====================================
+   05. EXTRA CARD ANIMATION
+===================================== */
+
+const animatedCards = document.querySelectorAll(
+    ".connection-card"
+);
+
+animatedCards.forEach((card, index) => {
+
+    card.style.transitionDelay = `${index * 0.12}s`;
+
+});
+
+
+/* =====================================
+   06. SMOOTH CTA INTERACTION
+===================================== */
+
+document.querySelectorAll(".contact-cta-button").forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        const contactForm = document.getElementById("contactForm");
+
+        if (contactForm) {
+
+            setTimeout(() => {
+                document.getElementById("fullName").focus({
+                    preventScroll: true
+                });
+            }, 700);
+
+        }
+
+    });
+
+});
 
 
 </script>
